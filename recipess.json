@@ -3,2725 +3,78 @@
   "updatedAt": "2026-11-27T21:23:00Z",
   "recipes": [
     {
-      "id": "algerian_chicken_couscous",
-      "category": "main",
-      "prepTimeMinutes": 90,
-      "servings": 6,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "كسكس بالدجاج والخضروات",
-        "fr": "Couscous au poulet et légumes",
-        "en": "Chicken and Vegetable Couscous"
-      },
-      "description": {
-        "ar": "كسكس جزائري تقليدي يقدم مع الدجاج والخضروات والمرق الغني بالتوابل.",
-        "fr": "Un couscous traditionnel accompagné de poulet, de légumes et d'une sauce parfumée.",
-        "en": "Traditional couscous served with chicken, vegetables and a flavorful spiced broth."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "كسكس متوسط",
-            "fr": "Couscous moyen",
-            "en": "Medium couscous"
-          },
-          "amount": 500,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "couscous كسكس couscous"
-        },
-        {
-          "name": {
-            "ar": "دجاج",
-            "fr": "Poulet",
-            "en": "Chicken"
-          },
-          "amount": 700,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "chicken دجاج poulet"
-        },
-        {
-          "name": {
-            "ar": "جزر",
-            "fr": "Carottes",
-            "en": "Carrots"
-          },
-          "amount": 3,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "carrot جزر carotte"
-        },
-        {
-          "name": {
-            "ar": "كوسة",
-            "fr": "Courgettes",
-            "en": "Zucchini"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "zucchini كوسة courgette"
-        },
-        {
-          "name": {
-            "ar": "حمص",
-            "fr": "Pois chiches",
-            "en": "Chickpeas"
-          },
-          "amount": 150,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "chickpeas حمص pois chiches"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "في قدر كبير، اقلي البصل والدجاج مع الزيت والتوابل حتى يتغير لون الدجاج.",
-          "أضيفي الطماطم والحمص والجزر والكوسة والماء واتركي المرق يطهى حتى تنضج المكونات.",
-          "حضري الكسكس بالبخار مع قليل من الزبدة أو الزيت.",
-          "ضعي الكسكس في طبق كبير واسكبي فوقه المرق والخضروات والدجاج."
-        ],
-        "fr": [
-          "Dans une grande marmite, fais revenir l'oignon et le poulet avec l'huile et les épices.",
-          "Ajoute les tomates, les pois chiches, les carottes, les courgettes et l'eau. Laisse mijoter.",
-          "Prépare le couscous à la vapeur avec un peu de beurre ou d'huile.",
-          "Dispose le couscous dans un plat et ajoute la sauce, les légumes et le poulet."
-        ],
-        "en": [
-          "In a large pot, sauté the onion and chicken with oil and spices.",
-          "Add tomatoes, chickpeas, carrots, zucchini and water. Simmer until tender.",
-          "Steam the couscous and mix with a little butter or oil.",
-          "Serve the couscous topped with broth, vegetables and chicken."
-        ]
-      }
-    },
-    {
-      "id": "shakshuka_001",
-      "category": "breakfast",
-      "prepTimeMinutes": 25,
-      "servings": 3,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "https://www.themediterraneandish.com/shakshuka-recipe/",
-      "title": {
-        "ar": "شكشوكة بالبيض والطماطم",
-        "fr": "Chakchouka aux œufs",
-        "en": "Egg Shakshuka"
-      },
-      "description": {
-        "ar": "طبق مغاربي لذيذ من البيض المطهو في صلصة الطماطم والفلفل.",
-        "fr": "Un délicieux plat maghrébin à base d'œufs cuits dans une sauce tomate et poivron.",
-        "en": "A delicious North African dish of eggs cooked in a tomato and pepper sauce."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
-          "amount": 4,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "eggs بيض oeufs"
-        },
-        {
-          "name": {
-            "ar": "طماطم",
-            "fr": "Tomates",
-            "en": "Tomatoes"
-          },
-          "amount": 4,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "tomato طماطم tomate"
-        },
-        {
-          "name": {
-            "ar": "فلفل أخضر",
-            "fr": "Poivron vert",
-            "en": "Green pepper"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "green pepper فلفل poivron"
-        },
-        {
-          "name": {
-            "ar": "بصل",
-            "fr": "Oignon",
-            "en": "Onion"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "onion بصل oignon"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "قطعي البصل والفلفل والطماطم إلى قطع صغيرة.",
-          "سخني الزيت في مقلاة واقلي البصل والفلفل ثم أضيفي الطماطم والتوابل.",
-          "اتركي الصلصة تطهى حتى تتكاثف.",
-          "اصنعي أربع فجوات في الصلصة واكسري البيض داخلها، ثم غطي المقلاة حتى ينضج البيض."
-        ],
-        "fr": [
-          "Coupe l'oignon, le poivron et les tomates en petits morceaux.",
-          "Fais revenir l'oignon et le poivron dans l'huile, puis ajoute les tomates et les épices.",
-          "Laisse cuire jusqu'à obtenir une sauce épaisse.",
-          "Forme quatre petits creux, casse les œufs dedans et couvre jusqu'à cuisson."
-        ],
-        "en": [
-          "Chop the onion, pepper and tomatoes into small pieces.",
-          "Sauté the onion and pepper in oil, then add tomatoes and spices.",
-          "Cook until the sauce thickens.",
-          "Make four wells, crack the eggs into them and cover until cooked."
-        ]
-      }
-    },
-    {
-      "id": "chicken_shawarma_001",
-      "category": "main",
-      "prepTimeMinutes": 40,
-      "servings": 4,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "https://www.themediterraneandish.com/category/lebanese/",
-      "title": {
-        "ar": "شاورما الدجاج المنزلية",
-        "fr": "Chawarma de poulet maison",
-        "en": "Homemade Chicken Shawarma"
-      },
-      "description": {
-        "ar": "شرائح دجاج متبلة بالبهارات الشرقية تقدم مع الخبز والثوم والخضروات.",
-        "fr": "Des morceaux de poulet marinés aux épices orientales, servis avec du pain et de la sauce à l'ail.",
-        "en": "Chicken strips marinated in Middle Eastern spices, served with bread and garlic sauce."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "صدر دجاج",
-            "fr": "Blanc de poulet",
-            "en": "Chicken breast"
-          },
-          "amount": 600,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "chicken دجاج poulet"
-        },
-        {
-          "name": {
-            "ar": "زبادي طبيعي",
-            "fr": "Yaourt nature",
-            "en": "Plain yogurt"
-          },
-          "amount": 100,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "yogurt زبادي yaourt"
-        },
-        {
-          "name": {
-            "ar": "ثوم",
-            "fr": "Ail",
-            "en": "Garlic"
-          },
-          "amount": 3,
-          "unit": {
-            "ar": "فصوص",
-            "fr": "gousses",
-            "en": "cloves"
-          },
-          "searchKey": "garlic ثوم ail"
-        },
-        {
-          "name": {
-            "ar": "عصير الليمون",
-            "fr": "Jus de citron",
-            "en": "Lemon juice"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "cuillères à soupe",
-            "en": "tablespoons"
-          },
-          "searchKey": "lemon ليمون citron"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "قطعي الدجاج إلى شرائح رقيقة.",
-          "اخلطي الزبادي والثوم والليمون والبهارات ثم أضيفي الدجاج واتركيه في التتبيلة ساعة على الأقل.",
-          "اطهي الدجاج في مقلاة ساخنة حتى يتحمر وينضج.",
-          "قدميه داخل الخبز مع الخضروات وصلصة الثوم."
-        ],
-        "fr": [
-          "Coupe le poulet en fines lamelles.",
-          "Mélange le yaourt, l'ail, le citron et les épices, puis ajoute le poulet et laisse mariner.",
-          "Fais cuire le poulet dans une poêle chaude jusqu'à ce qu'il soit doré et cuit.",
-          "Sers dans du pain avec des légumes et de la sauce à l'ail."
-        ],
-        "en": [
-          "Cut the chicken into thin strips.",
-          "Mix yogurt, garlic, lemon juice and spices. Add chicken and marinate.",
-          "Cook the chicken in a hot pan until browned and fully cooked.",
-          "Serve in bread with vegetables and garlic sauce."
-        ]
-      }
-    },
-    {
-      "id": "italian_spaghetti_carbonara",
-      "category": "main",
-      "prepTimeMinutes": 25,
-      "servings": 4,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "سباغيتي كاربونارا",
-        "fr": "Spaghetti à la carbonara",
-        "en": "Spaghetti Carbonara"
-      },
-      "description": {
-        "ar": "طبق إيطالي مشهور يجمع بين المعكرونة والبيض والجبن واللحم المقدد.",
-        "fr": "Un célèbre plat italien préparé avec des pâtes, des œufs, du fromage et de la viande fumée.",
-        "en": "A famous Italian pasta dish made with eggs, cheese and cured meat."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "سباغيتي",
-            "fr": "Spaghetti",
-            "en": "Spaghetti"
-          },
-          "amount": 400,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "spaghetti سباغيتي spaghetti"
-        },
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
-          "amount": 3,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "eggs بيض oeufs"
-        },
-        {
-          "name": {
-            "ar": "جبن بارميزان",
-            "fr": "Parmesan",
-            "en": "Parmesan cheese"
-          },
-          "amount": 80,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "parmesan جبن parmesan"
-        },
-        {
-          "name": {
-            "ar": "لحم مقدد",
-            "fr": "Lardons",
-            "en": "Bacon"
-          },
-          "amount": 150,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "bacon لحم مقدد lardons"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اسلقي السباغيتي في ماء مملح حتى تصبح متماسكة.",
-          "اقلي اللحم المقدد في مقلاة حتى يصبح ذهبياً.",
-          "اخلطي البيض مع جبن البارميزان والفلفل الأسود.",
-          "أضيفي المعكرونة الساخنة إلى اللحم ثم ارفعي المقلاة عن النار واخلطي معها مزيج البيض والجبن بسرعة."
-        ],
-        "fr": [
-          "Fais cuire les spaghetti dans de l'eau salée jusqu'à ce qu'ils soient al dente.",
-          "Fais revenir les lardons jusqu'à ce qu'ils soient dorés.",
-          "Mélange les œufs avec le parmesan et le poivre noir.",
-          "Ajoute les pâtes aux lardons hors du feu, puis incorpore rapidement le mélange d'œufs et de fromage."
-        ],
-        "en": [
-          "Cook the spaghetti in salted water until al dente.",
-          "Fry the bacon until golden.",
-          "Mix the eggs with Parmesan and black pepper.",
-          "Add the pasta to the bacon off the heat, then quickly stir in the egg and cheese mixture."
-        ]
-      }
-    },
-    {
-      "id": "french_ratatouille",
-      "category": "main",
-      "prepTimeMinutes": 50,
-      "servings": 4,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "https://www.bbcgoodfood.com/recipes/ratatouille",
-      "title": {
-        "ar": "راتاتوي بالخضروات",
-        "fr": "Ratatouille provençale",
-        "en": "French Ratatouille"
-      },
-      "description": {
-        "ar": "طبق فرنسي صحي من الخضروات المطهوة مع الطماطم والثوم وزيت الزيتون.",
-        "fr": "Un plat français sain à base de légumes mijotés avec des tomates, de l'ail et de l'huile d'olive.",
-        "en": "A healthy French vegetable dish cooked with tomatoes, garlic and olive oil."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "باذنجان",
-            "fr": "Aubergine",
-            "en": "Eggplant"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "eggplant باذنجان aubergine"
-        },
-        {
-          "name": {
-            "ar": "كوسة",
-            "fr": "Courgettes",
-            "en": "Zucchini"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "zucchini كوسة courgette"
-        },
-        {
-          "name": {
-            "ar": "طماطم",
-            "fr": "Tomates",
-            "en": "Tomatoes"
-          },
-          "amount": 4,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "tomato طماطم tomate"
-        },
-        {
-          "name": {
-            "ar": "فلفل حلو",
-            "fr": "Poivron",
-            "en": "Bell pepper"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "bell pepper فلفل poivron"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "قطعي جميع الخضروات إلى مكعبات متوسطة.",
-          "سخني زيت الزيتون واقلي البصل والثوم ثم أضيفي الفلفل والباذنجان والكوسة.",
-          "أضيفي الطماطم والملح والفلفل والأعشاب.",
-          "غطي القدر واتركي الخضروات تطهى على نار هادئة حتى تصبح طرية."
-        ],
-        "fr": [
-          "Coupe tous les légumes en morceaux moyens.",
-          "Fais chauffer l'huile d'olive et fais revenir l'oignon et l'ail, puis ajoute les légumes.",
-          "Ajoute les tomates, le sel, le poivre et les herbes.",
-          "Couvre et laisse mijoter à feu doux jusqu'à ce que les légumes soient tendres."
-        ],
-        "en": [
-          "Cut all vegetables into medium-sized pieces.",
-          "Heat olive oil and sauté onion and garlic, then add the vegetables.",
-          "Add tomatoes, salt, pepper and herbs.",
-          "Cover and simmer over low heat until the vegetables are tender."
-        ]
-      }
-    },
-    {
-      "id": "moroccan_harira",
-      "category": "soup",
-      "prepTimeMinutes": 70,
-      "servings": 6,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "حريرة مغربية",
-        "fr": "Harira marocaine",
-        "en": "Moroccan Harira Soup"
-      },
-      "description": {
-        "ar": "شوربة مغاربية غنية بالطماطم والحمص والعدس والأعشاب.",
-        "fr": "Une soupe maghrébine riche en tomates, pois chiches, lentilles et herbes.",
-        "en": "A rich North African soup made with tomatoes, chickpeas, lentils and herbs."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "حمص",
-            "fr": "Pois chiches",
-            "en": "Chickpeas"
-          },
-          "amount": 150,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "chickpeas حمص pois chiches"
-        },
-        {
-          "name": {
-            "ar": "عدس",
-            "fr": "Lentilles",
-            "en": "Lentils"
-          },
-          "amount": 100,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "lentils عدس lentilles"
-        },
-        {
-          "name": {
-            "ar": "طماطم مطحونة",
-            "fr": "Tomates mixées",
-            "en": "Crushed tomatoes"
-          },
-          "amount": 400,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "tomato طماطم tomate"
-        },
-        {
-          "name": {
-            "ar": "لحم مقطع",
-            "fr": "Viande en dés",
-            "en": "Diced meat"
-          },
-          "amount": 200,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "meat لحم viande"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "ضعي اللحم والبصل والطماطم والحمص والعدس في قدر كبير.",
-          "أضيفي الماء والكرفس والكزبرة والتوابل واتركي المكونات تطهى.",
-          "أضيفي خليط الدقيق والماء تدريجياً مع التحريك لتكثيف الشوربة.",
-          "اتركيها تطهى قليلاً ثم قدميها ساخنة مع الليمون."
-        ],
-        "fr": [
-          "Mets la viande, l'oignon, les tomates, les pois chiches et les lentilles dans une marmite.",
-          "Ajoute l'eau, le céleri, la coriandre et les épices, puis laisse cuire.",
-          "Ajoute progressivement un mélange de farine et d'eau en remuant pour épaissir la soupe.",
-          "Laisse cuire encore quelques minutes et sers chaud avec du citron."
-        ],
-        "en": [
-          "Place the meat, onion, tomatoes, chickpeas and lentils in a large pot.",
-          "Add water, celery, coriander and spices, then simmer.",
-          "Gradually add a flour and water mixture while stirring to thicken the soup.",
-          "Cook for a few more minutes and serve hot with lemon."
-        ]
-      }
-    },
-    {
-      "id": "crispy_chicken_burger",
-      "category": "main",
-      "prepTimeMinutes": 35,
-      "servings": 4,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "برغر الدجاج المقرمش",
-        "fr": "Burger au poulet croustillant",
-        "en": "Crispy Chicken Burger"
-      },
-      "description": {
-        "ar": "ساندويتش دجاج مقرمش مع الخس والطماطم والصلصة.",
-        "fr": "Un sandwich au poulet croustillant avec de la laitue, des tomates et une sauce savoureuse.",
-        "en": "A crispy chicken sandwich with lettuce, tomatoes and a delicious sauce."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "صدر دجاج",
-            "fr": "Blanc de poulet",
-            "en": "Chicken breast"
-          },
-          "amount": 500,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "chicken دجاج poulet"
-        },
-        {
-          "name": {
-            "ar": "خبز البرغر",
-            "fr": "Pains burger",
-            "en": "Burger buns"
-          },
-          "amount": 4,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "burger bun خبز burger"
-        },
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "eggs بيض oeufs"
-        },
-        {
-          "name": {
-            "ar": "دقيق",
-            "fr": "Farine",
-            "en": "Flour"
-          },
-          "amount": 100,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "flour دقيق farine"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "قطعي صدور الدجاج إلى شرائح مناسبة للبرغر وتبليها بالملح والفلفل والبابريكا.",
-          "غمسي الدجاج في الدقيق ثم البيض ثم الدقيق مرة أخرى.",
-          "اقلي قطع الدجاج في زيت ساخن حتى تصبح ذهبية وتنضج تماماً.",
-          "ضعي الدجاج في الخبز مع الخس والطماطم والصلصة."
-        ],
-        "fr": [
-          "Coupe les blancs de poulet et assaisonne-les avec du sel, du poivre et du paprika.",
-          "Passe le poulet dans la farine, puis dans les œufs et encore dans la farine.",
-          "Fais frire jusqu'à obtenir une couleur dorée et une cuisson complète.",
-          "Place le poulet dans les pains avec la laitue, les tomates et la sauce."
-        ],
-        "en": [
-          "Slice the chicken breasts and season with salt, pepper and paprika.",
-          "Coat the chicken in flour, then egg, then flour again.",
-          "Fry until golden and fully cooked.",
-          "Place the chicken in the buns with lettuce, tomatoes and sauce."
-        ]
-      }
-    },
-    {
-      "id": "homemade_lasagna",
-      "category": "main",
-      "prepTimeMinutes": 75,
-      "servings": 6,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "لازانيا باللحم المفروم",
-        "fr": "Lasagnes à la viande hachée",
-        "en": "Beef Lasagna"
-      },
-      "description": {
-        "ar": "طبقات من المعكرونة واللحم المفروم وصلصة الطماطم والبشاميل والجبن.",
-        "fr": "Des couches de pâtes, de viande hachée, de sauce tomate, de béchamel et de fromage.",
-        "en": "Layers of pasta, minced beef, tomato sauce, béchamel and cheese."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "شرائح لازانيا",
-            "fr": "Feuilles de lasagne",
-            "en": "Lasagna sheets"
-          },
-          "amount": 250,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "lasagna لازانيا lasagne"
-        },
-        {
-          "name": {
-            "ar": "لحم مفروم",
-            "fr": "Viande hachée",
-            "en": "Ground beef"
-          },
-          "amount": 500,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "ground beef لحم مفروم viande hachée"
-        },
-        {
-          "name": {
-            "ar": "صلصة طماطم",
-            "fr": "Sauce tomate",
-            "en": "Tomato sauce"
-          },
-          "amount": 400,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "tomato sauce صلصة طماطم sauce tomate"
-        },
-        {
-          "name": {
-            "ar": "جبن مبشور",
-            "fr": "Fromage râpé",
-            "en": "Grated cheese"
-          },
-          "amount": 150,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "cheese جبن fromage"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اقلي البصل واللحم المفروم في مقلاة ثم أضيفي صلصة الطماطم والتوابل.",
-          "حضري صلصة البشاميل بالحليب والزبدة والدقيق.",
-          "ضعي طبقة من البشاميل في صينية ثم طبقة لازانيا وطبقة من اللحم، وكرري الطبقات.",
-          "غطي الوجه بالجبن واخبزي في فرن ساخن على 180 درجة حتى يتحمر."
-        ],
-        "fr": [
-          "Fais revenir l'oignon et la viande hachée, puis ajoute la sauce tomate et les épices.",
-          "Prépare une sauce béchamel avec du lait, du beurre et de la farine.",
-          "Alter­ne les couches de béchamel, de lasagnes et de viande dans un plat.",
-          "Ajoute le fromage et fais cuire au four à 180 °C jusqu'à ce que le dessus soit doré."
-        ],
-        "en": [
-          "Sauté the onion and ground beef, then add tomato sauce and spices.",
-          "Prepare béchamel sauce using milk, butter and flour.",
-          "Layer béchamel, lasagna sheets and meat sauce in a baking dish.",
-          "Top with cheese and bake at 180°C until golden."
-        ]
-      }
-    },
-    {
-      "id": "potato_gratin",
-      "category": "main",
-      "prepTimeMinutes": 60,
-      "servings": 4,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "غراتان البطاطا بالجبن",
-        "fr": "Gratin de pommes de terre au fromage",
-        "en": "Cheesy Potato Gratin"
-      },
-      "description": {
-        "ar": "طبق فرنسي كريمي من شرائح البطاطا والحليب والجبن المخبوزة في الفرن.",
-        "fr": "Un plat français crémeux à base de pommes de terre, de lait et de fromage gratiné.",
-        "en": "A creamy French dish made with sliced potatoes, milk and baked cheese."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "بطاطا",
-            "fr": "Pommes de terre",
-            "en": "Potatoes"
-          },
-          "amount": 800,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "potato بطاطا pomme de terre"
-        },
-        {
-          "name": {
-            "ar": "حليب",
-            "fr": "Lait",
-            "en": "Milk"
-          },
-          "amount": 300,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "milk حليب lait"
-        },
-        {
-          "name": {
-            "ar": "جبن مبشور",
-            "fr": "Fromage râpé",
-            "en": "Grated cheese"
-          },
-          "amount": 150,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "cheese جبن fromage"
-        },
-        {
-          "name": {
-            "ar": "كريمة طبخ",
-            "fr": "Crème fraîche",
-            "en": "Cooking cream"
-          },
-          "amount": 150,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "cream كريمة crème"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "قشري البطاطا وقطعيها إلى شرائح رقيقة.",
-          "رتبي البطاطا في صينية مدهونة بالزبدة.",
-          "اخلطي الحليب والكريمة والثوم والملح والفلفل واسكبي المزيج فوق البطاطا.",
-          "أضيفي الجبن واخبزي على 180 درجة لمدة 40 دقيقة تقريباً حتى تنضج البطاطا ويتحمر الوجه."
-        ],
-        "fr": [
-          "Épluche les pommes de terre et coupe-les en fines rondelles.",
-          "Dispose-les dans un plat beurré.",
-          "Mélange le lait, la crème, l'ail, le sel et le poivre, puis verse sur les pommes de terre.",
-          "Ajoute le fromage et fais cuire à 180 °C pendant environ 40 minutes."
-        ],
-        "en": [
-          "Peel the potatoes and slice them thinly.",
-          "Arrange them in a buttered baking dish.",
-          "Mix milk, cream, garlic, salt and pepper, then pour over the potatoes.",
-          "Add cheese and bake at 180°C for about 40 minutes until tender and golden."
-        ]
-      }
-    },
-    {
-      "id": "homemade_pizza",
-      "category": "main",
-      "prepTimeMinutes": 90,
-      "servings": 4,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "بيتزا منزلية بالجبن",
-        "fr": "Pizza maison au fromage",
-        "en": "Homemade Cheese Pizza"
-      },
-      "description": {
-        "ar": "بيتزا منزلية بعجينة هشة وصلصة الطماطم والجبن الذائب.",
-        "fr": "Une pizza maison avec une pâte moelleuse, une sauce tomate et du fromage fondant.",
-        "en": "Homemade pizza with soft dough, tomato sauce and melted cheese."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "دقيق",
-            "fr": "Farine",
-            "en": "Flour"
-          },
-          "amount": 500,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "flour دقيق farine"
-        },
-        {
-          "name": {
-            "ar": "خميرة الخبز",
-            "fr": "Levure boulangère",
-            "en": "Yeast"
-          },
-          "amount": 7,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "yeast خميرة levure"
-        },
-        {
-          "name": {
-            "ar": "صلصة طماطم",
-            "fr": "Sauce tomate",
-            "en": "Tomato sauce"
-          },
-          "amount": 150,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "tomato sauce صلصة tomate"
-        },
-        {
-          "name": {
-            "ar": "جبن موزاريلا",
-            "fr": "Mozzarella",
-            "en": "Mozzarella cheese"
-          },
-          "amount": 200,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "mozzarella موزاريلا mozzarella"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اخلطي الدقيق والخميرة والملح والماء الدافئ والزيت واعجني حتى تحصلي على عجينة طرية.",
-          "غطي العجينة واتركيها تختمر لمدة ساعة.",
-          "افردي العجينة في صينية ووزعي صلصة الطماطم فوقها.",
-          "أضيفي الموزاريلا والإضافات المفضلة ثم اخبزي في فرن ساخن حتى تنضج."
-        ],
-        "fr": [
-          "Mélange la farine, la levure, le sel, l'eau tiède et l'huile. Pétris jusqu'à obtenir une pâte souple.",
-          "Couvre et laisse lever pendant une heure.",
-          "Étale la pâte sur une plaque et ajoute la sauce tomate.",
-          "Ajoute la mozzarella et les garnitures, puis fais cuire dans un four chaud."
-        ],
-        "en": [
-          "Mix flour, yeast, salt, warm water and oil. Knead into a soft dough.",
-          "Cover and let rise for one hour.",
-          "Roll out the dough and spread tomato sauce over it.",
-          "Add mozzarella and toppings, then bake in a hot oven until cooked."
-        ]
-      }
-    },
-    {
-      "id": "lebanese_hummus",
-      "category": "appetizer",
-      "prepTimeMinutes": 15,
-      "servings": 4,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "https://www.themediterraneandish.com/category/lebanese/",
-      "title": {
-        "ar": "حمص بالطحينة",
-        "fr": "Houmous au tahini",
-        "en": "Classic Hummus"
-      },
-      "description": {
-        "ar": "مقبلات شرقية كريمية من الحمص والطحينة والليمون والثوم.",
-        "fr": "Une entrée orientale crémeuse à base de pois chiches, de tahini, de citron et d'ail.",
-        "en": "A creamy Middle Eastern dip made with chickpeas, tahini, lemon and garlic."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "حمص مطبوخ",
-            "fr": "Pois chiches cuits",
-            "en": "Cooked chickpeas"
-          },
-          "amount": 400,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "chickpeas حمص pois chiches"
-        },
-        {
-          "name": {
-            "ar": "طحينة",
-            "fr": "Tahini",
-            "en": "Tahini"
-          },
-          "amount": 3,
-          "unit": {
-            "ar": "ملاعق كبيرة",
-            "fr": "cuillères à soupe",
-            "en": "tablespoons"
-          },
-          "searchKey": "tahini طحينة tahini"
-        },
-        {
-          "name": {
-            "ar": "عصير الليمون",
-            "fr": "Jus de citron",
-            "en": "Lemon juice"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "cuillères à soupe",
-            "en": "tablespoons"
-          },
-          "searchKey": "lemon ليمون citron"
-        },
-        {
-          "name": {
-            "ar": "ثوم",
-            "fr": "Ail",
-            "en": "Garlic"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "فص",
-            "fr": "gousse",
-            "en": "clove"
-          },
-          "searchKey": "garlic ثوم ail"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "ضعي الحمص المطبوخ والطحينة والثوم وعصير الليمون في الخلاط.",
-          "أضيفي قليلاً من الماء البارد والملح.",
-          "اخلطي حتى تحصلي على قوام ناعم وكريمي.",
-          "قدمي الحمص مع زيت الزيتون والبابريكا والخبز."
-        ],
-        "fr": [
-          "Mets les pois chiches, le tahini, l'ail et le jus de citron dans un mixeur.",
-          "Ajoute un peu d'eau froide et du sel.",
-          "Mixe jusqu'à obtenir une texture lisse et crémeuse.",
-          "Sers avec de l'huile d'olive, du paprika et du pain."
-        ],
-        "en": [
-          "Place chickpeas, tahini, garlic and lemon juice in a blender.",
-          "Add a little cold water and salt.",
-          "Blend until smooth and creamy.",
-          "Serve with olive oil, paprika and bread."
-        ]
-      }
-    },
-    {
-      "id": "falafel_001",
-      "category": "appetizer",
-      "prepTimeMinutes": 35,
-      "servings": 4,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "https://www.themediterraneandish.com/category/lebanese/",
-      "title": {
-        "ar": "فلافل مقرمشة",
-        "fr": "Falafels croustillants",
-        "en": "Crispy Falafel"
-      },
-      "description": {
-        "ar": "كرات مقرمشة من الحمص والأعشاب والتوابل تقدم مع صلصة الطحينة.",
-        "fr": "Des boulettes croustillantes de pois chiches, d'herbes et d'épices servies avec une sauce tahini.",
-        "en": "Crispy chickpea balls with herbs and spices, served with tahini sauce."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "حمص منقوع غير مطبوخ",
-            "fr": "Pois chiches secs trempés",
-            "en": "Soaked dried chickpeas"
-          },
-          "amount": 300,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "chickpeas حمص pois chiches"
-        },
-        {
-          "name": {
-            "ar": "بقدونس",
-            "fr": "Persil",
-            "en": "Parsley"
-          },
-          "amount": 30,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "parsley بقدونس persil"
-        },
-        {
-          "name": {
-            "ar": "بصل",
-            "fr": "Oignon",
-            "en": "Onion"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "onion بصل oignon"
-        },
-        {
-          "name": {
-            "ar": "ثوم",
-            "fr": "Ail",
-            "en": "Garlic"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "فصوص",
-            "fr": "gousses",
-            "en": "cloves"
-          },
-          "searchKey": "garlic ثوم ail"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "انقعي الحمص في الماء لمدة 12 ساعة ثم صفيه جيداً.",
-          "اطحني الحمص مع البصل والثوم والبقدونس والكزبرة والتوابل.",
-          "شكلي الخليط إلى كرات صغيرة واتركيه يرتاح في الثلاجة.",
-          "اقلي الفلافل في زيت ساخن حتى تصبح ذهبية ومقرمشة."
-        ],
-        "fr": [
-          "Fais tremper les pois chiches pendant 12 heures puis égoutte-les.",
-          "Mixe les pois chiches avec l'oignon, l'ail, le persil, la coriandre et les épices.",
-          "Forme de petites boulettes et laisse-les reposer au réfrigérateur.",
-          "Fais frire les falafels dans l'huile chaude jusqu'à ce qu'ils soient dorés."
-        ],
-        "en": [
-          "Soak the chickpeas for 12 hours and drain well.",
-          "Blend them with onion, garlic, parsley, coriander and spices.",
-          "Shape into small balls and refrigerate briefly.",
-          "Fry in hot oil until golden and crispy."
-        ]
-      }
-    },
-    {
-      "id": "french_quiche_lorraine",
-      "category": "main",
-      "prepTimeMinutes": 75,
-      "servings": 6,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "https://www.bbcgoodfood.com/recipes/ultimate-quiche-lorraine",
-      "title": {
-        "ar": "كيش لورين الفرنسي",
-        "fr": "Quiche Lorraine",
-        "en": "Quiche Lorraine"
-      },
-      "description": {
-        "ar": "فطيرة فرنسية مالحة محشوة بالبيض والكريمة والجبن واللحم المقدد.",
-        "fr": "Une tarte salée française garnie d'œufs, de crème, de fromage et de lardons.",
-        "en": "A French savory tart filled with eggs, cream, cheese and bacon."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "دقيق",
-            "fr": "Farine",
-            "en": "Flour"
-          },
-          "amount": 175,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "flour دقيق farine"
-        },
-        {
-          "name": {
-            "ar": "زبدة باردة",
-            "fr": "Beurre froid",
-            "en": "Cold butter"
-          },
-          "amount": 100,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "butter زبدة beurre"
-        },
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
-          "amount": 3,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "eggs بيض oeufs"
-        },
-        {
-          "name": {
-            "ar": "كريمة طازجة",
-            "fr": "Crème fraîche",
-            "en": "Cream"
-          },
-          "amount": 200,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "cream كريمة crème"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اخلطي الدقيق والزبدة الباردة وصفار البيض وقليلاً من الماء حتى تتكون عجينة.",
-          "افردي العجينة في قالب واخبزيها جزئياً لمدة 15 دقيقة.",
-          "اخلطي البيض والكريمة والجبن واللحم المقدد المطهو.",
-          "اسكبي الحشوة داخل العجينة واخبزي على 190 درجة حتى يتماسك الوسط ويصبح الوجه ذهبياً."
-        ],
-        "fr": [
-          "Mélange la farine, le beurre froid, le jaune d'œuf et un peu d'eau pour former une pâte.",
-          "Étale la pâte dans un moule et précuis-la pendant 15 minutes.",
-          "Mélange les œufs, la crème, le fromage et les lardons cuits.",
-          "Verse la garniture et cuis à 190 °C jusqu'à ce que le centre soit pris et le dessus doré."
-        ],
-        "en": [
-          "Mix flour, cold butter, egg yolk and a little water to make pastry.",
-          "Roll the pastry into a tin and blind-bake for 15 minutes.",
-          "Mix eggs, cream, cheese and cooked bacon.",
-          "Pour the filling into the pastry and bake at 190°C until set and golden."
-        ]
-      }
-    },
-    {
-      "id": "french_crepes",
-      "category": "dessert",
-      "prepTimeMinutes": 30,
-      "servings": 4,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "https://www.bbcgoodfood.com/recipes/classic-crepes",
-      "title": {
-        "ar": "كريب فرنسي كلاسيكي",
-        "fr": "Crêpes françaises classiques",
-        "en": "Classic French Crepes"
-      },
-      "description": {
-        "ar": "فطائر فرنسية رقيقة يمكن تقديمها بالشوكولاتة أو العسل أو المربى.",
-        "fr": "De fines crêpes françaises à servir avec du chocolat, du miel ou de la confiture.",
-        "en": "Thin French pancakes served with chocolate, honey or jam."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "دقيق",
-            "fr": "Farine",
-            "en": "Flour"
-          },
-          "amount": 140,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "flour دقيق farine"
-        },
-        {
-          "name": {
-            "ar": "حليب",
-            "fr": "Lait",
-            "en": "Milk"
-          },
-          "amount": 200,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "milk حليب lait"
-        },
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "eggs بيض oeufs"
-        },
-        {
-          "name": {
-            "ar": "زبدة",
-            "fr": "Beurre",
-            "en": "Butter"
-          },
-          "amount": 25,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "butter زبدة beurre"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اخلطي الدقيق مع البيض والحليب تدريجياً حتى تحصلي على خليط سائل ناعم.",
-          "أضيفي الزبدة المذابة واتركي الخليط يرتاح لمدة 30 دقيقة.",
-          "سخني مقلاة غير لاصقة وادهنيها بقليل من الزبدة.",
-          "اسكبي كمية صغيرة من الخليط ووزعيها، ثم اقلبي الكريب عندما يجف سطحه."
-        ],
-        "fr": [
-          "Mélange la farine avec les œufs et le lait progressivement jusqu'à obtenir une pâte lisse.",
-          "Ajoute le beurre fondu et laisse reposer 30 minutes.",
-          "Chauffe une poêle antiadhésive et beurre-la légèrement.",
-          "Verse une petite louche de pâte et retourne la crêpe lorsque la surface est prise."
-        ],
-        "en": [
-          "Gradually whisk flour, eggs and milk until smooth.",
-          "Add melted butter and rest the batter for 30 minutes.",
-          "Heat a non-stick pan and lightly grease it.",
-          "Pour in a small amount of batter and flip when the surface is set."
-        ]
-      }
-    },
-    {
-      "id": "chocolate_cake",
-      "category": "dessert",
-      "prepTimeMinutes": 50,
-      "servings": 8,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "كيكة الشوكولاتة",
-        "fr": "Gâteau au chocolat",
-        "en": "Chocolate Cake"
-      },
-      "description": {
-        "ar": "كيكة طرية وغنية بنكهة الشوكولاتة مناسبة للمناسبات والحلويات اليومية.",
-        "fr": "Un gâteau moelleux et riche en chocolat, parfait pour les occasions et les desserts quotidiens.",
-        "en": "A soft and rich chocolate cake, perfect for celebrations and everyday desserts."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "دقيق",
-            "fr": "Farine",
-            "en": "Flour"
-          },
-          "amount": 200,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "flour دقيق farine"
-        },
-        {
-          "name": {
-            "ar": "سكر",
-            "fr": "Sucre",
-            "en": "Sugar"
-          },
-          "amount": 180,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "sugar سكر sucre"
-        },
-        {
-          "name": {
-            "ar": "كاكاو",
-            "fr": "Cacao",
-            "en": "Cocoa powder"
-          },
-          "amount": 50,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "cocoa كاكاو cacao"
-        },
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
-          "amount": 3,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "eggs بيض oeufs"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اخفقي البيض مع السكر حتى يصبح الخليط فاتح اللون.",
-          "أضيفي الزيت والحليب ثم الدقيق والكاكاو والخميرة.",
-          "اسكبي الخليط في قالب مدهون بالزبدة.",
-          "اخبزي في فرن محمى على 180 درجة لمدة 30 إلى 35 دقيقة."
-        ],
-        "fr": [
-          "Fouette les œufs avec le sucre jusqu'à obtenir un mélange clair.",
-          "Ajoute l'huile, le lait, la farine, le cacao et la levure chimique.",
-          "Verse la pâte dans un moule beurré.",
-          "Fais cuire au four à 180 °C pendant 30 à 35 minutes."
-        ],
-        "en": [
-          "Beat the eggs and sugar until pale.",
-          "Add oil, milk, flour, cocoa and baking powder.",
-          "Pour the batter into a greased cake tin.",
-          "Bake at 180°C for 30 to 35 minutes."
-        ]
-      }
-    },
-    {
-      "id": "classic_tiramisu",
-      "category": "dessert",
-      "prepTimeMinutes": 30,
-      "servings": 6,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "تيراميسو إيطالي",
-        "fr": "Tiramisu italien",
-        "en": "Italian Tiramisu"
-      },
-      "description": {
-        "ar": "حلوى إيطالية باردة بطبقات من البسكويت والقهوة وكريمة الماسكاربوني.",
-        "fr": "Un dessert italien froid composé de biscuits imbibés de café et de crème mascarpone.",
-        "en": "A chilled Italian dessert with coffee-soaked biscuits and mascarpone cream."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "جبن ماسكاربوني",
-            "fr": "Mascarpone",
-            "en": "Mascarpone cheese"
-          },
-          "amount": 250,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "mascarpone ماسكاربوني mascarpone"
-        },
-        {
-          "name": {
-            "ar": "بسكويت ليدي فينغر",
-            "fr": "Biscuits à la cuillère",
-            "en": "Ladyfinger biscuits"
-          },
-          "amount": 200,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "ladyfingers بسكويت biscuits"
-        },
-        {
-          "name": {
-            "ar": "قهوة مركزة",
-            "fr": "Café fort",
-            "en": "Strong coffee"
-          },
-          "amount": 200,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "coffee قهوة café"
-        },
-        {
-          "name": {
-            "ar": "سكر",
-            "fr": "Sucre",
-            "en": "Sugar"
-          },
-          "amount": 80,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "sugar سكر sucre"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "حضري القهوة واتركيها تبرد.",
-          "اخفقي صفار البيض مع السكر ثم أضيفي الماسكاربوني حتى تحصلي على كريمة ناعمة.",
-          "اغمسي البسكويت بسرعة في القهوة ورتبيه في طبق.",
-          "وزعي طبقة من الكريمة ثم كرري الطبقات، ورشي الكاكاو وضعي الحلوى في الثلاجة عدة ساعات."
-        ],
-        "fr": [
-          "Prépare le café et laisse-le refroidir.",
-          "Fouette les jaunes d'œufs avec le sucre puis incorpore le mascarpone.",
-          "Trempe rapidement les biscuits dans le café et dispose-les dans un plat.",
-          "Ajoute une couche de crème, répète les couches, saupoudre de cacao et réfrigère plusieurs heures."
-        ],
-        "en": [
-          "Prepare the coffee and let it cool.",
-          "Beat the egg yolks with sugar and mix in the mascarpone.",
-          "Quickly dip the biscuits in coffee and arrange them in a dish.",
-          "Add a layer of cream, repeat the layers, dust with cocoa and chill for several hours."
-        ]
-      }
-    },
-    {
-      "id": "apple_pie",
-      "category": "dessert",
-      "prepTimeMinutes": 65,
-      "servings": 8,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "فطيرة التفاح",
-        "fr": "Tarte aux pommes",
-        "en": "Apple Pie"
-      },
-      "description": {
-        "ar": "فطيرة مقرمشة محشوة بالتفاح والقرفة والسكر.",
-        "fr": "Une tarte croustillante garnie de pommes, de cannelle et de sucre.",
-        "en": "A crispy pastry filled with apples, cinnamon and sugar."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "تفاح",
-            "fr": "Pommes",
-            "en": "Apples"
-          },
-          "amount": 4,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "apple تفاح pomme"
-        },
-        {
-          "name": {
-            "ar": "دقيق",
-            "fr": "Farine",
-            "en": "Flour"
-          },
-          "amount": 250,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "flour دقيق farine"
-        },
-        {
-          "name": {
-            "ar": "زبدة",
-            "fr": "Beurre",
-            "en": "Butter"
-          },
-          "amount": 125,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "butter زبدة beurre"
-        },
-        {
-          "name": {
-            "ar": "سكر",
-            "fr": "Sucre",
-            "en": "Sugar"
-          },
-          "amount": 100,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "sugar سكر sucre"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اخلطي الدقيق مع الزبدة والسكر وقليل من الماء حتى تتكون عجينة.",
-          "قشري التفاح وقطعيه إلى شرائح ثم اخلطيه مع السكر والقرفة.",
-          "افردي نصف العجينة في قالب وضعي فوقها حشوة التفاح.",
-          "غطي بالتبقية واخبزي على 180 درجة حتى تصبح ذهبية."
-        ],
-        "fr": [
-          "Mélange la farine avec le beurre, le sucre et un peu d'eau pour former une pâte.",
-          "Épluche les pommes, coupe-les en tranches et mélange-les avec le sucre et la cannelle.",
-          "Étale la moitié de la pâte dans un moule et ajoute la garniture aux pommes.",
-          "Couvre avec le reste de la pâte et fais cuire à 180 °C jusqu'à ce que la tarte soit dorée."
-        ],
-        "en": [
-          "Mix flour, butter, sugar and a little water to make pastry.",
-          "Peel and slice the apples, then mix with sugar and cinnamon.",
-          "Place half the pastry in a tin and add the apple filling.",
-          "Cover with the remaining pastry and bake at 180°C until golden."
-        ]
-      }
-    },
-    {
-      "id": "banana_pancakes",
-      "category": "breakfast",
-      "prepTimeMinutes": 20,
-      "servings": 3,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "بان كيك بالموز",
-        "fr": "Pancakes à la banane",
-        "en": "Banana Pancakes"
-      },
-      "description": {
-        "ar": "فطائر طرية بالموز مناسبة للفطور وتقدم مع العسل أو الفواكه.",
-        "fr": "Des pancakes moelleux à la banane, parfaits pour le petit-déjeuner avec du miel ou des fruits.",
-        "en": "Soft banana pancakes, perfect for breakfast with honey or fruit."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "موز ناضج",
-            "fr": "Banane mûre",
-            "en": "Ripe banana"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "banana موز banane"
-        },
-        {
-          "name": {
-            "ar": "دقيق",
-            "fr": "Farine",
-            "en": "Flour"
-          },
-          "amount": 150,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "flour دقيق farine"
-        },
-        {
-          "name": {
-            "ar": "حليب",
-            "fr": "Lait",
-            "en": "Milk"
-          },
-          "amount": 120,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "milk حليب lait"
-        },
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œuf",
-            "en": "Egg"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "egg بيض oeuf"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اهرسي الموز في وعاء باستخدام شوكة.",
-          "أضيفي البيض والحليب ثم الدقيق والخميرة واخلطي جيداً.",
-          "سخني مقلاة غير لاصقة وادهنيها بقليل من الزبدة.",
-          "اسكبي دوائر صغيرة من الخليط واطهيها من الجانبين حتى تصبح ذهبية."
-        ],
-        "fr": [
-          "Écrase les bananes dans un bol avec une fourchette.",
-          "Ajoute l'œuf, le lait, la farine et la levure puis mélange.",
-          "Chauffe une poêle antiadhésive avec un peu de beurre.",
-          "Verse de petits cercles de pâte et cuis des deux côtés jusqu'à ce qu'ils soient dorés."
-        ],
-        "en": [
-          "Mash the bananas in a bowl with a fork.",
-          "Add the egg, milk, flour and baking powder, then mix well.",
-          "Heat a non-stick pan with a little butter.",
-          "Pour small circles of batter and cook on both sides until golden."
-        ]
-      }
-    },
-    {
-      "id": "lentil_soup",
-      "category": "soup",
-      "prepTimeMinutes": 40,
-      "servings": 4,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "شوربة العدس",
-        "fr": "Soupe de lentilles",
-        "en": "Lentil Soup"
-      },
-      "description": {
-        "ar": "شوربة دافئة ومغذية من العدس والجزر والبصل والتوابل.",
-        "fr": "Une soupe chaude et nutritive aux lentilles, carottes, oignons et épices.",
-        "en": "A warm and nutritious soup made with lentils, carrots, onions and spices."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "عدس أحمر",
-            "fr": "Lentilles corail",
-            "en": "Red lentils"
-          },
-          "amount": 250,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "lentils عدس lentilles"
-        },
-        {
-          "name": {
-            "ar": "جزر",
-            "fr": "Carotte",
-            "en": "Carrot"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "carrot جزر carotte"
-        },
-        {
-          "name": {
-            "ar": "بصل",
-            "fr": "Oignon",
-            "en": "Onion"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "onion بصل oignon"
-        },
-        {
-          "name": {
-            "ar": "مرق خضروات",
-            "fr": "Bouillon de légumes",
-            "en": "Vegetable stock"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "لتر",
-            "fr": "litre",
-            "en": "liter"
-          },
-          "searchKey": "vegetable stock مرق bouillon"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اغسلي العدس جيداً وقطعي الجزر والبصل.",
-          "اقلي البصل في قليل من الزيت ثم أضيفي الجزر والعدس.",
-          "أضيفي المرق والتوابل واتركي المكونات تطهى لمدة 25 دقيقة.",
-          "اخلطي الشوربة بالخلاط حتى تصبح ناعمة ثم قدميها ساخنة."
-        ],
-        "fr": [
-          "Lave les lentilles et coupe la carotte et l'oignon.",
-          "Fais revenir l'oignon dans un peu d'huile puis ajoute la carotte et les lentilles.",
-          "Ajoute le bouillon et les épices, puis laisse cuire 25 minutes.",
-          "Mixe la soupe jusqu'à obtenir une texture lisse et sers chaud."
-        ],
-        "en": [
-          "Rinse the lentils and chop the carrot and onion.",
-          "Sauté the onion in a little oil, then add the carrot and lentils.",
-          "Add the stock and spices, then simmer for 25 minutes.",
-          "Blend until smooth and serve hot."
-        ]
-      }
-    },
-    {
-      "id": "greek_salad",
-      "category": "salad",
-      "prepTimeMinutes": 15,
-      "servings": 4,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "سلطة يونانية",
-        "fr": "Salade grecque",
-        "en": "Greek Salad"
-      },
-      "description": {
-        "ar": "سلطة متوسطية منعشة بالطماطم والخيار والزيتون وجبن الفيتا.",
-        "fr": "Une salade méditerranéenne fraîche avec tomates, concombre, olives et feta.",
-        "en": "A refreshing Mediterranean salad with tomatoes, cucumber, olives and feta cheese."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "طماطم",
-            "fr": "Tomates",
-            "en": "Tomatoes"
-          },
-          "amount": 3,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "tomato طماطم tomate"
-        },
-        {
-          "name": {
-            "ar": "خيار",
-            "fr": "Concombre",
-            "en": "Cucumber"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "cucumber خيار concombre"
-        },
-        {
-          "name": {
-            "ar": "جبن فيتا",
-            "fr": "Feta",
-            "en": "Feta cheese"
-          },
-          "amount": 150,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "feta جبن feta"
-        },
-        {
-          "name": {
-            "ar": "زيتون أسود",
-            "fr": "Olives noires",
-            "en": "Black olives"
-          },
-          "amount": 80,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "black olives زيتون olives"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اغسلي الطماطم والخيار وقطعيهما إلى مكعبات.",
-          "قطعي البصل إلى شرائح وأضيفي الزيتون الأسود.",
-          "أضيفي جبن الفيتا المقطع.",
-          "تبلي بزيت الزيتون وعصير الليمون والأوريغانو ثم قدمي السلطة."
-        ],
-        "fr": [
-          "Lave les tomates et le concombre puis coupe-les en dés.",
-          "Coupe l'oignon en lamelles et ajoute les olives noires.",
-          "Ajoute la feta coupée en morceaux.",
-          "Assaisonne avec l'huile d'olive, le citron et l'origan."
-        ],
-        "en": [
-          "Wash and dice the tomatoes and cucumber.",
-          "Slice the onion and add the black olives.",
-          "Add the chopped feta cheese.",
-          "Season with olive oil, lemon juice and oregano, then serve."
-        ]
-      }
-    },
-    {
-      "id": "chicken_curry",
-      "category": "main",
-      "prepTimeMinutes": 40,
-      "servings": 4,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "دجاج بالكاري",
-        "fr": "Poulet au curry",
-        "en": "Chicken Curry"
-      },
-      "description": {
-        "ar": "قطع دجاج مطهوة في صلصة كريمية بالكاري تقدم مع الأرز.",
-        "fr": "Des morceaux de poulet cuits dans une sauce crémeuse au curry, servis avec du riz.",
-        "en": "Chicken pieces cooked in a creamy curry sauce and served with rice."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "صدر دجاج",
-            "fr": "Blanc de poulet",
-            "en": "Chicken breast"
-          },
-          "amount": 500,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "chicken دجاج poulet"
-        },
-        {
-          "name": {
-            "ar": "حليب جوز الهند",
-            "fr": "Lait de coco",
-            "en": "Coconut milk"
-          },
-          "amount": 200,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "coconut milk جوز الهند lait coco"
-        },
-        {
-          "name": {
-            "ar": "بصل",
-            "fr": "Oignon",
-            "en": "Onion"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "onion بصل oignon"
-        },
-        {
-          "name": {
-            "ar": "مسحوق الكاري",
-            "fr": "Poudre de curry",
-            "en": "Curry powder"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "ملعقة صغيرة",
-            "fr": "cuillères à café",
-            "en": "teaspoons"
-          },
-          "searchKey": "curry كاري curry"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "قطعي الدجاج إلى مكعبات صغيرة.",
-          "اقلي البصل في الزيت ثم أضيفي الدجاج والكاري وقلبي حتى يتغير لونه.",
-          "أضيفي حليب جوز الهند والملح والفلفل.",
-          "اتركي المزيج يطهى على نار هادئة حتى ينضج الدجاج وتتكون صلصة كريمية."
-        ],
-        "fr": [
-          "Coupe le poulet en petits morceaux.",
-          "Fais revenir l'oignon dans l'huile, ajoute le poulet et le curry.",
-          "Verse le lait de coco, puis ajoute le sel et le poivre.",
-          "Laisse mijoter jusqu'à ce que le poulet soit cuit et que la sauce épaississe."
-        ],
-        "en": [
-          "Cut the chicken into small pieces.",
-          "Sauté the onion in oil, add chicken and curry powder.",
-          "Pour in coconut milk and season with salt and pepper.",
-          "Simmer until the chicken is cooked and the sauce becomes creamy."
-        ]
-      }
-    },
-    {
-      "id": "beef_meatballs",
-      "category": "main",
-      "prepTimeMinutes": 40,
-      "servings": 4,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "كرات اللحم بصلصة الطماطم",
-        "fr": "Boulettes de viande à la sauce tomate",
-        "en": "Meatballs in Tomato Sauce"
-      },
-      "description": {
-        "ar": "كرات لحم متبلة مطهوة في صلصة طماطم غنية تقدم مع الأرز أو المعكرونة.",
-        "fr": "Des boulettes de viande épicées cuites dans une sauce tomate, servies avec du riz ou des pâtes.",
-        "en": "Seasoned meatballs simmered in a rich tomato sauce, served with rice or pasta."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "لحم مفروم",
-            "fr": "Viande hachée",
-            "en": "Ground beef"
-          },
-          "amount": 500,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "ground beef لحم مفروم viande hachée"
-        },
-        {
-          "name": {
-            "ar": "بصل",
-            "fr": "Oignon",
-            "en": "Onion"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "onion بصل oignon"
-        },
-        {
-          "name": {
-            "ar": "طماطم مطحونة",
-            "fr": "Tomates mixées",
-            "en": "Crushed tomatoes"
-          },
-          "amount": 400,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "tomatoes طماطم tomates"
-        },
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œuf",
-            "en": "Egg"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "egg بيض oeuf"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اخلطي اللحم المفروم مع البصل المبشور والبيض والتوابل.",
-          "شكلي الخليط إلى كرات متوسطة الحجم.",
-          "حمري الكرات في مقلاة بقليل من الزيت.",
-          "أضيفي الطماطم والتوابل واتركي كرات اللحم تطهى في الصلصة لمدة 20 دقيقة."
-        ],
-        "fr": [
-          "Mélange la viande hachée avec l'oignon râpé, l'œuf et les épices.",
-          "Forme des boulettes de taille moyenne.",
-          "Fais dorer les boulettes dans une poêle avec un peu d'huile.",
-          "Ajoute les tomates et les épices, puis laisse mijoter pendant 20 minutes."
-        ],
-        "en": [
-          "Mix ground beef with grated onion, egg and spices.",
-          "Shape the mixture into medium-sized balls.",
-          "Brown the meatballs in a pan with a little oil.",
-          "Add tomatoes and spices, then simmer for 20 minutes."
-        ]
-      }
-    },
-    {
-      "id": "chicken_fried_rice",
-      "category": "main",
-      "prepTimeMinutes": 30,
-      "servings": 4,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "أرز مقلي بالدجاج والخضروات",
-        "fr": "Riz sauté au poulet et légumes",
-        "en": "Chicken Fried Rice"
-      },
-      "description": {
-        "ar": "طبق سريع من الأرز والدجاج والبيض والخضروات المطهوة في المقلاة.",
-        "fr": "Un plat rapide de riz, poulet, œufs et légumes sautés à la poêle.",
-        "en": "A quick dish of rice, chicken, eggs and vegetables stir-fried together."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "أرز مطبوخ",
-            "fr": "Riz cuit",
-            "en": "Cooked rice"
-          },
-          "amount": 400,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "rice أرز riz"
-        },
-        {
-          "name": {
-            "ar": "صدر دجاج",
-            "fr": "Blanc de poulet",
-            "en": "Chicken breast"
-          },
-          "amount": 250,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "chicken دجاج poulet"
-        },
-        {
-          "name": {
-            "ar": "جزر",
-            "fr": "Carotte",
-            "en": "Carrot"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "carrot جزر carotte"
-        },
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
-          "amount": 2,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "eggs بيض oeufs"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "قطعي الدجاج والجزر إلى مكعبات صغيرة.",
-          "اطهي الدجاج في مقلاة ساخنة مع الزيت حتى ينضج.",
-          "أضيفي الجزر ثم البيض وقلبي حتى ينضج.",
-          "أضيفي الأرز المطبوخ وصلصة الصويا وقلبي المكونات جيداً."
-        ],
-        "fr": [
-          "Coupe le poulet et la carotte en petits dés.",
-          "Fais cuire le poulet dans une poêle chaude avec de l'huile.",
-          "Ajoute la carotte puis les œufs et mélange jusqu'à cuisson.",
-          "Ajoute le riz cuit et la sauce soja, puis mélange bien."
-        ],
-        "en": [
-          "Dice the chicken and carrot into small pieces.",
-          "Cook the chicken in a hot pan with oil until done.",
-          "Add the carrot and eggs, stirring until cooked.",
-          "Add cooked rice and soy sauce, then stir everything together."
-        ]
-      }
-    },
-    {
-      "id": "vegetable_samosa",
-      "category": "appetizer",
-      "prepTimeMinutes": 45,
-      "servings": 6,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "sourceUrl": "",
-      "title": {
-        "ar": "سمبوسة بالخضروات",
-        "fr": "Samoussas aux légumes",
-        "en": "Vegetable Samosas"
-      },
-      "description": {
-        "ar": "مثلثات مقرمشة محشوة بالبطاطا والبازلاء والتوابل.",
-        "fr": "Des triangles croustillants farcis de pommes de terre, de petits pois et d'épices.",
-        "en": "Crispy pastry triangles filled with potatoes, peas and spices."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "بطاطا",
-            "fr": "Pommes de terre",
-            "en": "Potatoes"
-          },
-          "amount": 300,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "potato بطاطا pomme de terre"
-        },
-        {
-          "name": {
-            "ar": "بازلاء",
-            "fr": "Petits pois",
-            "en": "Peas"
-          },
-          "amount": 100,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "peas بازلاء petits pois"
-        },
-        {
-          "name": {
-            "ar": "بصل",
-            "fr": "Oignon",
-            "en": "Onion"
-          },
-          "amount": 1,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "onion بصل oignon"
-        },
-        {
-          "name": {
-            "ar": "أوراق السمبوسة",
-            "fr": "Feuilles de samoussa",
-            "en": "Samosa wrappers"
-          },
-          "amount": 12,
-          "unit": {
-            "ar": "ورقة",
-            "fr": "feuilles",
-            "en": "sheets"
-          },
-          "searchKey": "samosa wrappers عجينة السمبوسة feuilles"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "اسلقي البطاطا واهرسيها ثم اخلطيها مع البازلاء.",
-          "اقلي البصل مع الكاري والكمون وأضيفيه إلى البطاطا.",
-          "احشي أوراق السمبوسة واطويها على شكل مثلثات.",
-          "اقلي السمبوسة حتى تصبح ذهبية ومقرمشة."
-        ],
-        "fr": [
-          "Fais cuire les pommes de terre et écrase-les avec les petits pois.",
-          "Fais revenir l'oignon avec le curry et le cumin puis ajoute-le aux pommes de terre.",
-          "Garnis les feuilles de samoussa et plie-les en triangles.",
-          "Fais frire jusqu'à obtenir une couleur dorée et une texture croustillante."
-        ],
-        "en": [
-          "Boil and mash the potatoes, then mix with the peas.",
-          "Sauté onion with curry and cumin and add to the potato mixture.",
-          "Fill the samosa wrappers and fold into triangles.",
-          "Fry until golden and crispy."
-        ]
-      }
-    },
-    {
       "id": "oumwalid_cauliflower_potato_gratin",
       "category": "main",
       "prepTimeMinutes": 20,
       "servings": 4,
       "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "title": {
-        "ar": "كراتان الشوفلور والبطاطا بدون لحم",
-        "fr": "Gratin de chou-fleur et pommes de terre sans viande",
-        "en": "Meatless Cauliflower and Potato Gratin"
-      },
-      "description": {
-        "ar": "وصفة كراتان اقتصادية وسريعة بدون لحوم، تعتمد على الشوفلور المغلي والبطاطا المقلية مع صلصة البيشاميل بالجبن والثوم.",
-        "fr": "Une recette de gratin économique et rapide sans viande, à base de chou-fleur bouilli et pommes de terre frites avec une sauce béchamel au fromage et à l'ail.",
-        "en": "An economical and quick meatless gratin recipe featuring boiled cauliflower and fried potatoes with a cheesy garlic béchamel sauce."
-      },
+      "youtubeUrl": "https://www.youtube.com/watch?v=Fx1XCVDpCo0",
+      "imageUrl": "https://img.youtube.com/vi/Fx1XCVDpCo0/hqdefault.jpg",
+      "title": "كراتان الشوفلور والبطاطا بدون لحم",
+      "description": "وصفة كراتان اقتصادية وسريعة بدون لحوم، تعتمد على الشوفلور المغلي والبطاطا المقلية مع صلصة البيشاميل بالجبن والثوم.",
       "ingredients": [
         {
-          "name": {
-            "ar": "شوفلور (قرنبيط)",
-            "fr": "Chou-fleur",
-            "en": "Cauliflower"
-          },
+          "name": "شوفلور (قرنبيط)",
           "amount": 1.0,
-          "unit": {
-            "ar": "رأس صغير",
-            "fr": "petite tête",
-            "en": "small head"
-          },
-          "searchKey": "Cauliflower Chou-fleur شوفلور قرنبيط"
+          "unit": "رأس صغير",
+          "searchKey": "شوفلور (قرنبيط)"
         },
         {
-          "name": {
-            "ar": "بطاطا مقلية دوائر",
-            "fr": "Pommes de terre frites en rondelles",
-            "en": "Fried potato slices"
-          },
+          "name": "بطاطا مقلية دوائر",
           "amount": 3.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Potato Pomme de terre بطاطا"
+          "unit": "حبات",
+          "searchKey": "بطاطا مقلية دوائر"
         },
         {
-          "name": {
-            "ar": "ورق غار (رند)",
-            "fr": "Feuilles de laurier",
-            "en": "Bay leaves"
-          },
+          "name": "ورق غار (رند)",
           "amount": 2.0,
-          "unit": {
-            "ar": "وريقات",
-            "fr": "feuilles",
-            "en": "leaves"
-          },
-          "searchKey": "Bay leaf Laurier رند ورق غار"
+          "unit": "وريقات",
+          "searchKey": "ورق غار (رند)"
         },
         {
-          "name": {
-            "ar": "ثوم",
-            "fr": "Ail",
-            "en": "Garlic"
-          },
+          "name": "ثوم",
           "amount": 2.0,
-          "unit": {
-            "ar": "فصوص",
-            "fr": "gousses",
-            "en": "cloves"
-          },
-          "searchKey": "Garlic Ail ثوم"
+          "unit": "فصوص",
+          "searchKey": "ثوم"
         },
         {
-          "name": {
-            "ar": "مارغارين",
-            "fr": "Margarine",
-            "en": "Margarine"
-          },
+          "name": "مارغارين",
           "amount": 1.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Margarine Margarine مارغارين"
+          "unit": "ملعقة كبيرة",
+          "searchKey": "مارغارين"
         },
         {
-          "name": {
-            "ar": "فرينة (طحين)",
-            "fr": "Farine",
-            "en": "Flour"
-          },
+          "name": "فرينة (طحين)",
           "amount": 2.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Flour Farine فرينة طحين"
+          "unit": "ملعقة كبيرة",
+          "searchKey": "فرينة (طحين)"
         },
         {
-          "name": {
-            "ar": "حليب",
-            "fr": "Lait",
-            "en": "Milk"
-          },
+          "name": "حليب",
           "amount": 500.0,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "Milk Lait حليب"
+          "unit": "مل",
+          "searchKey": "حليب"
         },
         {
-          "name": {
-            "ar": "جبن طري",
-            "fr": "Fromage fondu",
-            "en": "Cream cheese"
-          },
+          "name": "جبن طري",
           "amount": 1.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Cheese Fromage جبن"
+          "unit": "ملعقة كبيرة",
+          "searchKey": "جبن طري"
         },
         {
-          "name": {
-            "ar": "جبن شيدر مبشور",
-            "fr": "Fromage cheddar râpé",
-            "en": "Grated cheddar cheese"
-          },
+          "name": "جبن شيدر مبشور",
           "amount": 50.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Cheddar Cheddar شيدر جبن مبشور"
+          "unit": "غ",
+          "searchKey": "جبن شيدر مبشور"
         }
       ],
-      "steps": {
-        "ar": [
-          "نغلي قطع الشوفلور في ماء مملح مع ورق الغار وفصوص الثوم بقشورها حتى ينضج، ثم نصفيه.",
-          "نضع طبقة من البطاطا المقلية دوائر في صينية الفرن، ونوزع فوقها قطع الشوفلور المغلي.",
-          "نحضر الصلصة بتحميص الفرينة مع المارغارين ثم نضيف الحليب تدريجياً مع التنسيم بالملح والفلفل الأسود وهرس فصوص الثوم المغلية وإضافة الجبن الطري.",
-          "نفرغ صلصة البيشاميل فوق الشوفلور والبطاطا ونرش الجبن المبشور على الوجه.",
-          "ندخل الصينية للفرن حتى تتحمر وتتجمر ثم تقدم ساخنة."
-        ],
-        "fr": [
-          "Faire bouillir les fleurettes de chou-fleur dans de l'eau salée avec le laurier et les gousses d'ail entières jusqu'à cuisson, puis égoutter.",
-          "Disposer une couche de rondelles de pommes de terre frites dans un plat à four, puis répartir le chou-fleur par-dessus.",
-          "Préparer la sauce en torréfiant la farine dans la margarine, ajouter le lait progressivement, assaisonner de sel et poivre, écraser l'ail bouilli et incorporer le fromage fondu.",
-          "Verser la béchamel sur le chou-fleur et les pommes de terre, puis parsemer de fromage râpé.",
-          "Enfourner jusqu'à ce que le gratin soit bien doré et gratiné, puis servir chaud."
-        ],
-        "en": [
-          "Boil cauliflower florets in salted water with bay leaves and unpeeled garlic cloves until tender, then drain.",
-          "Arrange a layer of fried potato slices in a baking dish and spread the boiled cauliflower florets on top.",
-          "Make the sauce by toasting flour in margarine, gradually whisking in milk, seasoning with salt and pepper, mashing the boiled garlic, and melting in cream cheese.",
-          "Pour the béchamel sauce over the cauliflower and potatoes, then top with grated cheddar cheese.",
-          "Bake in the oven until golden brown and bubbly, then serve warm."
-        ]
-      },
-      "sourceUrl": ""
-    },
-    {
-      "id": "oumwalid_chocolate_banana_dessert",
-      "category": "dessert",
-      "prepTimeMinutes": 15,
-      "servings": 6,
-      "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=A8vNis6Yy4Q",
-      "imageUrl": "https://img.youtube.com/vi/A8vNis6Yy4Q/hqdefault.jpg",
-      "title": {
-        "ar": "تحلية الشوكولا والموز الخفيفة",
-        "fr": "Dessert léger au chocolat et à la banane",
-        "en": "Light Chocolate Banana Dessert"
-      },
-      "description": {
-        "ar": "تحلية باردة خفيفة في كؤوس بمكونات بسيطة، تتكون من طبقات البسكويت، الموز، الكراميل وكريمة الشوكولا الناعمة.",
-        "fr": "Un dessert frais et léger en verrines avec des ingrédients simples, composé de couches de biscuits, de banane, de caramel et d'une crème au chocolat onctueuse.",
-        "en": "A light and chilled verrine dessert with simple ingredients, layered with biscuits, banana slices, caramel, and smooth chocolate cream."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "بسكويت مطحون",
-            "fr": "Biscuits moulus",
-            "en": "Crushed biscuits"
-          },
-          "amount": 200.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Biscuit Biscuit بسكويت"
-        },
-        {
-          "name": {
-            "ar": "مارغارين ذائبة",
-            "fr": "Margarine fondue",
-            "en": "Melted margarine"
-          },
-          "amount": 2.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Margarine Margarine مارغارين"
-        },
-        {
-          "name": {
-            "ar": "موز",
-            "fr": "Bananes",
-            "en": "Bananas"
-          },
-          "amount": 2.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Banana Banane موز"
-        },
-        {
-          "name": {
-            "ar": "صوص كراميل",
-            "fr": "Sauce caramel",
-            "en": "Caramel sauce"
-          },
-          "amount": 1.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Caramel Caramel كراميل"
-        },
-        {
-          "name": {
-            "ar": "حليب",
-            "fr": "Lait",
-            "en": "Milk"
-          },
-          "amount": 500.0,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "Milk Lait حليب"
-        },
-        {
-          "name": {
-            "ar": "سكر",
-            "fr": "Sucre",
-            "en": "Sugar"
-          },
-          "amount": 4.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Sugar Sucre سكر"
-        },
-        {
-          "name": {
-            "ar": "مايزينا (نشا)",
-            "fr": "Fécule de maïs",
-            "en": "Cornstarch"
-          },
-          "amount": 2.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Cornstarch Fécule de maïs مايزينا نشا"
-        },
-        {
-          "name": {
-            "ar": "كاكاو بني مر",
-            "fr": "Cacao amer",
-            "en": "Unsweetened cocoa powder"
-          },
-          "amount": 2.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Cocoa Cacao كاكاو"
-        },
-        {
-          "name": {
-            "ar": "شوكولا بالحليب",
-            "fr": "Chocolat au lait",
-            "en": "Milk chocolate"
-          },
-          "amount": 100.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Chocolate Chocolat شوكولا"
-        },
-        {
-          "name": {
-            "ar": "ماء بارد",
-            "fr": "Eau froide",
-            "en": "Cold water"
-          },
-          "amount": 0.5,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Water Eau ماء"
-        }
+      "steps": [
+        "نغلي قطع الشوفلور في ماء مملح مع ورق الغار وفصوص الثوم بقشورها حتى ينضج، ثم نصفيه.",
+        "نضع طبقة من البطاطا المقلية دوائر في صينية الفرن، ونوزع فوقها قطع الشوفلور المغلي.",
+        "نحضر الصلصة بتحميص الفرينة مع المارغارين ثم نضيف الحليب تدريجياً مع التنسيم بالملح والفلفل الأسود وهرس فصوص الثوم المغلية وإضافة الجبن الطري.",
+        "نفرغ صلصة البيشاميل فوق الشوفلور والبطاطا ونرش الجبن المبشور على الوجه.",
+        "ندخل الصينية للفرن حتى تتحمر وتتجمر ثم تقدم ساخنة."
       ],
-      "steps": {
-        "ar": [
-          "نطحن البسكويت ونخلطه مع المارغارين الذائبة ونوزعه في الكؤوس دون الضغط عليه.",
-          "نضيف دوائر الموز والقليل من صوص الكراميل فوق طبقة البسكويت.",
-          "نخلط الحليب، السكر، المايزينا، والكاكاو بارد في بارد، ثم نضع الخليط على النار حتى يغلي ويستوي القوام.",
-          "نرفع الكريمة عن النار ونضيف الشوكولا بالحليب ونحرك حتى تذوب، ثم نضيف الماء البارد ونخلط بالميكسور للحصول على قوام خفيف.",
-          "نفرغ الكريمة في الكؤوس ندخلها الثلاجة لتبرد تماماً، ثم نزين بشرائح الموز المكرملة والمكسرات."
-        ],
-        "fr": [
-          "Moudre les biscuits, les mélanger avec la margarine fondue et les répartir dans des verrines sans tasser.",
-          "Ajouter des rondelles de banane et un filet de sauce caramel sur la couche de biscuit.",
-          "Mélanger à froid le lait, le sucre, la fécule et le cacao, puis porter à ébullition sur feu moyen jusqu'à épaississement.",
-          "Hors du feu, ajouter le chocolat au lait et mélanger pour le fondre, puis verser l'eau froide et mixer pour obtenir une texture légère.",
-          "Verser la crème dans les verrines, placer au frais jusqu'à refroidissement complet, puis décorer de rondelles de banane caramélisées et de fruits secs."
-        ],
-        "en": [
-          "Crush biscuits and mix with melted margarine, then divide among verrines without pressing down.",
-          "Add banana slices and a drizzle of caramel sauce over the biscuit base.",
-          "Whisk milk, sugar, cornstarch, and cocoa powder together cold, then heat until it comes to a boil and thickens.",
-          "Remove from heat, add milk chocolate until melted, then blend in cold water with an immersion blender for a smooth light texture.",
-          "Pour the chocolate cream into verrines, chill completely in the fridge, and garnish with caramelized banana slices and nuts."
-        ]
-      },
       "sourceUrl": ""
     },
     {
@@ -2732,125 +85,53 @@
       "difficulty": "medium",
       "youtubeUrl": "https://www.youtube.com/watch?v=XhIq6zYxR4c",
       "imageUrl": "https://img.youtube.com/vi/XhIq6zYxR4c/hqdefault.jpg",
-      "title": {
-        "ar": "العجينة المورقة السحرية",
-        "fr": "Pâte feuilletée magique express",
-        "en": "Express Magic Puff Pastry"
-      },
-      "description": {
-        "ar": "طريقة سحرية وسريعة لتحضير العجينة المورقة بدون تعب أو كثرة الطي، مع نتيجة توريق رائعة للمملحات والحلويات.",
-        "fr": "Une méthode magique et rapide pour préparer la pâte feuilletée sans effort ni tourages complexes, garantissant un feuilletage parfait.",
-        "en": "A quick and effortless magic method for preparing puff pastry without complex folding, yielding fantastic flaky layers."
-      },
+      "title": "العجينة المورقة السحرية",
+      "description": "طريقة سحرية وسريعة لتحضير العجينة المورقة بدون تعب أو كثرة الطي، مع نتيجة توريق رائعة للمملحات والحلويات.",
       "ingredients": [
         {
-          "name": {
-            "ar": "فرينة (طحين)",
-            "fr": "Farine",
-            "en": "Flour"
-          },
+          "name": "فرينة (طحين)",
           "amount": 500.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Flour Farine فرينة طحين"
+          "unit": "غ",
+          "searchKey": "فرينة (طحين)"
         },
         {
-          "name": {
-            "ar": "ملح",
-            "fr": "Sel",
-            "en": "Salt"
-          },
+          "name": "ملح",
           "amount": 0.5,
-          "unit": {
-            "ar": "ملعقة صغيرة",
-            "fr": "c. à café",
-            "en": "tsp"
-          },
-          "searchKey": "Salt Sel ملح"
+          "unit": "ملعقة صغيرة",
+          "searchKey": "ملح"
         },
         {
-          "name": {
-            "ar": "خل",
-            "fr": "Vinaigre",
-            "en": "Vinegar"
-          },
+          "name": "خل",
           "amount": 2.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Vinegar Vinaigre خل"
+          "unit": "ملعقة كبيرة",
+          "searchKey": "خل"
         },
         {
-          "name": {
-            "ar": "زيت",
-            "fr": "Huile",
-            "en": "Oil"
-          },
+          "name": "زيت",
           "amount": 4.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Oil Huile زيت"
+          "unit": "ملعقة كبيرة",
+          "searchKey": "زيت"
         },
         {
-          "name": {
-            "ar": "مارغارين التوريق",
-            "fr": "Margarine de feuilletage",
-            "en": "Puff pastry margarine"
-          },
+          "name": "مارغارين التوريق",
           "amount": 250.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Margarine Margarine مارغارين توريق"
+          "unit": "غ",
+          "searchKey": "مارغارين التوريق"
         },
         {
-          "name": {
-            "ar": "ماء بارد",
-            "fr": "Eau froide",
-            "en": "Cold water"
-          },
+          "name": "ماء بارد",
           "amount": 250.0,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "Water Eau ماء"
+          "unit": "مل",
+          "searchKey": "ماء بارد"
         }
       ],
-      "steps": {
-        "ar": [
-          "نخلط الفرينة، الملح، الخل، والزيت ثم نجمع العجينة بالماء البارد ونتركها ترتاح 10 دقائق.",
-          "نفتح العجينة بشكل مستطيل رقيق، ثم نبشر مارغارين التوريق الباردة فوق سطح العجينة بالكامل.",
-          "نلف العجينة على شكل رول (حلزوني)، ثم نبسط الرول طولياً بالحلال.",
-          "نطوي العجينة على ثلاثة (الطي الأول)، ثم نفتحها مرة أخرى ونطويها مجدداً بنفس الطريقة.",
-          "تصبح العجينة المورقة جاهزة للاستخدام الفوري أو الحفظ في المجمد."
-        ],
-        "fr": [
-          "Mélanger la farine, le sel, le vinaigre et l'huile, ramasser la pâte avec l'eau froide et laisser reposer 10 minutes.",
-          "Étaler la pâte en un fin rectangle, puis râper la margarine de feuilletage bien froide sur toute la surface.",
-          "Rouler la pâte sur elle-même en boudin, puis l'étaler dans la longueur au rouleau.",
-          "Plier la pâte en trois (premier tour), l'étaler à nouveau et répéter le pliage en trois une seconde fois.",
-          "La pâte feuilletée est prête à être utilisée immédiatement ou congelée."
-        ],
-        "en": [
-          "Combine flour, salt, vinegar, and oil, bind into a dough with cold water, and let rest for 10 minutes.",
-          "Roll out dough into a thin rectangle and grate cold puff pastry margarine evenly over the entire surface.",
-          "Roll dough tightly into a log, then roll out flat lengthwise with a rolling pin.",
-          "Fold into thirds (first turn), roll out again flat, and fold into thirds a second time.",
-          "The puff pastry is now ready for immediate baking or freezing."
-        ]
-      },
+      "steps": [
+        "نخلط الفرينة، الملح، الخل، والزيت ثم نجمع العجينة بالماء البارد ونتركها ترتاح 10 دقائق.",
+        "نفتح العجينة بشكل مستطيل رقيق، ثم نبشر مارغارين التوريق الباردة فوق سطح العجينة بالكامل.",
+        "نلف العجينة على شكل رول (حلزوني)، ثم نبسط الرول طولياً بالحلال.",
+        "نطوي العجينة على ثلاثة (الطي الأول)، ثم نفتحها مرة أخرى ونطويها مجدداً بنفس الطريقة.",
+        "تصبح العجينة المورقة جاهزة للاستخدام الفوري أو الحفظ في المجمد."
+      ],
       "sourceUrl": ""
     },
     {
@@ -2861,125 +142,53 @@
       "difficulty": "medium",
       "youtubeUrl": "https://www.youtube.com/watch?v=F_fP4D_9nC4",
       "imageUrl": "https://img.youtube.com/vi/F_fP4D_9nC4/hqdefault.jpg",
-      "title": {
-        "ar": "الكريمة المحروقة (Crème Brûlée)",
-        "fr": "Crème Brûlée traditionnelle",
-        "en": "Classic Crème Brûlée"
-      },
-      "description": {
-        "ar": "تحلية الكريمة المحروقة الفاخرة بأسلوب مبسط باستخدام الكأس، ناعمة وحريرية مع طبقة كراميل مقرمشة على الوجه.",
-        "fr": "Un dessert classique raffiné mesuré au verre, crémeux et onctueux sous une fine couche de caramel croustillant.",
-        "en": "A sophisticated traditional dessert using cup measurements, featuring a smooth rich custard underneath a crisp caramelized sugar shell."
-      },
+      "title": "الكريمة المحروقة (Crème Brûlée)",
+      "description": "تحلية الكريمة المحروقة الفاخرة بأسلوب مبسط باستخدام الكأس، ناعمة وحريرية مع طبقة كراميل مقرمشة على الوجه.",
       "ingredients": [
         {
-          "name": {
-            "ar": "حليب",
-            "fr": "Lait",
-            "en": "Milk"
-          },
+          "name": "حليب",
           "amount": 1.0,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Milk Lait حليب"
+          "unit": "كأس",
+          "searchKey": "حليب"
         },
         {
-          "name": {
-            "ar": "كريمة طازجة",
-            "fr": "Crème fraîche",
-            "en": "Heavy cream"
-          },
+          "name": "كريمة طازجة",
           "amount": 1.0,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Cream Crème كريمة"
+          "unit": "كأس",
+          "searchKey": "كريمة طازجة"
         },
         {
-          "name": {
-            "ar": "صفار بيض",
-            "fr": "Jaunes d'œufs",
-            "en": "Egg yolks"
-          },
+          "name": "صفار بيض",
           "amount": 3.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Egg Oeuf بيض صفار"
+          "unit": "حبات",
+          "searchKey": "صفار بيض"
         },
         {
-          "name": {
-            "ar": "سكر",
-            "fr": "Sucre",
-            "en": "Sugar"
-          },
+          "name": "سكر",
           "amount": 0.5,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Sugar Sucre سكر"
+          "unit": "كأس",
+          "searchKey": "سكر"
         },
         {
-          "name": {
-            "ar": "فانيليا سائلة",
-            "fr": "Vanille liquide",
-            "en": "Liquid vanilla extract"
-          },
+          "name": "فانيليا سائلة",
           "amount": 1.0,
-          "unit": {
-            "ar": "ملعقة صغيرة",
-            "fr": "c. à café",
-            "en": "tsp"
-          },
-          "searchKey": "Vanilla Vanille فانيليا"
+          "unit": "ملعقة صغيرة",
+          "searchKey": "فانيليا سائلة"
         },
         {
-          "name": {
-            "ar": "سكر للكراميل",
-            "fr": "Sucre pour caraméliser",
-            "en": "Sugar for torching"
-          },
+          "name": "سكر للكراميل",
           "amount": 3.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Sugar Sucre سكر"
+          "unit": "ملعقة كبيرة",
+          "searchKey": "سكر للكراميل"
         }
       ],
-      "steps": {
-        "ar": [
-          "نسخن الحليب والكريمة الطازجة في كسرونة على النار حتى يقترب من الغليان.",
-          "نخفق صفار البيض مع السكر والفانيليا حتى يصبح الخليط فاتح اللون.",
-          "نضيف الحليب الساخن تدريجياً إلى خليط البيض مع التحريك المستمر لمنع تكتل البيض.",
-          "نسكب الكريمة في قوالب السيراميك، ونضع القوالب في صينية بها ماء ساخن (حمام مائي).",
-          "نخبز القوالب في فرن على 180 درجة مئوية لمدة 35-40 دقيقة، ثم نبردها في الثلاجة 4 ساعات، ونرش السكر على الوجه ونحرقه بالشاليمو قبل التقديم."
-        ],
-        "fr": [
-          "Faire chauffer le lait et la crème fraîche dans une casserole jusqu'au frémissement.",
-          "Fouetter les jaunes d'œufs avec le sucre et la vanille jusqu'à ce que le mélange blanchisse.",
-          "Verser progressivement le mélange lait-crème chaud sur les œufs en fouettant sans s'arrêter.",
-          "Répartir dans des ramequins, placer les ramequins dans un plat au bain-marie d'eau chaude.",
-          "Enfourner à 180°C pendant 35-40 minutes, réfrigérer 4 heures, puis saupoudrer de sucre et caraméliser au chalumeau avant de servir."
-        ],
-        "en": [
-          "Heat milk and heavy cream in a saucepan until warm and just below boiling.",
-          "Whisk egg yolks, sugar, and vanilla together until pale and smooth.",
-          "Gradually pour the hot milk mixture into the egg mixture while whisking constantly.",
-          "Pour custard into ramequins and place them in a baking dish filled halfway with hot water (water bath).",
-          "Bake at 180°C (350°F) for 35-40 minutes, chill in fridge for 4 hours, then sprinkle sugar on top and caramelize with a kitchen torch."
-        ]
-      },
+      "steps": [
+        "نسخن الحليب والكريمة الطازجة في كسرونة على النار حتى يقترب من الغليان.",
+        "نخفق صفار البيض مع السكر والفانيليا حتى يصبح الخليط فاتح اللون.",
+        "نضيف الحليب الساخن تدريجياً إلى خليط البيض مع التحريك المستمر لمنع تكتل البيض.",
+        "نسكب الكريمة في قوالب السيراميك، ونضع القوالب في صينية بها ماء ساخن (حمام مائي).",
+        "نخبز القوالب في فرن على 180 درجة مئوية لمدة 35-40 دقيقة، ثم نبردها في الثلاجة 4 ساعات، ونرش السكر على الوجه ونحرقه بالشاليمو قبل التقديم."
+      ],
       "sourceUrl": ""
     },
     {
@@ -2990,153 +199,65 @@
       "difficulty": "medium",
       "youtubeUrl": "https://www.youtube.com/watch?v=I7X8nC_9H-s",
       "imageUrl": "https://img.youtube.com/vi/I7X8nC_9H-s/hqdefault.jpg",
-      "title": {
-        "ar": "باتيسري المول الأسطوري",
-        "fr": "Gâteau pâtissier au moule rectangulaire",
-        "en": "Rectangular Mold Pastry Cake"
-      },
-      "description": {
-        "ar": "كيكة باتيسري منزلية بمقادير بسيطة وبسكون خفيف يشبه الجينواز، محشية ومغلفة بكريمة الشونتيي وتزيين الشوكولا.",
-        "fr": "Un gâteau pâtissier maison léger et moelleux, garni et recouvert de crème chantilly avec un décor gourmand en chocolat.",
-        "en": "A delicious homemade pastry cake with a light sponge layer, filled and frosted with whipped cream and chocolate curl decorations."
-      },
+      "title": "باتيسري المول الأسطوري",
+      "description": "كيكة باتيسري منزلية بمقادير بسيطة وبسكون خفيف يشبه الجينواز، محشية ومغلفة بكريمة الشونتيي وتزيين الشوكولا.",
       "ingredients": [
         {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
+          "name": "بيض",
           "amount": 3.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Egg Oeuf بيض"
+          "unit": "حبات",
+          "searchKey": "بيض"
         },
         {
-          "name": {
-            "ar": "سكر",
-            "fr": "Sucre",
-            "en": "Sugar"
-          },
+          "name": "سكر",
           "amount": 0.5,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Sugar Sucre سكر"
+          "unit": "كأس",
+          "searchKey": "سكر"
         },
         {
-          "name": {
-            "ar": "زيت",
-            "fr": "Huile",
-            "en": "Oil"
-          },
+          "name": "زيت",
           "amount": 3.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Oil Huile زيت"
+          "unit": "ملعقة كبيرة",
+          "searchKey": "زيت"
         },
         {
-          "name": {
-            "ar": "فرينة (طحين)",
-            "fr": "Farine",
-            "en": "Flour"
-          },
+          "name": "فرينة (طحين)",
           "amount": 1.0,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Flour Farine فرينة طحين"
+          "unit": "كأس",
+          "searchKey": "فرينة (طحين)"
         },
         {
-          "name": {
-            "ar": "خميرة حلويات",
-            "fr": "Levure chimique",
-            "en": "Baking powder"
-          },
+          "name": "خميرة حلويات",
           "amount": 1.0,
-          "unit": {
-            "ar": "ملعقة صغيرة",
-            "fr": "c. à café",
-            "en": "tsp"
-          },
-          "searchKey": "Baking powder Levure خميرة"
+          "unit": "ملعقة صغيرة",
+          "searchKey": "خميرة حلويات"
         },
         {
-          "name": {
-            "ar": "بودرة الشونتيي",
-            "fr": "Poudre de chantilly",
-            "en": "Whipped topping powder"
-          },
+          "name": "بودرة الشونتيي",
           "amount": 1.0,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Chantilly Chantilly شونتيي"
+          "unit": "كأس",
+          "searchKey": "بودرة الشونتيي"
         },
         {
-          "name": {
-            "ar": "حليب بارد",
-            "fr": "Lait froid",
-            "en": "Cold milk"
-          },
+          "name": "حليب بارد",
           "amount": 0.75,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Milk Lait حليب"
+          "unit": "كأس",
+          "searchKey": "حليب بارد"
         },
         {
-          "name": {
-            "ar": "شوكولا بالحليب",
-            "fr": "Chocolat au lait",
-            "en": "Milk chocolate"
-          },
+          "name": "شوكولا بالحليب",
           "amount": 150.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Chocolate Chocolat شوكولا"
+          "unit": "غ",
+          "searchKey": "شوكولا بالحليب"
         }
       ],
-      "steps": {
-        "ar": [
-          "نخفق البيض والسكر والفانيليا بالخلاط الكهربائي حتى يصبح الخليط رغوياً، ثم نضيف الزيت ونخلط.",
-          "نضيف الفرينة والخميرة المنخولة تدريجياً ونحرك من الأسفل إلى الأعلى للحفاظ على القوام الإسفنجي.",
-          "نفرغ الخليط في قالب مستطيل (30×10 سم) مبطن بورق الطهي ونخبزه على 180 درجة مئوية حتى ينضج.",
-          "نخفق بودرة الشونتيي مع الحليب البارد، ثم نقسم الكيكة الباردة لنصفين ونشربها بالحليب.",
-          "نحشي الكيكة بكريمة الشونتيي ونغلف الوجه والأطراف، ثم نزين الوجه بشعيرات الشوكولا الذائبة والمجمدة."
-        ],
-        "fr": [
-          "Fouetter les œufs, le sucre et la vanille au batteur jusqu'à ce que le mélange blanchisse et mousse, puis incorporer l'huile.",
-          "Ajouter la farine et la levure tamisées progressivement en mélangeant délicatement de bas en haut.",
-          "Verser la pâte dans un moule rectangulaire (30x10 cm) tapissé de papier cuisson et enfourner à 180°C.",
-          "Monter la chantilly avec le lait froid, couper le gâteau refroidi en deux et l'imbiber de lait.",
-          "Garnir le gâteau de chantilly, recouvrir le dessus et les côtés, puis décorer avec des copeaux de chocolat."
-        ],
-        "en": [
-          "Whip eggs, sugar, and vanilla extract until thick and fluffy, then mix in oil.",
-          "Fold in sifted flour and baking powder gently from bottom to top to keep aeration.",
-          "Pour batter into a lined rectangular loaf pan (30x10 cm) and bake at 180°C until golden.",
-          "Whip chantilly powder with cold milk, slice cooled cake horizontally into two layers, and soak with cold milk.",
-          "Fill cake with whipped cream, cover top and sides, and top with chilled shaved chocolate curls."
-        ]
-      },
+      "steps": [
+        "نخفق البيض والسكر والفانيليا بالخلاط الكهربائي حتى يصبح الخليط رغوياً، ثم نضيف الزيت ونخلط.",
+        "نضيف الفرينة والخميرة المنخولة تدريجياً ونحرك من الأسفل إلى الأعلى للحفاظ على القوام الإسفنجي.",
+        "نفرغ الخليط في قالب مستطيل (30×10 سم) مبطن بورق الطهي ونخبزه على 180 درجة مئوية حتى ينضج.",
+        "نخفق بودرة الشونتيي مع الحليب البارد، ثم نقسم الكيكة الباردة لنصفين ونشربها بالحليب.",
+        "نحشي الكيكة بكريمة الشونتيي ونغلف الوجه والأطراف، ثم نزين الوجه بشعيرات الشوكولا الذائبة والمجمدة."
+      ],
       "sourceUrl": ""
     },
     {
@@ -3145,427 +266,61 @@
       "prepTimeMinutes": 20,
       "servings": 8,
       "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "title": {
-        "ar": "تحلية رمضانية بالفلون وبسكويت الشوكولا",
-        "fr": "Dessert au flan et biscuits chocolat",
-        "en": "Ramadan Flan & Chocolate Biscuit Dessert"
-      },
-      "description": {
-        "ar": "تحلية عائلية باردة وخفيفة تناسب سهرات رمضان، تدمج بين كريمة الفلون المخفوقة مع الشونتيي وطبقات بسكويت الشوكولا وغاناش الشوكولا.",
-        "fr": "Un grand dessert familial pour le Ramadan, combinant une mousse au flan et chantilly avec des couches de biscuits au chocolat et une ganache miroir.",
-        "en": "A light cold family dessert ideal for Ramadan evenings, combining flan whipped chantilly cream with chocolate biscuits and chocolate ganache."
-      },
+      "youtubeUrl": "https://www.youtube.com/watch?v=a2wPSQbL_5A",
+      "imageUrl": "https://img.youtube.com/vi/a2wPSQbL_5A/hqdefault.jpg",
+      "title": "تحلية رمضانية بالفلون وبسكويت الشوكولا",
+      "description": "تحلية عائلية باردة وخفيفة تناسب سهرات رمضان، تدمج بين كريمة الفلون المخفوقة مع الشونتيي وطبقات بسكويت الشوكولا وغاناش الشوكولا.",
       "ingredients": [
         {
-          "name": {
-            "ar": "حليب",
-            "fr": "Lait",
-            "en": "Milk"
-          },
+          "name": "حليب",
           "amount": 500.0,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "Milk Lait حليب"
+          "unit": "مل",
+          "searchKey": "حليب"
         },
         {
-          "name": {
-            "ar": "فلون فانيليا",
-            "fr": "Flan à la vanille",
-            "en": "Vanilla flan powder"
-          },
+          "name": "فلون فانيليا",
           "amount": 1.0,
-          "unit": {
-            "ar": "كيس",
-            "fr": "sachet",
-            "en": "pack"
-          },
-          "searchKey": "Flan Flan فلون"
+          "unit": "كيس",
+          "searchKey": "فلون فانيليا"
         },
         {
-          "name": {
-            "ar": "مايزينا (نشا)",
-            "fr": "Fécule de maïs",
-            "en": "Cornstarch"
-          },
+          "name": "مايزينا (نشا)",
           "amount": 2.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Cornstarch Fécule مايزينا نشا"
+          "unit": "ملعقة كبيرة",
+          "searchKey": "مايزينا (نشا)"
         },
         {
-          "name": {
-            "ar": "بودرة الشونتيي",
-            "fr": "Poudre de chantilly",
-            "en": "Whipped topping powder"
-          },
+          "name": "بودرة الشونتيي",
           "amount": 1.0,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Chantilly Chantilly شونتيي"
+          "unit": "كأس",
+          "searchKey": "بودرة الشونتيي"
         },
         {
-          "name": {
-            "ar": "بسكويت شوكولا",
-            "fr": "Biscuits au chocolat",
-            "en": "Chocolate biscuits"
-          },
+          "name": "بسكويت شوكولا",
           "amount": 1.0,
-          "unit": {
-            "ar": "علبة",
-            "fr": "paquet",
-            "en": "pack"
-          },
-          "searchKey": "Biscuit Biscuit بسكويت"
+          "unit": "علبة",
+          "searchKey": "بسكويت شوكولا"
         },
         {
-          "name": {
-            "ar": "شوكولا بالحليب",
-            "fr": "Chocolat au lait",
-            "en": "Milk chocolate"
-          },
+          "name": "شوكولا بالحليب",
           "amount": 100.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Chocolate Chocolat شوكولا"
+          "unit": "غ",
+          "searchKey": "شوكولا بالحليب"
         },
         {
-          "name": {
-            "ar": "مارغارين",
-            "fr": "Margarine",
-            "en": "Margarine"
-          },
+          "name": "مارغارين",
           "amount": 1.0,
-          "unit": {
-            "ar": "ملعقة صغيرة",
-            "fr": "c. à café",
-            "en": "tsp"
-          },
-          "searchKey": "Margarine Margarine مارغارين"
+          "unit": "ملعقة صغيرة",
+          "searchKey": "مارغارين"
         }
       ],
-      "steps": {
-        "ar": [
-          "نطبخ الحليب مع الفلون والمايزينا على النار حتى يغلي، ثم نتركه يبرد ويجمد تماماً في الثلاجة.",
-          "نخفق بودرة الشونتيي مع نصف كأس حليب بارد، ثم نضيف إليها الفلون البارد المتماسك ونخفقهما بالخلاط للحصول على كريمة خفيفة.",
-          "نغمس بسكويت الشوكولا في الحليب ونرصه كطبقة أولى في القالب، نغطيها بصف من الكريمة، ثم نكرر الطبقات.",
-          "ندخل القالب للثلاجة لمدة ساعة، ثم نذيب الشوكولا مع ربع كأس حليب والمارغارين ونصب الغاناش على الوجه.",
-          "نزين الوجه بفتات البسكويت ونبرد التحلية جيداً قبل التقديم."
-        ],
-        "fr": [
-          "Faire cuire le lait, le sachet de flan et la fécule sur feu doux jusqu'à ébullition, puis faire prendre au frais.",
-          "Monter la chantilly avec le lait froid, puis incorporer le flan pris et fouetter ensemble jusqu'à consistance mousseuse.",
-          "Tremper les biscuits au chocolat dans du lait et tapisser le fond du moule, étaler une couche de crème, puis répéter l'opération.",
-          "Placer au frais 1 heure, faire fondre le chocolat avec le lait et la margarine, puis verser le ganache sur la surface.",
-          "Décorer avec des brisures de biscuits et servir bien frais."
-        ],
-        "en": [
-          "Cook milk, flan powder, and cornstarch on medium heat until boiling, then chill until set completely.",
-          "Whip chantilly powder with cold milk, then add chilled flan and beat together into a creamy smooth texture.",
-          "Dip chocolate biscuits in milk and line baking dish, layer with cream mixture, and repeat layers.",
-          "Refrigerate for 1 hour, melt milk chocolate with milk and margarine, and spread ganache over top.",
-          "Garnish with crushed biscuits and chill thoroughly before serving."
-        ]
-      },
-      "sourceUrl": ""
-    },
-    {
-      "id": "oumwalid_stuffed_potato_cake",
-      "category": "main",
-      "prepTimeMinutes": 20,
-      "servings": 4,
-      "difficulty": "easy",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "title": {
-        "ar": "خبزة البطاطا المحشية باللحم المفروم",
-        "fr": "Galette de pommes de terre farcie à la viande hachée",
-        "en": "Stuffed Potato Mold with Minced Meat"
-      },
-      "description": {
-        "ar": "وصفة عائلية مميزة وسهلة، تتكون من قالب دوائر البطاطا المقلية المحشية باللحم المفروم والجبن والبيض المحمر في الفرن.",
-        "fr": "Un plat familial simple et gourmand, composé de rondelles de pommes de terre frites farcies de viande hachée, fromage et œufs cuit au four.",
-        "en": "A delicious and easy family dish composed of fried potato slice layers stuffed with seasoned minced beef, melting cheese, and baked eggs."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "بطاطا مقلية دوائر",
-            "fr": "Pommes de terre frites en rondelles",
-            "en": "Fried potato slices"
-          },
-          "amount": 4.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Potato Pomme de terre بطاطا"
-        },
-        {
-          "name": {
-            "ar": "بصل مفروم",
-            "fr": "Oignon haché",
-            "en": "Minced onion"
-          },
-          "amount": 1.0,
-          "unit": {
-            "ar": "حبة",
-            "fr": "pièce",
-            "en": "piece"
-          },
-          "searchKey": "Onion Oignon بصل"
-        },
-        {
-          "name": {
-            "ar": "لحم مفروم",
-            "fr": "Viande hachée",
-            "en": "Minced meat"
-          },
-          "amount": 200.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Meat Viande hachée لحم مفروم"
-        },
-        {
-          "name": {
-            "ar": "جبن مثلثات",
-            "fr": "Fromage en portions",
-            "en": "Triangle cheese portions"
-          },
-          "amount": 3.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Cheese Fromage جبن"
-        },
-        {
-          "name": {
-            "ar": "جبن مبشور",
-            "fr": "Fromage râpé",
-            "en": "Grated cheese"
-          },
-          "amount": 50.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Cheese Fromage جبن"
-        },
-        {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
-          "amount": 4.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Egg Oeuf بيض"
-        }
+      "steps": [
+        "نطبخ الحليب مع الفلون والمايزينا على النار حتى يغلي، ثم نتركه يبرد ويجمد تماماً في الثلاجة.",
+        "نخفق بودرة الشونتيي مع نصف كأس حليب بارد، ثم نضيف إليها الفلون البارد المتماسك ونخفقهما بالخلاط للحصول على كريمة خفيفة.",
+        "نغمس بسكويت الشوكولا في الحليب ونرصه كطبقة أولى في القالب، نغطيها بصف من الكريمة، ثم نكرر الطبقات.",
+        "ندخل القالب للثلاجة لمدة ساعة، ثم نذيب الشوكولا مع ربع كأس حليب والمارغارين ونصب الغاناش على الوجه.",
+        "نزين الوجه بفتات البسكويت ونبرد التحلية جيداً قبل التقديم."
       ],
-      "steps": {
-        "ar": [
-          "نقلي البصل مع اللحم المفروم وتوابل الدجاج والفلفل الأسود والملح في مقلاة حتى ينضج اللحم.",
-          "نغلف قالب الفرن بورق طهي مبلل بالماء، ونرص دوائر البطاطا المقلية في القاعدة وأطراف القالب.",
-          "نضع حشوة اللحم المفروم وقطع الجبن والجبن المبشور في الوسط، ثم نغطي بحبة بطاطا مقلية.",
-          "نخفق البيض مع الملح والفلفل ونفرغه فوق القالب حتى يتغلغل بين المكونات.",
-          "ندخل الخبزة للفرن على 180 درجة مئوية حتى ينضج البيض، ثم نقلبها في صحن التقديم وننزع ورق الطهي."
-        ],
-        "fr": [
-          "Faire revenir l'oignon avec la viande hachée, les épices à poulet, le poivre et le sel jusqu'à cuisson.",
-          "Tapisser un moule à four avec du papier cuisson humidifié, puis aligner les rondelles de pommes de terre sur le fond et les côtés.",
-          "Déposer la farce de viande hachée au centre, ajouter le fromage en portions et le fromage râpé, puis recouvrir d'une couche de pommes de terre.",
-          "Fouetter les œufs avec sel et poivre, verser sur l'ensemble pour bien lier la préparation.",
-          "Enfourner à 180°C jusqu'à cuisson des œufs, puis démouler sur un plat de service et retirer délicatement le papier."
-        ],
-        "en": [
-          "Sauté chopped onion with minced meat, chicken seasoning, black pepper, and salt in a skillet until cooked.",
-          "Line a baking mold with damp parchment paper and line bottom and sides with fried potato slices.",
-          "Spread minced meat filling inside, add cheese triangles and grated cheese, then top with remaining potato slices.",
-          "Whisk eggs with salt and pepper and pour over the dish so it seeps into all layers.",
-          "Bake at 180°C until egg mixture sets completely, invert onto a serving plate, and peel off parchment paper."
-        ]
-      },
-      "sourceUrl": ""
-    },
-    {
-      "id": "oumwalid_savory_croissants",
-      "category": "appetizer",
-      "prepTimeMinutes": 45,
-      "servings": 6,
-      "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "title": {
-        "ar": "كرواسون مالح بعجينة الياغورت الخفيفة",
-        "fr": "Croissants salés à la pâte au yaourt",
-        "en": "Savory Croissants with Yogurt Dough"
-      },
-      "description": {
-        "ar": "مملحات كرواسون قطنية هشّة بعجينة الياغورت الطبيعي، محشية بالجبن الطري والكاشير والجبن الشرائح.",
-        "fr": "Des mini croissants salés ultra moelleux préparés avec une pâte au yaourt nature, garnis de fromage fondu, pâté et fromage en tranches.",
-        "en": "Super fluffy savory mini croissants prepared with a light yogurt dough, filled with soft cheese, cold cuts, and sliced cheese."
-      },
-      "ingredients": [
-        {
-          "name": {
-            "ar": "حليب دافئ",
-            "fr": "Lait tiède",
-            "en": "Warm milk"
-          },
-          "amount": 1.0,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Milk Lait حليب"
-        },
-        {
-          "name": {
-            "ar": "ياغورت طبيعي",
-            "fr": "Yaourt nature",
-            "en": "Plain yogurt"
-          },
-          "amount": 1.0,
-          "unit": {
-            "ar": "علبة",
-            "fr": "pot",
-            "en": "pot"
-          },
-          "searchKey": "Yogurt Yaourt ياغورت"
-        },
-        {
-          "name": {
-            "ar": "زيت",
-            "fr": "Huile",
-            "en": "Oil"
-          },
-          "amount": 0.25,
-          "unit": {
-            "ar": "كأس",
-            "fr": "verre",
-            "en": "cup"
-          },
-          "searchKey": "Oil Huile زيت"
-        },
-        {
-          "name": {
-            "ar": "خميرة الخبز",
-            "fr": "Levure boulangère",
-            "en": "Dry yeast"
-          },
-          "amount": 1.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Yeast Levure خميرة"
-        },
-        {
-          "name": {
-            "ar": "سكر",
-            "fr": "Sucre",
-            "en": "Sugar"
-          },
-          "amount": 1.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Sugar Sucre سكر"
-        },
-        {
-          "name": {
-            "ar": "فرينة (طحين)",
-            "fr": "Farine",
-            "en": "Flour"
-          },
-          "amount": 400.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Flour Farine فرينة"
-        },
-        {
-          "name": {
-            "ar": "مارغارين طرية",
-            "fr": "Margarine ramollie",
-            "en": "Soft margarine"
-          },
-          "amount": 1.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Margarine Margarine مارغارين"
-        },
-        {
-          "name": {
-            "ar": "باتي وكاشير للحشو",
-            "fr": "Pâté / Charcuterie",
-            "en": "Deli cold cuts"
-          },
-          "amount": 100.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Pate Charcuterie باتي كاشير"
-        }
-      ],
-      "steps": {
-        "ar": [
-          "نخلط الحليب، الياغورت، الزيت، الخميرة، والسكر ونترك الخليط يتخمر لمدة 10 دقائق.",
-          "نضيف بياض البيضة والملح والفرينة تدريجياً، ثم ندلك العجينة بالمارغارين الطرية حتى تنعم ونتركها تتخمر 30 دقيقة.",
-          "نقسم العجينة ونفتحها بشكل دائري، ثم نقطعها إلى مثلثات ونلف المثلثات من القاعدة إلى الرأس لتشكيل الكرواسون.",
-          "ندهن الكرواسون بصفار البيض، ونرش السمسم، ونخبز على 180 درجة مئوية حتى يتحمر.",
-          "بعد النضج والبرد، نفتح الكرواسون ونحشيه بالجبن الطري والكاشير وشرائح الجبن."
-        ],
-        "fr": [
-          "Mélanger le lait, le yaourt, l'huile, la levure et le sucre, puis laisser reposer 10 minutes.",
-          "Ajouter le blanc d'œuf, le sel et la farine progressive, puis pétrir en incorporant la margarine jusqu'à obtention d'une pâte souple et faire lever 30 min.",
-          "Diviser la pâte, l'étaler en cercle, découper des triangles et les rouler de la base vers la pointe pour former les croissants.",
-          "Dorer au jaune d'œuf, saupoudrer de graines de sésame et enfourner à 180°C jusqu'à coloration dorée.",
-          "Après cuisson, ouvrir les croissants en deux et garnir de fromage fondu, pâté et fromage en tranches."
-        ],
-        "en": [
-          "Mix warm milk, yogurt, oil, dry yeast, and sugar; let rest for 10 minutes to activate.",
-          "Add egg white, salt, and flour gradually, then knead in soft margarine until smooth; let rise for 30 minutes.",
-          "Roll dough out into a circle, cut into triangles, and roll each triangle from base to tip into a croissant shape.",
-          "Brush with egg yolk, sprinkle with sesame seeds, and bake at 180°C until golden brown.",
-          "Once cooled, slice croissants open and fill with cream cheese, deli meats, and sliced cheese."
-        ]
-      },
       "sourceUrl": ""
     },
     {
@@ -3574,127 +329,55 @@
       "prepTimeMinutes": 30,
       "servings": 5,
       "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "title": {
-        "ar": "كراتان الشوفلور والدجاج بصلصة الجبن",
-        "fr": "Gratin de chou-fleur et poulet au fromage",
-        "en": "Cauliflower and Chicken Cheese Gratin"
-      },
-      "description": {
-        "ar": "وصفة كراتان بنية وغنية، تجمع بين قطع الشوفلور المقلية بالبيض والبطاطا والدجاج المفتت بمرق خاثر وصلصة الجبن.",
-        "fr": "Un gratin riche et très savoureux combinant le chou-fleur frit à l'œuf, des pommes de terre frites et du poulet effiloché sous une sauce au fromage.",
-        "en": "A rich and delicious baked gratin layering egg-battered fried cauliflower, potato fries, and shredded chicken in cream cheese sauce."
-      },
+      "youtubeUrl": "https://www.youtube.com/watch?v=DD1KtrwR9p0",
+      "imageUrl": "https://img.youtube.com/vi/DD1KtrwR9p0/hqdefault.jpg",
+      "title": "كراتان الشوفلور والدجاج بصلصة الجبن",
+      "description": "وصفة كراتان بنية وغنية، تجمع بين قطع الشوفلور المقلية بالبيض والبطاطا والدجاج المفتت بمرق خاثر وصلصة الجبن.",
       "ingredients": [
         {
-          "name": {
-            "ar": "قطع دجاج",
-            "fr": "Morceaux de poulet",
-            "en": "Chicken pieces"
-          },
+          "name": "قطع دجاج",
           "amount": 1.0,
-          "unit": {
-            "ar": "قطعة كبير",
-            "fr": "morceau",
-            "en": "large piece"
-          },
-          "searchKey": "Chicken Poulet دجاج"
+          "unit": "قطعة كبير",
+          "searchKey": "قطع دجاج"
         },
         {
-          "name": {
-            "ar": "شوفلور مغلي ومقلي",
-            "fr": "Chou-fleur bouilli et frit",
-            "en": "Boiled & fried cauliflower"
-          },
+          "name": "شوفلور مغلي ومقلي",
           "amount": 1.0,
-          "unit": {
-            "ar": "رأس صغير",
-            "fr": "petite tête",
-            "en": "small head"
-          },
-          "searchKey": "Cauliflower Chou-fleur شوفلور"
+          "unit": "رأس صغير",
+          "searchKey": "شوفلور مغلي ومقلي"
         },
         {
-          "name": {
-            "ar": "بطاطا مقلية",
-            "fr": "Pommes de terre frites",
-            "en": "Fried potatoes"
-          },
+          "name": "بطاطا مقلية",
           "amount": 2.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Potato Pomme de terre بطاطا"
+          "unit": "حبات",
+          "searchKey": "بطاطا مقلية"
         },
         {
-          "name": {
-            "ar": "بيض للقلي",
-            "fr": "Œufs pour friture",
-            "en": "Eggs for frying"
-          },
+          "name": "بيض للقلي",
           "amount": 2.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Egg Oeuf بيض"
+          "unit": "حبات",
+          "searchKey": "بيض للقلي"
         },
         {
-          "name": {
-            "ar": "حليب",
-            "fr": "Lait",
-            "en": "Milk"
-          },
+          "name": "حليب",
           "amount": 250.0,
-          "unit": {
-            "ar": "مل",
-            "fr": "ml",
-            "en": "ml"
-          },
-          "searchKey": "Milk Lait حليب"
+          "unit": "مل",
+          "searchKey": "حليب"
         },
         {
-          "name": {
-            "ar": "جبن طري",
-            "fr": "Fromage fondu",
-            "en": "Cream cheese"
-          },
+          "name": "جبن طري",
           "amount": 2.0,
-          "unit": {
-            "ar": "ملعقة كبيرة",
-            "fr": "c. à soupe",
-            "en": "tbsp"
-          },
-          "searchKey": "Cheese Fromage جبن"
+          "unit": "ملعقة كبيرة",
+          "searchKey": "جبن طري"
         }
       ],
-      "steps": {
-        "ar": [
-          "نحمر الدجاج مع البصل والتوابل والماء، ثم نصفيه ونفتته ونحتفظ بالمرق الخاثر.",
-          "نغلي الشوفلور، ثم نغمسه في البيض المخفوق ونقليه في الزيت حتى يتحمر.",
-          "نضع البطاطا المقلية في قالب الفرن، نضيف فوقها الدجاج المفتت ونسقي بقليل من مرق الدجاج، ثم نوزع الشوفلور المقلي.",
-          "نحضر صلصة الجبن بخلط الحليب، المغرف الصغيرة مايزينا والجبن الطري على النار حتى تتقل.",
-          "نصب الصلصة فوق مكونات الصينية وندخلها الفرن لتتجمر وتأخذ لوناً ذهبياً."
-        ],
-        "fr": [
-          "Faire cuire le poulet avec l'oignon, les épices et l'eau, puis l'égoutter, l'effilocher et conserver le jus concentré.",
-          "Faire bouillir le chou-fleur, le tremper dans l'œuf battu et le frire dans l'huile chaude jusqu'à dorure.",
-          "Disposer les frites dans un plat, ajouter le poulet effiloché, arroser de jus de cuisson, puis placer le chou-fleur frit.",
-          "Préparer la sauce en chauffant le lait, la fécule et le fromage fondu jusqu'à consistance onctueuse.",
-          "Napper le gratin de sauce au fromage et enfourner pour faire gratiné."
-        ],
-        "en": [
-          "Simmer chicken with chopped onion, seasonings, and water; drain chicken, shred it, and save the rich cooking broth.",
-          "Boil cauliflower, dip florets into beaten eggs, and fry in hot oil until golden brown.",
-          "Place fried potatoes in baking dish, top with shredded chicken, pour over chicken broth, and add fried cauliflower florets.",
-          "Prepare cheese sauce by heating milk, cornstarch, and cream cheese until thickened.",
-          "Pour sauce over the dish and bake in the oven until bubbling and lightly golden."
-        ]
-      },
+      "steps": [
+        "نحمر الدجاج مع البصل والتوابل والماء، ثم نصفيه ونفتته ونحتفظ بالمرق الخاثر.",
+        "نغلي الشوفلور، ثم نغمسه في البيض المخفوق ونقليه في الزيت حتى يتحمر.",
+        "نضع البطاطا المقلية في قالب الفرن، نضيف فوقها الدجاج المفتت ونسقي بقليل من مرق الدجاج، ثم نوزع الشوفلور المقلي.",
+        "نحضر صلصة الجبن بخلط الحليب، المغرف الصغيرة مايزينا والجبن الطري على النار حتى تتقل.",
+        "نصب الصلصة فوق مكونات الصينية وندخلها الفرن لتتجمر وتأخذ لوناً ذهبياً."
+      ],
       "sourceUrl": ""
     },
     {
@@ -3703,127 +386,55 @@
       "prepTimeMinutes": 20,
       "servings": 4,
       "difficulty": "medium",
-      "youtubeUrl": "",
-      "imageUrl": "",
-      "title": {
-        "ar": "قالب البسباس والدجاج الاقتصادي",
-        "fr": "Pain de fenouil et poulet au four",
-        "en": "Economic Fennel and Chicken Loaf"
-      },
-      "description": {
-        "ar": "طبق مبتكر ولذيذ يقدم البسباس بطريقة مشهية ومخفية للأطفال، يخلط فيه البسباس المهروس والدجاج والبطاطا والزيتون.",
-        "fr": "Un plat original et délicieux pour faire apprécier le fenouil, combinant fenouil écrasé, poulet effiloché, pommes de terre et olives.",
-        "en": "A creative baked dish disguising fennel for kids, mixing mashed cooked fennel with chicken, diced potatoes, green olives, and cheese."
-      },
+      "youtubeUrl": "https://www.youtube.com/watch?v=IZAEfrVw6zM",
+      "imageUrl": "https://img.youtube.com/vi/IZAEfrVw6zM/hqdefault.jpg",
+      "title": "قالب البسباس والدجاج الاقتصادي",
+      "description": "طبق مبتكر ولذيذ يقدم البسباس بطريقة مشهية ومخفية للأطفال، يخلط فيه البسباس المهروس والدجاج والبطاطا والزيتون.",
       "ingredients": [
         {
-          "name": {
-            "ar": "بسباس مطبوخ ومهروس",
-            "fr": "Fenouil cuit et écrasé",
-            "en": "Mashed cooked fennel"
-          },
+          "name": "بسباس مطبوخ ومهروس",
           "amount": 4.0,
-          "unit": {
-            "ar": "حبات صغيرة",
-            "fr": "petites pièces",
-            "en": "small bulbs"
-          },
-          "searchKey": "Fennel Fenouil بسباس"
+          "unit": "حبات صغيرة",
+          "searchKey": "بسباس مطبوخ ومهروس"
         },
         {
-          "name": {
-            "ar": "دجاج مطبوخ ومفتت",
-            "fr": "Poulet cuit et effiloché",
-            "en": "Cooked shredded chicken"
-          },
+          "name": "دجاج مطبوخ ومفتت",
           "amount": 1.0,
-          "unit": {
-            "ar": "قطعة",
-            "fr": "morceau",
-            "en": "piece"
-          },
-          "searchKey": "Chicken Poulet دجاج"
+          "unit": "قطعة",
+          "searchKey": "دجاج مطبوخ ومفتت"
         },
         {
-          "name": {
-            "ar": "بطاطا مقلية مربعات",
-            "fr": "Pommes de terre frites en dés",
-            "en": "Diced fried potatoes"
-          },
+          "name": "بطاطا مقلية مربعات",
           "amount": 2.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Potato Pomme de terre بطاطا"
+          "unit": "حبات",
+          "searchKey": "بطاطا مقلية مربعات"
         },
         {
-          "name": {
-            "ar": "زيتون أخضر مقطع",
-            "fr": "Olives vertes hachées",
-            "en": "Sliced green olives"
-          },
+          "name": "زيتون أخضر مقطع",
           "amount": 100.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Olive Olive زيتون"
+          "unit": "غ",
+          "searchKey": "زيتون أخضر مقطع"
         },
         {
-          "name": {
-            "ar": "بيض",
-            "fr": "Œufs",
-            "en": "Eggs"
-          },
+          "name": "بيض",
           "amount": 2.0,
-          "unit": {
-            "ar": "حبات",
-            "fr": "pièces",
-            "en": "pieces"
-          },
-          "searchKey": "Egg Oeuf بيض"
+          "unit": "حبات",
+          "searchKey": "بيض"
         },
         {
-          "name": {
-            "ar": "جبن مبشور",
-            "fr": "Fromage râpé",
-            "en": "Grated cheese"
-          },
+          "name": "جبن مبشور",
           "amount": 50.0,
-          "unit": {
-            "ar": "غ",
-            "fr": "g",
-            "en": "g"
-          },
-          "searchKey": "Cheese Fromage جبن"
+          "unit": "غ",
+          "searchKey": "جبن مبشور"
         }
       ],
-      "steps": {
-        "ar": [
-          "نطهو قطع البسباس مع الدجاج والزيتون المقطع والتوابل في قدر مع الماء حتى النضج.",
-          "نرفع البسباس ونهرسه بالشوكة، ثم نخلطه مع الدجاج المفتت، البطاطا المقلية المربعات، المعدنوس والبيض.",
-          "نفرغ الخليط في قالب مستطيل مبطن بورق الطهي، نضغط السطح، ونرش الجبن المبشور.",
-          "نخبز القالب في الفرن على 180 درجة مئوية حتى يتماسك البيض ويتحمر الوجه.",
-          "نقدم القالب مقطعاً لمثلثات مع الصلصة الخاثرة المجهزة بخلط مرق الطهي المتبقي مع الجبن الطري."
-        ],
-        "fr": [
-          "Cuire le fenouil avec le poulet, les olives et les épices dans un peu d'eau jusqu'à ce qu'ils soient tendres.",
-          "Égoutter le fenouil et l'écraser à la fourchette, puis mélanger avec le poulet effiloché, les dés de pommes de terre frites, le persil et les œufs.",
-          "Verser la préparation dans un moule tapissé de papier cuisson, tasser la surface et saupoudrer de fromage râpé.",
-          "Enfourner à 180°C jusqu'à ce que la préparation soit bien prise et dorée.",
-          "Démouler, couper en tranches et servir accompagné de la sauce réduite liée au fromage fondu."
-        ],
-        "en": [
-          "Cook fennel bulbs with chicken, sliced olives, and spices in water until completely tender.",
-          "Remove fennel and mash with a fork; combine with shredded chicken, diced fried potatoes, parsley, and beaten eggs.",
-          "Transfer mixture into a parchment-lined rectangular loaf pan, smooth top, and sprinkle grated cheese.",
-          "Bake at 180°C until eggs are set and top is golden brown.",
-          "Slice loaf into portions and serve with rich cream cheese sauce prepared from remaining cooking broth."
-        ]
-      },
+      "steps": [
+        "نطهو قطع البسباس مع الدجاج والزيتون المقطع والتوابل في قدر مع الماء حتى النضج.",
+        "نرفع البسباس ونهرسه بالشوكة، ثم نخلطه مع الدجاج المفتت، البطاطا المقلية المربعات، المعدنوس والبيض.",
+        "نفرغ الخليط في قالب مستطيل مبطن بورق الطهي، نضغط السطح، ونرش الجبن المبشور.",
+        "نخبز القالب في الفرن على 180 درجة مئوية حتى يتماسك البيض ويتحمر الوجه.",
+        "نقدم القالب مقطعاً لمثلثات مع الصلصة الخاثرة المجهزة بخلط مرق الطهي المتبقي مع الجبن الطري."
+      ],
       "sourceUrl": ""
     }
   ]
