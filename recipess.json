@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-27T21:00:00Z",
+  "updatedAt": "2026-11-27T21:23:00Z",
   "recipes": [
     {
       "id": "algerian_chicken_couscous",
@@ -23,33 +23,73 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "كسكس متوسط", "fr": "Couscous moyen", "en": "Medium couscous"},
+          "name": {
+            "ar": "كسكس متوسط",
+            "fr": "Couscous moyen",
+            "en": "Medium couscous"
+          },
           "amount": 500,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "couscous كسكس couscous"
         },
         {
-          "name": {"ar": "دجاج", "fr": "Poulet", "en": "Chicken"},
+          "name": {
+            "ar": "دجاج",
+            "fr": "Poulet",
+            "en": "Chicken"
+          },
           "amount": 700,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "chicken دجاج poulet"
         },
         {
-          "name": {"ar": "جزر", "fr": "Carottes", "en": "Carrots"},
+          "name": {
+            "ar": "جزر",
+            "fr": "Carottes",
+            "en": "Carrots"
+          },
           "amount": 3,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "carrot جزر carotte"
         },
         {
-          "name": {"ar": "كوسة", "fr": "Courgettes", "en": "Zucchini"},
+          "name": {
+            "ar": "كوسة",
+            "fr": "Courgettes",
+            "en": "Zucchini"
+          },
           "amount": 2,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "zucchini كوسة courgette"
         },
         {
-          "name": {"ar": "حمص", "fr": "Pois chiches", "en": "Chickpeas"},
+          "name": {
+            "ar": "حمص",
+            "fr": "Pois chiches",
+            "en": "Chickpeas"
+          },
           "amount": 150,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "chickpeas حمص pois chiches"
         }
       ],
@@ -95,27 +135,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "بيض", "fr": "Œufs", "en": "Eggs"},
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
           "amount": 4,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "eggs بيض oeufs"
         },
         {
-          "name": {"ar": "طماطم", "fr": "Tomates", "en": "Tomatoes"},
+          "name": {
+            "ar": "طماطم",
+            "fr": "Tomates",
+            "en": "Tomatoes"
+          },
           "amount": 4,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "tomato طماطم tomate"
         },
         {
-          "name": {"ar": "فلفل أخضر", "fr": "Poivron vert", "en": "Green pepper"},
+          "name": {
+            "ar": "فلفل أخضر",
+            "fr": "Poivron vert",
+            "en": "Green pepper"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "green pepper فلفل poivron"
         },
         {
-          "name": {"ar": "بصل", "fr": "Oignon", "en": "Onion"},
+          "name": {
+            "ar": "بصل",
+            "fr": "Oignon",
+            "en": "Onion"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "onion بصل oignon"
         }
       ],
@@ -161,27 +233,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "صدر دجاج", "fr": "Blanc de poulet", "en": "Chicken breast"},
+          "name": {
+            "ar": "صدر دجاج",
+            "fr": "Blanc de poulet",
+            "en": "Chicken breast"
+          },
           "amount": 600,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "chicken دجاج poulet"
         },
         {
-          "name": {"ar": "زبادي طبيعي", "fr": "Yaourt nature", "en": "Plain yogurt"},
+          "name": {
+            "ar": "زبادي طبيعي",
+            "fr": "Yaourt nature",
+            "en": "Plain yogurt"
+          },
           "amount": 100,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "yogurt زبادي yaourt"
         },
         {
-          "name": {"ar": "ثوم", "fr": "Ail", "en": "Garlic"},
+          "name": {
+            "ar": "ثوم",
+            "fr": "Ail",
+            "en": "Garlic"
+          },
           "amount": 3,
-          "unit": {"ar": "فصوص", "fr": "gousses", "en": "cloves"},
+          "unit": {
+            "ar": "فصوص",
+            "fr": "gousses",
+            "en": "cloves"
+          },
           "searchKey": "garlic ثوم ail"
         },
         {
-          "name": {"ar": "عصير الليمون", "fr": "Jus de citron", "en": "Lemon juice"},
+          "name": {
+            "ar": "عصير الليمون",
+            "fr": "Jus de citron",
+            "en": "Lemon juice"
+          },
           "amount": 2,
-          "unit": {"ar": "ملعقة كبيرة", "fr": "cuillères à soupe", "en": "tablespoons"},
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "cuillères à soupe",
+            "en": "tablespoons"
+          },
           "searchKey": "lemon ليمون citron"
         }
       ],
@@ -227,27 +331,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "سباغيتي", "fr": "Spaghetti", "en": "Spaghetti"},
+          "name": {
+            "ar": "سباغيتي",
+            "fr": "Spaghetti",
+            "en": "Spaghetti"
+          },
           "amount": 400,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "spaghetti سباغيتي spaghetti"
         },
         {
-          "name": {"ar": "بيض", "fr": "Œufs", "en": "Eggs"},
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
           "amount": 3,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "eggs بيض oeufs"
         },
         {
-          "name": {"ar": "جبن بارميزان", "fr": "Parmesan", "en": "Parmesan cheese"},
+          "name": {
+            "ar": "جبن بارميزان",
+            "fr": "Parmesan",
+            "en": "Parmesan cheese"
+          },
           "amount": 80,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "parmesan جبن parmesan"
         },
         {
-          "name": {"ar": "لحم مقدد", "fr": "Lardons", "en": "Bacon"},
+          "name": {
+            "ar": "لحم مقدد",
+            "fr": "Lardons",
+            "en": "Bacon"
+          },
           "amount": 150,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "bacon لحم مقدد lardons"
         }
       ],
@@ -293,27 +429,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "باذنجان", "fr": "Aubergine", "en": "Eggplant"},
+          "name": {
+            "ar": "باذنجان",
+            "fr": "Aubergine",
+            "en": "Eggplant"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "eggplant باذنجان aubergine"
         },
         {
-          "name": {"ar": "كوسة", "fr": "Courgettes", "en": "Zucchini"},
+          "name": {
+            "ar": "كوسة",
+            "fr": "Courgettes",
+            "en": "Zucchini"
+          },
           "amount": 2,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "zucchini كوسة courgette"
         },
         {
-          "name": {"ar": "طماطم", "fr": "Tomates", "en": "Tomatoes"},
+          "name": {
+            "ar": "طماطم",
+            "fr": "Tomates",
+            "en": "Tomatoes"
+          },
           "amount": 4,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "tomato طماطم tomate"
         },
         {
-          "name": {"ar": "فلفل حلو", "fr": "Poivron", "en": "Bell pepper"},
+          "name": {
+            "ar": "فلفل حلو",
+            "fr": "Poivron",
+            "en": "Bell pepper"
+          },
           "amount": 2,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "bell pepper فلفل poivron"
         }
       ],
@@ -359,27 +527,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "حمص", "fr": "Pois chiches", "en": "Chickpeas"},
+          "name": {
+            "ar": "حمص",
+            "fr": "Pois chiches",
+            "en": "Chickpeas"
+          },
           "amount": 150,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "chickpeas حمص pois chiches"
         },
         {
-          "name": {"ar": "عدس", "fr": "Lentilles", "en": "Lentils"},
+          "name": {
+            "ar": "عدس",
+            "fr": "Lentilles",
+            "en": "Lentils"
+          },
           "amount": 100,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "lentils عدس lentilles"
         },
         {
-          "name": {"ar": "طماطم مطحونة", "fr": "Tomates mixées", "en": "Crushed tomatoes"},
+          "name": {
+            "ar": "طماطم مطحونة",
+            "fr": "Tomates mixées",
+            "en": "Crushed tomatoes"
+          },
           "amount": 400,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "tomato طماطم tomate"
         },
         {
-          "name": {"ar": "لحم مقطع", "fr": "Viande en dés", "en": "Diced meat"},
+          "name": {
+            "ar": "لحم مقطع",
+            "fr": "Viande en dés",
+            "en": "Diced meat"
+          },
           "amount": 200,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "meat لحم viande"
         }
       ],
@@ -425,27 +625,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "صدر دجاج", "fr": "Blanc de poulet", "en": "Chicken breast"},
+          "name": {
+            "ar": "صدر دجاج",
+            "fr": "Blanc de poulet",
+            "en": "Chicken breast"
+          },
           "amount": 500,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "chicken دجاج poulet"
         },
         {
-          "name": {"ar": "خبز البرغر", "fr": "Pains burger", "en": "Burger buns"},
+          "name": {
+            "ar": "خبز البرغر",
+            "fr": "Pains burger",
+            "en": "Burger buns"
+          },
           "amount": 4,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "burger bun خبز burger"
         },
         {
-          "name": {"ar": "بيض", "fr": "Œufs", "en": "Eggs"},
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
           "amount": 2,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "eggs بيض oeufs"
         },
         {
-          "name": {"ar": "دقيق", "fr": "Farine", "en": "Flour"},
+          "name": {
+            "ar": "دقيق",
+            "fr": "Farine",
+            "en": "Flour"
+          },
           "amount": 100,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "flour دقيق farine"
         }
       ],
@@ -491,27 +723,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "شرائح لازانيا", "fr": "Feuilles de lasagne", "en": "Lasagna sheets"},
+          "name": {
+            "ar": "شرائح لازانيا",
+            "fr": "Feuilles de lasagne",
+            "en": "Lasagna sheets"
+          },
           "amount": 250,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "lasagna لازانيا lasagne"
         },
         {
-          "name": {"ar": "لحم مفروم", "fr": "Viande hachée", "en": "Ground beef"},
+          "name": {
+            "ar": "لحم مفروم",
+            "fr": "Viande hachée",
+            "en": "Ground beef"
+          },
           "amount": 500,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "ground beef لحم مفروم viande hachée"
         },
         {
-          "name": {"ar": "صلصة طماطم", "fr": "Sauce tomate", "en": "Tomato sauce"},
+          "name": {
+            "ar": "صلصة طماطم",
+            "fr": "Sauce tomate",
+            "en": "Tomato sauce"
+          },
           "amount": 400,
-          "unit": {"ar": "مل", "fr": "ml", "en": "ml"},
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
           "searchKey": "tomato sauce صلصة طماطم sauce tomate"
         },
         {
-          "name": {"ar": "جبن مبشور", "fr": "Fromage râpé", "en": "Grated cheese"},
+          "name": {
+            "ar": "جبن مبشور",
+            "fr": "Fromage râpé",
+            "en": "Grated cheese"
+          },
           "amount": 150,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "cheese جبن fromage"
         }
       ],
@@ -557,27 +821,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "بطاطا", "fr": "Pommes de terre", "en": "Potatoes"},
+          "name": {
+            "ar": "بطاطا",
+            "fr": "Pommes de terre",
+            "en": "Potatoes"
+          },
           "amount": 800,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "potato بطاطا pomme de terre"
         },
         {
-          "name": {"ar": "حليب", "fr": "Lait", "en": "Milk"},
+          "name": {
+            "ar": "حليب",
+            "fr": "Lait",
+            "en": "Milk"
+          },
           "amount": 300,
-          "unit": {"ar": "مل", "fr": "ml", "en": "ml"},
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
           "searchKey": "milk حليب lait"
         },
         {
-          "name": {"ar": "جبن مبشور", "fr": "Fromage râpé", "en": "Grated cheese"},
+          "name": {
+            "ar": "جبن مبشور",
+            "fr": "Fromage râpé",
+            "en": "Grated cheese"
+          },
           "amount": 150,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "cheese جبن fromage"
         },
         {
-          "name": {"ar": "كريمة طبخ", "fr": "Crème fraîche", "en": "Cooking cream"},
+          "name": {
+            "ar": "كريمة طبخ",
+            "fr": "Crème fraîche",
+            "en": "Cooking cream"
+          },
           "amount": 150,
-          "unit": {"ar": "مل", "fr": "ml", "en": "ml"},
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
           "searchKey": "cream كريمة crème"
         }
       ],
@@ -623,27 +919,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "دقيق", "fr": "Farine", "en": "Flour"},
+          "name": {
+            "ar": "دقيق",
+            "fr": "Farine",
+            "en": "Flour"
+          },
           "amount": 500,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "flour دقيق farine"
         },
         {
-          "name": {"ar": "خميرة الخبز", "fr": "Levure boulangère", "en": "Yeast"},
+          "name": {
+            "ar": "خميرة الخبز",
+            "fr": "Levure boulangère",
+            "en": "Yeast"
+          },
           "amount": 7,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "yeast خميرة levure"
         },
         {
-          "name": {"ar": "صلصة طماطم", "fr": "Sauce tomate", "en": "Tomato sauce"},
+          "name": {
+            "ar": "صلصة طماطم",
+            "fr": "Sauce tomate",
+            "en": "Tomato sauce"
+          },
           "amount": 150,
-          "unit": {"ar": "مل", "fr": "ml", "en": "ml"},
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
           "searchKey": "tomato sauce صلصة tomate"
         },
         {
-          "name": {"ar": "جبن موزاريلا", "fr": "Mozzarella", "en": "Mozzarella cheese"},
+          "name": {
+            "ar": "جبن موزاريلا",
+            "fr": "Mozzarella",
+            "en": "Mozzarella cheese"
+          },
           "amount": 200,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "mozzarella موزاريلا mozzarella"
         }
       ],
@@ -689,27 +1017,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "حمص مطبوخ", "fr": "Pois chiches cuits", "en": "Cooked chickpeas"},
+          "name": {
+            "ar": "حمص مطبوخ",
+            "fr": "Pois chiches cuits",
+            "en": "Cooked chickpeas"
+          },
           "amount": 400,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "chickpeas حمص pois chiches"
         },
         {
-          "name": {"ar": "طحينة", "fr": "Tahini", "en": "Tahini"},
+          "name": {
+            "ar": "طحينة",
+            "fr": "Tahini",
+            "en": "Tahini"
+          },
           "amount": 3,
-          "unit": {"ar": "ملاعق كبيرة", "fr": "cuillères à soupe", "en": "tablespoons"},
+          "unit": {
+            "ar": "ملاعق كبيرة",
+            "fr": "cuillères à soupe",
+            "en": "tablespoons"
+          },
           "searchKey": "tahini طحينة tahini"
         },
         {
-          "name": {"ar": "عصير الليمون", "fr": "Jus de citron", "en": "Lemon juice"},
+          "name": {
+            "ar": "عصير الليمون",
+            "fr": "Jus de citron",
+            "en": "Lemon juice"
+          },
           "amount": 2,
-          "unit": {"ar": "ملعقة كبيرة", "fr": "cuillères à soupe", "en": "tablespoons"},
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "cuillères à soupe",
+            "en": "tablespoons"
+          },
           "searchKey": "lemon ليمون citron"
         },
         {
-          "name": {"ar": "ثوم", "fr": "Ail", "en": "Garlic"},
+          "name": {
+            "ar": "ثوم",
+            "fr": "Ail",
+            "en": "Garlic"
+          },
           "amount": 1,
-          "unit": {"ar": "فص", "fr": "gousse", "en": "clove"},
+          "unit": {
+            "ar": "فص",
+            "fr": "gousse",
+            "en": "clove"
+          },
           "searchKey": "garlic ثوم ail"
         }
       ],
@@ -755,27 +1115,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "حمص منقوع غير مطبوخ", "fr": "Pois chiches secs trempés", "en": "Soaked dried chickpeas"},
+          "name": {
+            "ar": "حمص منقوع غير مطبوخ",
+            "fr": "Pois chiches secs trempés",
+            "en": "Soaked dried chickpeas"
+          },
           "amount": 300,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "chickpeas حمص pois chiches"
         },
         {
-          "name": {"ar": "بقدونس", "fr": "Persil", "en": "Parsley"},
+          "name": {
+            "ar": "بقدونس",
+            "fr": "Persil",
+            "en": "Parsley"
+          },
           "amount": 30,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "parsley بقدونس persil"
         },
         {
-          "name": {"ar": "بصل", "fr": "Oignon", "en": "Onion"},
+          "name": {
+            "ar": "بصل",
+            "fr": "Oignon",
+            "en": "Onion"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "onion بصل oignon"
         },
         {
-          "name": {"ar": "ثوم", "fr": "Ail", "en": "Garlic"},
+          "name": {
+            "ar": "ثوم",
+            "fr": "Ail",
+            "en": "Garlic"
+          },
           "amount": 2,
-          "unit": {"ar": "فصوص", "fr": "gousses", "en": "cloves"},
+          "unit": {
+            "ar": "فصوص",
+            "fr": "gousses",
+            "en": "cloves"
+          },
           "searchKey": "garlic ثوم ail"
         }
       ],
@@ -821,27 +1213,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "دقيق", "fr": "Farine", "en": "Flour"},
+          "name": {
+            "ar": "دقيق",
+            "fr": "Farine",
+            "en": "Flour"
+          },
           "amount": 175,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "flour دقيق farine"
         },
         {
-          "name": {"ar": "زبدة باردة", "fr": "Beurre froid", "en": "Cold butter"},
+          "name": {
+            "ar": "زبدة باردة",
+            "fr": "Beurre froid",
+            "en": "Cold butter"
+          },
           "amount": 100,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "butter زبدة beurre"
         },
         {
-          "name": {"ar": "بيض", "fr": "Œufs", "en": "Eggs"},
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
           "amount": 3,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "eggs بيض oeufs"
         },
         {
-          "name": {"ar": "كريمة طازجة", "fr": "Crème fraîche", "en": "Cream"},
+          "name": {
+            "ar": "كريمة طازجة",
+            "fr": "Crème fraîche",
+            "en": "Cream"
+          },
           "amount": 200,
-          "unit": {"ar": "مل", "fr": "ml", "en": "ml"},
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
           "searchKey": "cream كريمة crème"
         }
       ],
@@ -887,27 +1311,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "دقيق", "fr": "Farine", "en": "Flour"},
+          "name": {
+            "ar": "دقيق",
+            "fr": "Farine",
+            "en": "Flour"
+          },
           "amount": 140,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "flour دقيق farine"
         },
         {
-          "name": {"ar": "حليب", "fr": "Lait", "en": "Milk"},
+          "name": {
+            "ar": "حليب",
+            "fr": "Lait",
+            "en": "Milk"
+          },
           "amount": 200,
-          "unit": {"ar": "مل", "fr": "ml", "en": "ml"},
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
           "searchKey": "milk حليب lait"
         },
         {
-          "name": {"ar": "بيض", "fr": "Œufs", "en": "Eggs"},
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
           "amount": 2,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "eggs بيض oeufs"
         },
         {
-          "name": {"ar": "زبدة", "fr": "Beurre", "en": "Butter"},
+          "name": {
+            "ar": "زبدة",
+            "fr": "Beurre",
+            "en": "Butter"
+          },
           "amount": 25,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "butter زبدة beurre"
         }
       ],
@@ -953,27 +1409,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "دقيق", "fr": "Farine", "en": "Flour"},
+          "name": {
+            "ar": "دقيق",
+            "fr": "Farine",
+            "en": "Flour"
+          },
           "amount": 200,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "flour دقيق farine"
         },
         {
-          "name": {"ar": "سكر", "fr": "Sucre", "en": "Sugar"},
+          "name": {
+            "ar": "سكر",
+            "fr": "Sucre",
+            "en": "Sugar"
+          },
           "amount": 180,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "sugar سكر sucre"
         },
         {
-          "name": {"ar": "كاكاو", "fr": "Cacao", "en": "Cocoa powder"},
+          "name": {
+            "ar": "كاكاو",
+            "fr": "Cacao",
+            "en": "Cocoa powder"
+          },
           "amount": 50,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "cocoa كاكاو cacao"
         },
         {
-          "name": {"ar": "بيض", "fr": "Œufs", "en": "Eggs"},
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
           "amount": 3,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "eggs بيض oeufs"
         }
       ],
@@ -1019,27 +1507,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "جبن ماسكاربوني", "fr": "Mascarpone", "en": "Mascarpone cheese"},
+          "name": {
+            "ar": "جبن ماسكاربوني",
+            "fr": "Mascarpone",
+            "en": "Mascarpone cheese"
+          },
           "amount": 250,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "mascarpone ماسكاربوني mascarpone"
         },
         {
-          "name": {"ar": "بسكويت ليدي فينغر", "fr": "Biscuits à la cuillère", "en": "Ladyfinger biscuits"},
+          "name": {
+            "ar": "بسكويت ليدي فينغر",
+            "fr": "Biscuits à la cuillère",
+            "en": "Ladyfinger biscuits"
+          },
           "amount": 200,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "ladyfingers بسكويت biscuits"
         },
         {
-          "name": {"ar": "قهوة مركزة", "fr": "Café fort", "en": "Strong coffee"},
+          "name": {
+            "ar": "قهوة مركزة",
+            "fr": "Café fort",
+            "en": "Strong coffee"
+          },
           "amount": 200,
-          "unit": {"ar": "مل", "fr": "ml", "en": "ml"},
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
           "searchKey": "coffee قهوة café"
         },
         {
-          "name": {"ar": "سكر", "fr": "Sucre", "en": "Sugar"},
+          "name": {
+            "ar": "سكر",
+            "fr": "Sucre",
+            "en": "Sugar"
+          },
           "amount": 80,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "sugar سكر sucre"
         }
       ],
@@ -1085,27 +1605,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "تفاح", "fr": "Pommes", "en": "Apples"},
+          "name": {
+            "ar": "تفاح",
+            "fr": "Pommes",
+            "en": "Apples"
+          },
           "amount": 4,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "apple تفاح pomme"
         },
         {
-          "name": {"ar": "دقيق", "fr": "Farine", "en": "Flour"},
+          "name": {
+            "ar": "دقيق",
+            "fr": "Farine",
+            "en": "Flour"
+          },
           "amount": 250,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "flour دقيق farine"
         },
         {
-          "name": {"ar": "زبدة", "fr": "Beurre", "en": "Butter"},
+          "name": {
+            "ar": "زبدة",
+            "fr": "Beurre",
+            "en": "Butter"
+          },
           "amount": 125,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "butter زبدة beurre"
         },
         {
-          "name": {"ar": "سكر", "fr": "Sucre", "en": "Sugar"},
+          "name": {
+            "ar": "سكر",
+            "fr": "Sucre",
+            "en": "Sugar"
+          },
           "amount": 100,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "sugar سكر sucre"
         }
       ],
@@ -1151,27 +1703,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "موز ناضج", "fr": "Banane mûre", "en": "Ripe banana"},
+          "name": {
+            "ar": "موز ناضج",
+            "fr": "Banane mûre",
+            "en": "Ripe banana"
+          },
           "amount": 2,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "banana موز banane"
         },
         {
-          "name": {"ar": "دقيق", "fr": "Farine", "en": "Flour"},
+          "name": {
+            "ar": "دقيق",
+            "fr": "Farine",
+            "en": "Flour"
+          },
           "amount": 150,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "flour دقيق farine"
         },
         {
-          "name": {"ar": "حليب", "fr": "Lait", "en": "Milk"},
+          "name": {
+            "ar": "حليب",
+            "fr": "Lait",
+            "en": "Milk"
+          },
           "amount": 120,
-          "unit": {"ar": "مل", "fr": "ml", "en": "ml"},
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
           "searchKey": "milk حليب lait"
         },
         {
-          "name": {"ar": "بيض", "fr": "Œuf", "en": "Egg"},
+          "name": {
+            "ar": "بيض",
+            "fr": "Œuf",
+            "en": "Egg"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "egg بيض oeuf"
         }
       ],
@@ -1217,27 +1801,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "عدس أحمر", "fr": "Lentilles corail", "en": "Red lentils"},
+          "name": {
+            "ar": "عدس أحمر",
+            "fr": "Lentilles corail",
+            "en": "Red lentils"
+          },
           "amount": 250,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "lentils عدس lentilles"
         },
         {
-          "name": {"ar": "جزر", "fr": "Carotte", "en": "Carrot"},
+          "name": {
+            "ar": "جزر",
+            "fr": "Carotte",
+            "en": "Carrot"
+          },
           "amount": 2,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "carrot جزر carotte"
         },
         {
-          "name": {"ar": "بصل", "fr": "Oignon", "en": "Onion"},
+          "name": {
+            "ar": "بصل",
+            "fr": "Oignon",
+            "en": "Onion"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "onion بصل oignon"
         },
         {
-          "name": {"ar": "مرق خضروات", "fr": "Bouillon de légumes", "en": "Vegetable stock"},
+          "name": {
+            "ar": "مرق خضروات",
+            "fr": "Bouillon de légumes",
+            "en": "Vegetable stock"
+          },
           "amount": 1,
-          "unit": {"ar": "لتر", "fr": "litre", "en": "liter"},
+          "unit": {
+            "ar": "لتر",
+            "fr": "litre",
+            "en": "liter"
+          },
           "searchKey": "vegetable stock مرق bouillon"
         }
       ],
@@ -1283,27 +1899,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "طماطم", "fr": "Tomates", "en": "Tomatoes"},
+          "name": {
+            "ar": "طماطم",
+            "fr": "Tomates",
+            "en": "Tomatoes"
+          },
           "amount": 3,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "tomato طماطم tomate"
         },
         {
-          "name": {"ar": "خيار", "fr": "Concombre", "en": "Cucumber"},
+          "name": {
+            "ar": "خيار",
+            "fr": "Concombre",
+            "en": "Cucumber"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "cucumber خيار concombre"
         },
         {
-          "name": {"ar": "جبن فيتا", "fr": "Feta", "en": "Feta cheese"},
+          "name": {
+            "ar": "جبن فيتا",
+            "fr": "Feta",
+            "en": "Feta cheese"
+          },
           "amount": 150,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "feta جبن feta"
         },
         {
-          "name": {"ar": "زيتون أسود", "fr": "Olives noires", "en": "Black olives"},
+          "name": {
+            "ar": "زيتون أسود",
+            "fr": "Olives noires",
+            "en": "Black olives"
+          },
           "amount": 80,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "black olives زيتون olives"
         }
       ],
@@ -1349,27 +1997,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "صدر دجاج", "fr": "Blanc de poulet", "en": "Chicken breast"},
+          "name": {
+            "ar": "صدر دجاج",
+            "fr": "Blanc de poulet",
+            "en": "Chicken breast"
+          },
           "amount": 500,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "chicken دجاج poulet"
         },
         {
-          "name": {"ar": "حليب جوز الهند", "fr": "Lait de coco", "en": "Coconut milk"},
+          "name": {
+            "ar": "حليب جوز الهند",
+            "fr": "Lait de coco",
+            "en": "Coconut milk"
+          },
           "amount": 200,
-          "unit": {"ar": "مل", "fr": "ml", "en": "ml"},
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
           "searchKey": "coconut milk جوز الهند lait coco"
         },
         {
-          "name": {"ar": "بصل", "fr": "Oignon", "en": "Onion"},
+          "name": {
+            "ar": "بصل",
+            "fr": "Oignon",
+            "en": "Onion"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "onion بصل oignon"
         },
         {
-          "name": {"ar": "مسحوق الكاري", "fr": "Poudre de curry", "en": "Curry powder"},
+          "name": {
+            "ar": "مسحوق الكاري",
+            "fr": "Poudre de curry",
+            "en": "Curry powder"
+          },
           "amount": 2,
-          "unit": {"ar": "ملعقة صغيرة", "fr": "cuillères à café", "en": "teaspoons"},
+          "unit": {
+            "ar": "ملعقة صغيرة",
+            "fr": "cuillères à café",
+            "en": "teaspoons"
+          },
           "searchKey": "curry كاري curry"
         }
       ],
@@ -1415,27 +2095,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "لحم مفروم", "fr": "Viande hachée", "en": "Ground beef"},
+          "name": {
+            "ar": "لحم مفروم",
+            "fr": "Viande hachée",
+            "en": "Ground beef"
+          },
           "amount": 500,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "ground beef لحم مفروم viande hachée"
         },
         {
-          "name": {"ar": "بصل", "fr": "Oignon", "en": "Onion"},
+          "name": {
+            "ar": "بصل",
+            "fr": "Oignon",
+            "en": "Onion"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "onion بصل oignon"
         },
         {
-          "name": {"ar": "طماطم مطحونة", "fr": "Tomates mixées", "en": "Crushed tomatoes"},
+          "name": {
+            "ar": "طماطم مطحونة",
+            "fr": "Tomates mixées",
+            "en": "Crushed tomatoes"
+          },
           "amount": 400,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "tomatoes طماطم tomates"
         },
         {
-          "name": {"ar": "بيض", "fr": "Œuf", "en": "Egg"},
+          "name": {
+            "ar": "بيض",
+            "fr": "Œuf",
+            "en": "Egg"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "egg بيض oeuf"
         }
       ],
@@ -1481,27 +2193,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "أرز مطبوخ", "fr": "Riz cuit", "en": "Cooked rice"},
+          "name": {
+            "ar": "أرز مطبوخ",
+            "fr": "Riz cuit",
+            "en": "Cooked rice"
+          },
           "amount": 400,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "rice أرز riz"
         },
         {
-          "name": {"ar": "صدر دجاج", "fr": "Blanc de poulet", "en": "Chicken breast"},
+          "name": {
+            "ar": "صدر دجاج",
+            "fr": "Blanc de poulet",
+            "en": "Chicken breast"
+          },
           "amount": 250,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "chicken دجاج poulet"
         },
         {
-          "name": {"ar": "جزر", "fr": "Carotte", "en": "Carrot"},
+          "name": {
+            "ar": "جزر",
+            "fr": "Carotte",
+            "en": "Carrot"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "carrot جزر carotte"
         },
         {
-          "name": {"ar": "بيض", "fr": "Œufs", "en": "Eggs"},
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
           "amount": 2,
-          "unit": {"ar": "حبات", "fr": "pièces", "en": "pieces"},
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
           "searchKey": "eggs بيض oeufs"
         }
       ],
@@ -1547,27 +2291,59 @@
       },
       "ingredients": [
         {
-          "name": {"ar": "بطاطا", "fr": "Pommes de terre", "en": "Potatoes"},
+          "name": {
+            "ar": "بطاطا",
+            "fr": "Pommes de terre",
+            "en": "Potatoes"
+          },
           "amount": 300,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "potato بطاطا pomme de terre"
         },
         {
-          "name": {"ar": "بازلاء", "fr": "Petits pois", "en": "Peas"},
+          "name": {
+            "ar": "بازلاء",
+            "fr": "Petits pois",
+            "en": "Peas"
+          },
           "amount": 100,
-          "unit": {"ar": "غ", "fr": "g", "en": "g"},
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
           "searchKey": "peas بازلاء petits pois"
         },
         {
-          "name": {"ar": "بصل", "fr": "Oignon", "en": "Onion"},
+          "name": {
+            "ar": "بصل",
+            "fr": "Oignon",
+            "en": "Onion"
+          },
           "amount": 1,
-          "unit": {"ar": "حبة", "fr": "pièce", "en": "piece"},
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
           "searchKey": "onion بصل oignon"
         },
         {
-          "name": {"ar": "أوراق السمبوسة", "fr": "Feuilles de samoussa", "en": "Samosa wrappers"},
+          "name": {
+            "ar": "أوراق السمبوسة",
+            "fr": "Feuilles de samoussa",
+            "en": "Samosa wrappers"
+          },
           "amount": 12,
-          "unit": {"ar": "ورقة", "fr": "feuilles", "en": "sheets"},
+          "unit": {
+            "ar": "ورقة",
+            "fr": "feuilles",
+            "en": "sheets"
+          },
           "searchKey": "samosa wrappers عجينة السمبوسة feuilles"
         }
       ],
@@ -1591,6 +2367,1464 @@
           "Fry until golden and crispy."
         ]
       }
+    },
+    {
+      "id": "oumwalid_cauliflower_potato_gratin",
+      "category": "main",
+      "prepTimeMinutes": 20,
+      "servings": 4,
+      "difficulty": "easy",
+      "youtubeUrl": "",
+      "imageUrl": "",
+      "title": {
+        "ar": "كراتان الشوفلور والبطاطا بدون لحم",
+        "fr": "Gratin de chou-fleur et pommes de terre sans viande",
+        "en": "Meatless Cauliflower and Potato Gratin"
+      },
+      "description": {
+        "ar": "وصفة كراتان اقتصادية وسريعة بدون لحوم، تعتمد على الشوفلور المغلي والبطاطا المقلية مع صلصة البيشاميل بالجبن والثوم.",
+        "fr": "Une recette de gratin économique et rapide sans viande, à base de chou-fleur bouilli et pommes de terre frites avec une sauce béchamel au fromage et à l'ail.",
+        "en": "An economical and quick meatless gratin recipe featuring boiled cauliflower and fried potatoes with a cheesy garlic béchamel sauce."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "شوفلور (قرنبيط)",
+            "fr": "Chou-fleur",
+            "en": "Cauliflower"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "رأس صغير",
+            "fr": "petite tête",
+            "en": "small head"
+          },
+          "searchKey": "Cauliflower Chou-fleur شوفلور قرنبيط"
+        },
+        {
+          "name": {
+            "ar": "بطاطا مقلية دوائر",
+            "fr": "Pommes de terre frites en rondelles",
+            "en": "Fried potato slices"
+          },
+          "amount": 3.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Potato Pomme de terre بطاطا"
+        },
+        {
+          "name": {
+            "ar": "ورق غار (رند)",
+            "fr": "Feuilles de laurier",
+            "en": "Bay leaves"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "وريقات",
+            "fr": "feuilles",
+            "en": "leaves"
+          },
+          "searchKey": "Bay leaf Laurier رند ورق غار"
+        },
+        {
+          "name": {
+            "ar": "ثوم",
+            "fr": "Ail",
+            "en": "Garlic"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "فصوص",
+            "fr": "gousses",
+            "en": "cloves"
+          },
+          "searchKey": "Garlic Ail ثوم"
+        },
+        {
+          "name": {
+            "ar": "مارغارين",
+            "fr": "Margarine",
+            "en": "Margarine"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Margarine Margarine مارغارين"
+        },
+        {
+          "name": {
+            "ar": "فرينة (طحين)",
+            "fr": "Farine",
+            "en": "Flour"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Flour Farine فرينة طحين"
+        },
+        {
+          "name": {
+            "ar": "حليب",
+            "fr": "Lait",
+            "en": "Milk"
+          },
+          "amount": 500.0,
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
+          "searchKey": "Milk Lait حليب"
+        },
+        {
+          "name": {
+            "ar": "جبن طري",
+            "fr": "Fromage fondu",
+            "en": "Cream cheese"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Cheese Fromage جبن"
+        },
+        {
+          "name": {
+            "ar": "جبن شيدر مبشور",
+            "fr": "Fromage cheddar râpé",
+            "en": "Grated cheddar cheese"
+          },
+          "amount": 50.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Cheddar Cheddar شيدر جبن مبشور"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نغلي قطع الشوفلور في ماء مملح مع ورق الغار وفصوص الثوم بقشورها حتى ينضج، ثم نصفيه.",
+          "نضع طبقة من البطاطا المقلية دوائر في صينية الفرن، ونوزع فوقها قطع الشوفلور المغلي.",
+          "نحضر الصلصة بتحميص الفرينة مع المارغارين ثم نضيف الحليب تدريجياً مع التنسيم بالملح والفلفل الأسود وهرس فصوص الثوم المغلية وإضافة الجبن الطري.",
+          "نفرغ صلصة البيشاميل فوق الشوفلور والبطاطا ونرش الجبن المبشور على الوجه.",
+          "ندخل الصينية للفرن حتى تتحمر وتتجمر ثم تقدم ساخنة."
+        ],
+        "fr": [
+          "Faire bouillir les fleurettes de chou-fleur dans de l'eau salée avec le laurier et les gousses d'ail entières jusqu'à cuisson, puis égoutter.",
+          "Disposer une couche de rondelles de pommes de terre frites dans un plat à four, puis répartir le chou-fleur par-dessus.",
+          "Préparer la sauce en torréfiant la farine dans la margarine, ajouter le lait progressivement, assaisonner de sel et poivre, écraser l'ail bouilli et incorporer le fromage fondu.",
+          "Verser la béchamel sur le chou-fleur et les pommes de terre, puis parsemer de fromage râpé.",
+          "Enfourner jusqu'à ce que le gratin soit bien doré et gratiné, puis servir chaud."
+        ],
+        "en": [
+          "Boil cauliflower florets in salted water with bay leaves and unpeeled garlic cloves until tender, then drain.",
+          "Arrange a layer of fried potato slices in a baking dish and spread the boiled cauliflower florets on top.",
+          "Make the sauce by toasting flour in margarine, gradually whisking in milk, seasoning with salt and pepper, mashing the boiled garlic, and melting in cream cheese.",
+          "Pour the béchamel sauce over the cauliflower and potatoes, then top with grated cheddar cheese.",
+          "Bake in the oven until golden brown and bubbly, then serve warm."
+        ]
+      },
+      "sourceUrl": ""
+    },
+    {
+      "id": "oumwalid_chocolate_banana_dessert",
+      "category": "dessert",
+      "prepTimeMinutes": 15,
+      "servings": 6,
+      "difficulty": "easy",
+      "youtubeUrl": "https://www.youtube.com/watch?v=A8vNis6Yy4Q",
+      "imageUrl": "https://img.youtube.com/vi/A8vNis6Yy4Q/hqdefault.jpg",
+      "title": {
+        "ar": "تحلية الشوكولا والموز الخفيفة",
+        "fr": "Dessert léger au chocolat et à la banane",
+        "en": "Light Chocolate Banana Dessert"
+      },
+      "description": {
+        "ar": "تحلية باردة خفيفة في كؤوس بمكونات بسيطة، تتكون من طبقات البسكويت، الموز، الكراميل وكريمة الشوكولا الناعمة.",
+        "fr": "Un dessert frais et léger en verrines avec des ingrédients simples, composé de couches de biscuits, de banane, de caramel et d'une crème au chocolat onctueuse.",
+        "en": "A light and chilled verrine dessert with simple ingredients, layered with biscuits, banana slices, caramel, and smooth chocolate cream."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "بسكويت مطحون",
+            "fr": "Biscuits moulus",
+            "en": "Crushed biscuits"
+          },
+          "amount": 200.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Biscuit Biscuit بسكويت"
+        },
+        {
+          "name": {
+            "ar": "مارغارين ذائبة",
+            "fr": "Margarine fondue",
+            "en": "Melted margarine"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Margarine Margarine مارغارين"
+        },
+        {
+          "name": {
+            "ar": "موز",
+            "fr": "Bananes",
+            "en": "Bananas"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Banana Banane موز"
+        },
+        {
+          "name": {
+            "ar": "صوص كراميل",
+            "fr": "Sauce caramel",
+            "en": "Caramel sauce"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Caramel Caramel كراميل"
+        },
+        {
+          "name": {
+            "ar": "حليب",
+            "fr": "Lait",
+            "en": "Milk"
+          },
+          "amount": 500.0,
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
+          "searchKey": "Milk Lait حليب"
+        },
+        {
+          "name": {
+            "ar": "سكر",
+            "fr": "Sucre",
+            "en": "Sugar"
+          },
+          "amount": 4.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Sugar Sucre سكر"
+        },
+        {
+          "name": {
+            "ar": "مايزينا (نشا)",
+            "fr": "Fécule de maïs",
+            "en": "Cornstarch"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Cornstarch Fécule de maïs مايزينا نشا"
+        },
+        {
+          "name": {
+            "ar": "كاكاو بني مر",
+            "fr": "Cacao amer",
+            "en": "Unsweetened cocoa powder"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Cocoa Cacao كاكاو"
+        },
+        {
+          "name": {
+            "ar": "شوكولا بالحليب",
+            "fr": "Chocolat au lait",
+            "en": "Milk chocolate"
+          },
+          "amount": 100.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Chocolate Chocolat شوكولا"
+        },
+        {
+          "name": {
+            "ar": "ماء بارد",
+            "fr": "Eau froide",
+            "en": "Cold water"
+          },
+          "amount": 0.5,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Water Eau ماء"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نطحن البسكويت ونخلطه مع المارغارين الذائبة ونوزعه في الكؤوس دون الضغط عليه.",
+          "نضيف دوائر الموز والقليل من صوص الكراميل فوق طبقة البسكويت.",
+          "نخلط الحليب، السكر، المايزينا، والكاكاو بارد في بارد، ثم نضع الخليط على النار حتى يغلي ويستوي القوام.",
+          "نرفع الكريمة عن النار ونضيف الشوكولا بالحليب ونحرك حتى تذوب، ثم نضيف الماء البارد ونخلط بالميكسور للحصول على قوام خفيف.",
+          "نفرغ الكريمة في الكؤوس ندخلها الثلاجة لتبرد تماماً، ثم نزين بشرائح الموز المكرملة والمكسرات."
+        ],
+        "fr": [
+          "Moudre les biscuits, les mélanger avec la margarine fondue et les répartir dans des verrines sans tasser.",
+          "Ajouter des rondelles de banane et un filet de sauce caramel sur la couche de biscuit.",
+          "Mélanger à froid le lait, le sucre, la fécule et le cacao, puis porter à ébullition sur feu moyen jusqu'à épaississement.",
+          "Hors du feu, ajouter le chocolat au lait et mélanger pour le fondre, puis verser l'eau froide et mixer pour obtenir une texture légère.",
+          "Verser la crème dans les verrines, placer au frais jusqu'à refroidissement complet, puis décorer de rondelles de banane caramélisées et de fruits secs."
+        ],
+        "en": [
+          "Crush biscuits and mix with melted margarine, then divide among verrines without pressing down.",
+          "Add banana slices and a drizzle of caramel sauce over the biscuit base.",
+          "Whisk milk, sugar, cornstarch, and cocoa powder together cold, then heat until it comes to a boil and thickens.",
+          "Remove from heat, add milk chocolate until melted, then blend in cold water with an immersion blender for a smooth light texture.",
+          "Pour the chocolate cream into verrines, chill completely in the fridge, and garnish with caramelized banana slices and nuts."
+        ]
+      },
+      "sourceUrl": ""
+    },
+    {
+      "id": "oumwalid_magic_puff_pastry",
+      "category": "snack",
+      "prepTimeMinutes": 20,
+      "servings": 8,
+      "difficulty": "medium",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XhIq6zYxR4c",
+      "imageUrl": "https://img.youtube.com/vi/XhIq6zYxR4c/hqdefault.jpg",
+      "title": {
+        "ar": "العجينة المورقة السحرية",
+        "fr": "Pâte feuilletée magique express",
+        "en": "Express Magic Puff Pastry"
+      },
+      "description": {
+        "ar": "طريقة سحرية وسريعة لتحضير العجينة المورقة بدون تعب أو كثرة الطي، مع نتيجة توريق رائعة للمملحات والحلويات.",
+        "fr": "Une méthode magique et rapide pour préparer la pâte feuilletée sans effort ni tourages complexes, garantissant un feuilletage parfait.",
+        "en": "A quick and effortless magic method for preparing puff pastry without complex folding, yielding fantastic flaky layers."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "فرينة (طحين)",
+            "fr": "Farine",
+            "en": "Flour"
+          },
+          "amount": 500.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Flour Farine فرينة طحين"
+        },
+        {
+          "name": {
+            "ar": "ملح",
+            "fr": "Sel",
+            "en": "Salt"
+          },
+          "amount": 0.5,
+          "unit": {
+            "ar": "ملعقة صغيرة",
+            "fr": "c. à café",
+            "en": "tsp"
+          },
+          "searchKey": "Salt Sel ملح"
+        },
+        {
+          "name": {
+            "ar": "خل",
+            "fr": "Vinaigre",
+            "en": "Vinegar"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Vinegar Vinaigre خل"
+        },
+        {
+          "name": {
+            "ar": "زيت",
+            "fr": "Huile",
+            "en": "Oil"
+          },
+          "amount": 4.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Oil Huile زيت"
+        },
+        {
+          "name": {
+            "ar": "مارغارين التوريق",
+            "fr": "Margarine de feuilletage",
+            "en": "Puff pastry margarine"
+          },
+          "amount": 250.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Margarine Margarine مارغارين توريق"
+        },
+        {
+          "name": {
+            "ar": "ماء بارد",
+            "fr": "Eau froide",
+            "en": "Cold water"
+          },
+          "amount": 250.0,
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
+          "searchKey": "Water Eau ماء"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نخلط الفرينة، الملح، الخل، والزيت ثم نجمع العجينة بالماء البارد ونتركها ترتاح 10 دقائق.",
+          "نفتح العجينة بشكل مستطيل رقيق، ثم نبشر مارغارين التوريق الباردة فوق سطح العجينة بالكامل.",
+          "نلف العجينة على شكل رول (حلزوني)، ثم نبسط الرول طولياً بالحلال.",
+          "نطوي العجينة على ثلاثة (الطي الأول)، ثم نفتحها مرة أخرى ونطويها مجدداً بنفس الطريقة.",
+          "تصبح العجينة المورقة جاهزة للاستخدام الفوري أو الحفظ في المجمد."
+        ],
+        "fr": [
+          "Mélanger la farine, le sel, le vinaigre et l'huile, ramasser la pâte avec l'eau froide et laisser reposer 10 minutes.",
+          "Étaler la pâte en un fin rectangle, puis râper la margarine de feuilletage bien froide sur toute la surface.",
+          "Rouler la pâte sur elle-même en boudin, puis l'étaler dans la longueur au rouleau.",
+          "Plier la pâte en trois (premier tour), l'étaler à nouveau et répéter le pliage en trois une seconde fois.",
+          "La pâte feuilletée est prête à être utilisée immédiatement ou congelée."
+        ],
+        "en": [
+          "Combine flour, salt, vinegar, and oil, bind into a dough with cold water, and let rest for 10 minutes.",
+          "Roll out dough into a thin rectangle and grate cold puff pastry margarine evenly over the entire surface.",
+          "Roll dough tightly into a log, then roll out flat lengthwise with a rolling pin.",
+          "Fold into thirds (first turn), roll out again flat, and fold into thirds a second time.",
+          "The puff pastry is now ready for immediate baking or freezing."
+        ]
+      },
+      "sourceUrl": ""
+    },
+    {
+      "id": "oumwalid_creme_brulee",
+      "category": "dessert",
+      "prepTimeMinutes": 15,
+      "servings": 3,
+      "difficulty": "medium",
+      "youtubeUrl": "https://www.youtube.com/watch?v=F_fP4D_9nC4",
+      "imageUrl": "https://img.youtube.com/vi/F_fP4D_9nC4/hqdefault.jpg",
+      "title": {
+        "ar": "الكريمة المحروقة (Crème Brûlée)",
+        "fr": "Crème Brûlée traditionnelle",
+        "en": "Classic Crème Brûlée"
+      },
+      "description": {
+        "ar": "تحلية الكريمة المحروقة الفاخرة بأسلوب مبسط باستخدام الكأس، ناعمة وحريرية مع طبقة كراميل مقرمشة على الوجه.",
+        "fr": "Un dessert classique raffiné mesuré au verre, crémeux et onctueux sous une fine couche de caramel croustillant.",
+        "en": "A sophisticated traditional dessert using cup measurements, featuring a smooth rich custard underneath a crisp caramelized sugar shell."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "حليب",
+            "fr": "Lait",
+            "en": "Milk"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Milk Lait حليب"
+        },
+        {
+          "name": {
+            "ar": "كريمة طازجة",
+            "fr": "Crème fraîche",
+            "en": "Heavy cream"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Cream Crème كريمة"
+        },
+        {
+          "name": {
+            "ar": "صفار بيض",
+            "fr": "Jaunes d'œufs",
+            "en": "Egg yolks"
+          },
+          "amount": 3.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Egg Oeuf بيض صفار"
+        },
+        {
+          "name": {
+            "ar": "سكر",
+            "fr": "Sucre",
+            "en": "Sugar"
+          },
+          "amount": 0.5,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Sugar Sucre سكر"
+        },
+        {
+          "name": {
+            "ar": "فانيليا سائلة",
+            "fr": "Vanille liquide",
+            "en": "Liquid vanilla extract"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "ملعقة صغيرة",
+            "fr": "c. à café",
+            "en": "tsp"
+          },
+          "searchKey": "Vanilla Vanille فانيليا"
+        },
+        {
+          "name": {
+            "ar": "سكر للكراميل",
+            "fr": "Sucre pour caraméliser",
+            "en": "Sugar for torching"
+          },
+          "amount": 3.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Sugar Sucre سكر"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نسخن الحليب والكريمة الطازجة في كسرونة على النار حتى يقترب من الغليان.",
+          "نخفق صفار البيض مع السكر والفانيليا حتى يصبح الخليط فاتح اللون.",
+          "نضيف الحليب الساخن تدريجياً إلى خليط البيض مع التحريك المستمر لمنع تكتل البيض.",
+          "نسكب الكريمة في قوالب السيراميك، ونضع القوالب في صينية بها ماء ساخن (حمام مائي).",
+          "نخبز القوالب في فرن على 180 درجة مئوية لمدة 35-40 دقيقة، ثم نبردها في الثلاجة 4 ساعات، ونرش السكر على الوجه ونحرقه بالشاليمو قبل التقديم."
+        ],
+        "fr": [
+          "Faire chauffer le lait et la crème fraîche dans une casserole jusqu'au frémissement.",
+          "Fouetter les jaunes d'œufs avec le sucre et la vanille jusqu'à ce que le mélange blanchisse.",
+          "Verser progressivement le mélange lait-crème chaud sur les œufs en fouettant sans s'arrêter.",
+          "Répartir dans des ramequins, placer les ramequins dans un plat au bain-marie d'eau chaude.",
+          "Enfourner à 180°C pendant 35-40 minutes, réfrigérer 4 heures, puis saupoudrer de sucre et caraméliser au chalumeau avant de servir."
+        ],
+        "en": [
+          "Heat milk and heavy cream in a saucepan until warm and just below boiling.",
+          "Whisk egg yolks, sugar, and vanilla together until pale and smooth.",
+          "Gradually pour the hot milk mixture into the egg mixture while whisking constantly.",
+          "Pour custard into ramequins and place them in a baking dish filled halfway with hot water (water bath).",
+          "Bake at 180°C (350°F) for 35-40 minutes, chill in fridge for 4 hours, then sprinkle sugar on top and caramelize with a kitchen torch."
+        ]
+      },
+      "sourceUrl": ""
+    },
+    {
+      "id": "oumwalid_mini_pastry_cake",
+      "category": "dessert",
+      "prepTimeMinutes": 25,
+      "servings": 5,
+      "difficulty": "medium",
+      "youtubeUrl": "https://www.youtube.com/watch?v=I7X8nC_9H-s",
+      "imageUrl": "https://img.youtube.com/vi/I7X8nC_9H-s/hqdefault.jpg",
+      "title": {
+        "ar": "باتيسري المول الأسطوري",
+        "fr": "Gâteau pâtissier au moule rectangulaire",
+        "en": "Rectangular Mold Pastry Cake"
+      },
+      "description": {
+        "ar": "كيكة باتيسري منزلية بمقادير بسيطة وبسكون خفيف يشبه الجينواز، محشية ومغلفة بكريمة الشونتيي وتزيين الشوكولا.",
+        "fr": "Un gâteau pâtissier maison léger et moelleux, garni et recouvert de crème chantilly avec un décor gourmand en chocolat.",
+        "en": "A delicious homemade pastry cake with a light sponge layer, filled and frosted with whipped cream and chocolate curl decorations."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
+          "amount": 3.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Egg Oeuf بيض"
+        },
+        {
+          "name": {
+            "ar": "سكر",
+            "fr": "Sucre",
+            "en": "Sugar"
+          },
+          "amount": 0.5,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Sugar Sucre سكر"
+        },
+        {
+          "name": {
+            "ar": "زيت",
+            "fr": "Huile",
+            "en": "Oil"
+          },
+          "amount": 3.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Oil Huile زيت"
+        },
+        {
+          "name": {
+            "ar": "فرينة (طحين)",
+            "fr": "Farine",
+            "en": "Flour"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Flour Farine فرينة طحين"
+        },
+        {
+          "name": {
+            "ar": "خميرة حلويات",
+            "fr": "Levure chimique",
+            "en": "Baking powder"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "ملعقة صغيرة",
+            "fr": "c. à café",
+            "en": "tsp"
+          },
+          "searchKey": "Baking powder Levure خميرة"
+        },
+        {
+          "name": {
+            "ar": "بودرة الشونتيي",
+            "fr": "Poudre de chantilly",
+            "en": "Whipped topping powder"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Chantilly Chantilly شونتيي"
+        },
+        {
+          "name": {
+            "ar": "حليب بارد",
+            "fr": "Lait froid",
+            "en": "Cold milk"
+          },
+          "amount": 0.75,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Milk Lait حليب"
+        },
+        {
+          "name": {
+            "ar": "شوكولا بالحليب",
+            "fr": "Chocolat au lait",
+            "en": "Milk chocolate"
+          },
+          "amount": 150.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Chocolate Chocolat شوكولا"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نخفق البيض والسكر والفانيليا بالخلاط الكهربائي حتى يصبح الخليط رغوياً، ثم نضيف الزيت ونخلط.",
+          "نضيف الفرينة والخميرة المنخولة تدريجياً ونحرك من الأسفل إلى الأعلى للحفاظ على القوام الإسفنجي.",
+          "نفرغ الخليط في قالب مستطيل (30×10 سم) مبطن بورق الطهي ونخبزه على 180 درجة مئوية حتى ينضج.",
+          "نخفق بودرة الشونتيي مع الحليب البارد، ثم نقسم الكيكة الباردة لنصفين ونشربها بالحليب.",
+          "نحشي الكيكة بكريمة الشونتيي ونغلف الوجه والأطراف، ثم نزين الوجه بشعيرات الشوكولا الذائبة والمجمدة."
+        ],
+        "fr": [
+          "Fouetter les œufs, le sucre et la vanille au batteur jusqu'à ce que le mélange blanchisse et mousse, puis incorporer l'huile.",
+          "Ajouter la farine et la levure tamisées progressivement en mélangeant délicatement de bas en haut.",
+          "Verser la pâte dans un moule rectangulaire (30x10 cm) tapissé de papier cuisson et enfourner à 180°C.",
+          "Monter la chantilly avec le lait froid, couper le gâteau refroidi en deux et l'imbiber de lait.",
+          "Garnir le gâteau de chantilly, recouvrir le dessus et les côtés, puis décorer avec des copeaux de chocolat."
+        ],
+        "en": [
+          "Whip eggs, sugar, and vanilla extract until thick and fluffy, then mix in oil.",
+          "Fold in sifted flour and baking powder gently from bottom to top to keep aeration.",
+          "Pour batter into a lined rectangular loaf pan (30x10 cm) and bake at 180°C until golden.",
+          "Whip chantilly powder with cold milk, slice cooled cake horizontally into two layers, and soak with cold milk.",
+          "Fill cake with whipped cream, cover top and sides, and top with chilled shaved chocolate curls."
+        ]
+      },
+      "sourceUrl": ""
+    },
+    {
+      "id": "oumwalid_flan_biscuit_dessert",
+      "category": "dessert",
+      "prepTimeMinutes": 20,
+      "servings": 8,
+      "difficulty": "easy",
+      "youtubeUrl": "",
+      "imageUrl": "",
+      "title": {
+        "ar": "تحلية رمضانية بالفلون وبسكويت الشوكولا",
+        "fr": "Dessert au flan et biscuits chocolat",
+        "en": "Ramadan Flan & Chocolate Biscuit Dessert"
+      },
+      "description": {
+        "ar": "تحلية عائلية باردة وخفيفة تناسب سهرات رمضان، تدمج بين كريمة الفلون المخفوقة مع الشونتيي وطبقات بسكويت الشوكولا وغاناش الشوكولا.",
+        "fr": "Un grand dessert familial pour le Ramadan, combinant une mousse au flan et chantilly avec des couches de biscuits au chocolat et une ganache miroir.",
+        "en": "A light cold family dessert ideal for Ramadan evenings, combining flan whipped chantilly cream with chocolate biscuits and chocolate ganache."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "حليب",
+            "fr": "Lait",
+            "en": "Milk"
+          },
+          "amount": 500.0,
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
+          "searchKey": "Milk Lait حليب"
+        },
+        {
+          "name": {
+            "ar": "فلون فانيليا",
+            "fr": "Flan à la vanille",
+            "en": "Vanilla flan powder"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "كيس",
+            "fr": "sachet",
+            "en": "pack"
+          },
+          "searchKey": "Flan Flan فلون"
+        },
+        {
+          "name": {
+            "ar": "مايزينا (نشا)",
+            "fr": "Fécule de maïs",
+            "en": "Cornstarch"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Cornstarch Fécule مايزينا نشا"
+        },
+        {
+          "name": {
+            "ar": "بودرة الشونتيي",
+            "fr": "Poudre de chantilly",
+            "en": "Whipped topping powder"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Chantilly Chantilly شونتيي"
+        },
+        {
+          "name": {
+            "ar": "بسكويت شوكولا",
+            "fr": "Biscuits au chocolat",
+            "en": "Chocolate biscuits"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "علبة",
+            "fr": "paquet",
+            "en": "pack"
+          },
+          "searchKey": "Biscuit Biscuit بسكويت"
+        },
+        {
+          "name": {
+            "ar": "شوكولا بالحليب",
+            "fr": "Chocolat au lait",
+            "en": "Milk chocolate"
+          },
+          "amount": 100.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Chocolate Chocolat شوكولا"
+        },
+        {
+          "name": {
+            "ar": "مارغارين",
+            "fr": "Margarine",
+            "en": "Margarine"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "ملعقة صغيرة",
+            "fr": "c. à café",
+            "en": "tsp"
+          },
+          "searchKey": "Margarine Margarine مارغارين"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نطبخ الحليب مع الفلون والمايزينا على النار حتى يغلي، ثم نتركه يبرد ويجمد تماماً في الثلاجة.",
+          "نخفق بودرة الشونتيي مع نصف كأس حليب بارد، ثم نضيف إليها الفلون البارد المتماسك ونخفقهما بالخلاط للحصول على كريمة خفيفة.",
+          "نغمس بسكويت الشوكولا في الحليب ونرصه كطبقة أولى في القالب، نغطيها بصف من الكريمة، ثم نكرر الطبقات.",
+          "ندخل القالب للثلاجة لمدة ساعة، ثم نذيب الشوكولا مع ربع كأس حليب والمارغارين ونصب الغاناش على الوجه.",
+          "نزين الوجه بفتات البسكويت ونبرد التحلية جيداً قبل التقديم."
+        ],
+        "fr": [
+          "Faire cuire le lait, le sachet de flan et la fécule sur feu doux jusqu'à ébullition, puis faire prendre au frais.",
+          "Monter la chantilly avec le lait froid, puis incorporer le flan pris et fouetter ensemble jusqu'à consistance mousseuse.",
+          "Tremper les biscuits au chocolat dans du lait et tapisser le fond du moule, étaler une couche de crème, puis répéter l'opération.",
+          "Placer au frais 1 heure, faire fondre le chocolat avec le lait et la margarine, puis verser le ganache sur la surface.",
+          "Décorer avec des brisures de biscuits et servir bien frais."
+        ],
+        "en": [
+          "Cook milk, flan powder, and cornstarch on medium heat until boiling, then chill until set completely.",
+          "Whip chantilly powder with cold milk, then add chilled flan and beat together into a creamy smooth texture.",
+          "Dip chocolate biscuits in milk and line baking dish, layer with cream mixture, and repeat layers.",
+          "Refrigerate for 1 hour, melt milk chocolate with milk and margarine, and spread ganache over top.",
+          "Garnish with crushed biscuits and chill thoroughly before serving."
+        ]
+      },
+      "sourceUrl": ""
+    },
+    {
+      "id": "oumwalid_stuffed_potato_cake",
+      "category": "main",
+      "prepTimeMinutes": 20,
+      "servings": 4,
+      "difficulty": "easy",
+      "youtubeUrl": "",
+      "imageUrl": "",
+      "title": {
+        "ar": "خبزة البطاطا المحشية باللحم المفروم",
+        "fr": "Galette de pommes de terre farcie à la viande hachée",
+        "en": "Stuffed Potato Mold with Minced Meat"
+      },
+      "description": {
+        "ar": "وصفة عائلية مميزة وسهلة، تتكون من قالب دوائر البطاطا المقلية المحشية باللحم المفروم والجبن والبيض المحمر في الفرن.",
+        "fr": "Un plat familial simple et gourmand, composé de rondelles de pommes de terre frites farcies de viande hachée, fromage et œufs cuit au four.",
+        "en": "A delicious and easy family dish composed of fried potato slice layers stuffed with seasoned minced beef, melting cheese, and baked eggs."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "بطاطا مقلية دوائر",
+            "fr": "Pommes de terre frites en rondelles",
+            "en": "Fried potato slices"
+          },
+          "amount": 4.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Potato Pomme de terre بطاطا"
+        },
+        {
+          "name": {
+            "ar": "بصل مفروم",
+            "fr": "Oignon haché",
+            "en": "Minced onion"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "حبة",
+            "fr": "pièce",
+            "en": "piece"
+          },
+          "searchKey": "Onion Oignon بصل"
+        },
+        {
+          "name": {
+            "ar": "لحم مفروم",
+            "fr": "Viande hachée",
+            "en": "Minced meat"
+          },
+          "amount": 200.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Meat Viande hachée لحم مفروم"
+        },
+        {
+          "name": {
+            "ar": "جبن مثلثات",
+            "fr": "Fromage en portions",
+            "en": "Triangle cheese portions"
+          },
+          "amount": 3.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Cheese Fromage جبن"
+        },
+        {
+          "name": {
+            "ar": "جبن مبشور",
+            "fr": "Fromage râpé",
+            "en": "Grated cheese"
+          },
+          "amount": 50.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Cheese Fromage جبن"
+        },
+        {
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
+          "amount": 4.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Egg Oeuf بيض"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نقلي البصل مع اللحم المفروم وتوابل الدجاج والفلفل الأسود والملح في مقلاة حتى ينضج اللحم.",
+          "نغلف قالب الفرن بورق طهي مبلل بالماء، ونرص دوائر البطاطا المقلية في القاعدة وأطراف القالب.",
+          "نضع حشوة اللحم المفروم وقطع الجبن والجبن المبشور في الوسط، ثم نغطي بحبة بطاطا مقلية.",
+          "نخفق البيض مع الملح والفلفل ونفرغه فوق القالب حتى يتغلغل بين المكونات.",
+          "ندخل الخبزة للفرن على 180 درجة مئوية حتى ينضج البيض، ثم نقلبها في صحن التقديم وننزع ورق الطهي."
+        ],
+        "fr": [
+          "Faire revenir l'oignon avec la viande hachée, les épices à poulet, le poivre et le sel jusqu'à cuisson.",
+          "Tapisser un moule à four avec du papier cuisson humidifié, puis aligner les rondelles de pommes de terre sur le fond et les côtés.",
+          "Déposer la farce de viande hachée au centre, ajouter le fromage en portions et le fromage râpé, puis recouvrir d'une couche de pommes de terre.",
+          "Fouetter les œufs avec sel et poivre, verser sur l'ensemble pour bien lier la préparation.",
+          "Enfourner à 180°C jusqu'à cuisson des œufs, puis démouler sur un plat de service et retirer délicatement le papier."
+        ],
+        "en": [
+          "Sauté chopped onion with minced meat, chicken seasoning, black pepper, and salt in a skillet until cooked.",
+          "Line a baking mold with damp parchment paper and line bottom and sides with fried potato slices.",
+          "Spread minced meat filling inside, add cheese triangles and grated cheese, then top with remaining potato slices.",
+          "Whisk eggs with salt and pepper and pour over the dish so it seeps into all layers.",
+          "Bake at 180°C until egg mixture sets completely, invert onto a serving plate, and peel off parchment paper."
+        ]
+      },
+      "sourceUrl": ""
+    },
+    {
+      "id": "oumwalid_savory_croissants",
+      "category": "appetizer",
+      "prepTimeMinutes": 45,
+      "servings": 6,
+      "difficulty": "medium",
+      "youtubeUrl": "",
+      "imageUrl": "",
+      "title": {
+        "ar": "كرواسون مالح بعجينة الياغورت الخفيفة",
+        "fr": "Croissants salés à la pâte au yaourt",
+        "en": "Savory Croissants with Yogurt Dough"
+      },
+      "description": {
+        "ar": "مملحات كرواسون قطنية هشّة بعجينة الياغورت الطبيعي، محشية بالجبن الطري والكاشير والجبن الشرائح.",
+        "fr": "Des mini croissants salés ultra moelleux préparés avec une pâte au yaourt nature, garnis de fromage fondu, pâté et fromage en tranches.",
+        "en": "Super fluffy savory mini croissants prepared with a light yogurt dough, filled with soft cheese, cold cuts, and sliced cheese."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "حليب دافئ",
+            "fr": "Lait tiède",
+            "en": "Warm milk"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Milk Lait حليب"
+        },
+        {
+          "name": {
+            "ar": "ياغورت طبيعي",
+            "fr": "Yaourt nature",
+            "en": "Plain yogurt"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "علبة",
+            "fr": "pot",
+            "en": "pot"
+          },
+          "searchKey": "Yogurt Yaourt ياغورت"
+        },
+        {
+          "name": {
+            "ar": "زيت",
+            "fr": "Huile",
+            "en": "Oil"
+          },
+          "amount": 0.25,
+          "unit": {
+            "ar": "كأس",
+            "fr": "verre",
+            "en": "cup"
+          },
+          "searchKey": "Oil Huile زيت"
+        },
+        {
+          "name": {
+            "ar": "خميرة الخبز",
+            "fr": "Levure boulangère",
+            "en": "Dry yeast"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Yeast Levure خميرة"
+        },
+        {
+          "name": {
+            "ar": "سكر",
+            "fr": "Sucre",
+            "en": "Sugar"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Sugar Sucre سكر"
+        },
+        {
+          "name": {
+            "ar": "فرينة (طحين)",
+            "fr": "Farine",
+            "en": "Flour"
+          },
+          "amount": 400.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Flour Farine فرينة"
+        },
+        {
+          "name": {
+            "ar": "مارغارين طرية",
+            "fr": "Margarine ramollie",
+            "en": "Soft margarine"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Margarine Margarine مارغارين"
+        },
+        {
+          "name": {
+            "ar": "باتي وكاشير للحشو",
+            "fr": "Pâté / Charcuterie",
+            "en": "Deli cold cuts"
+          },
+          "amount": 100.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Pate Charcuterie باتي كاشير"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نخلط الحليب، الياغورت، الزيت، الخميرة، والسكر ونترك الخليط يتخمر لمدة 10 دقائق.",
+          "نضيف بياض البيضة والملح والفرينة تدريجياً، ثم ندلك العجينة بالمارغارين الطرية حتى تنعم ونتركها تتخمر 30 دقيقة.",
+          "نقسم العجينة ونفتحها بشكل دائري، ثم نقطعها إلى مثلثات ونلف المثلثات من القاعدة إلى الرأس لتشكيل الكرواسون.",
+          "ندهن الكرواسون بصفار البيض، ونرش السمسم، ونخبز على 180 درجة مئوية حتى يتحمر.",
+          "بعد النضج والبرد، نفتح الكرواسون ونحشيه بالجبن الطري والكاشير وشرائح الجبن."
+        ],
+        "fr": [
+          "Mélanger le lait, le yaourt, l'huile, la levure et le sucre, puis laisser reposer 10 minutes.",
+          "Ajouter le blanc d'œuf, le sel et la farine progressive, puis pétrir en incorporant la margarine jusqu'à obtention d'une pâte souple et faire lever 30 min.",
+          "Diviser la pâte, l'étaler en cercle, découper des triangles et les rouler de la base vers la pointe pour former les croissants.",
+          "Dorer au jaune d'œuf, saupoudrer de graines de sésame et enfourner à 180°C jusqu'à coloration dorée.",
+          "Après cuisson, ouvrir les croissants en deux et garnir de fromage fondu, pâté et fromage en tranches."
+        ],
+        "en": [
+          "Mix warm milk, yogurt, oil, dry yeast, and sugar; let rest for 10 minutes to activate.",
+          "Add egg white, salt, and flour gradually, then knead in soft margarine until smooth; let rise for 30 minutes.",
+          "Roll dough out into a circle, cut into triangles, and roll each triangle from base to tip into a croissant shape.",
+          "Brush with egg yolk, sprinkle with sesame seeds, and bake at 180°C until golden brown.",
+          "Once cooled, slice croissants open and fill with cream cheese, deli meats, and sliced cheese."
+        ]
+      },
+      "sourceUrl": ""
+    },
+    {
+      "id": "oumwalid_cauliflower_chicken_gratin",
+      "category": "main",
+      "prepTimeMinutes": 30,
+      "servings": 5,
+      "difficulty": "medium",
+      "youtubeUrl": "",
+      "imageUrl": "",
+      "title": {
+        "ar": "كراتان الشوفلور والدجاج بصلصة الجبن",
+        "fr": "Gratin de chou-fleur et poulet au fromage",
+        "en": "Cauliflower and Chicken Cheese Gratin"
+      },
+      "description": {
+        "ar": "وصفة كراتان بنية وغنية، تجمع بين قطع الشوفلور المقلية بالبيض والبطاطا والدجاج المفتت بمرق خاثر وصلصة الجبن.",
+        "fr": "Un gratin riche et très savoureux combinant le chou-fleur frit à l'œuf, des pommes de terre frites et du poulet effiloché sous une sauce au fromage.",
+        "en": "A rich and delicious baked gratin layering egg-battered fried cauliflower, potato fries, and shredded chicken in cream cheese sauce."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "قطع دجاج",
+            "fr": "Morceaux de poulet",
+            "en": "Chicken pieces"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "قطعة كبير",
+            "fr": "morceau",
+            "en": "large piece"
+          },
+          "searchKey": "Chicken Poulet دجاج"
+        },
+        {
+          "name": {
+            "ar": "شوفلور مغلي ومقلي",
+            "fr": "Chou-fleur bouilli et frit",
+            "en": "Boiled & fried cauliflower"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "رأس صغير",
+            "fr": "petite tête",
+            "en": "small head"
+          },
+          "searchKey": "Cauliflower Chou-fleur شوفلور"
+        },
+        {
+          "name": {
+            "ar": "بطاطا مقلية",
+            "fr": "Pommes de terre frites",
+            "en": "Fried potatoes"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Potato Pomme de terre بطاطا"
+        },
+        {
+          "name": {
+            "ar": "بيض للقلي",
+            "fr": "Œufs pour friture",
+            "en": "Eggs for frying"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Egg Oeuf بيض"
+        },
+        {
+          "name": {
+            "ar": "حليب",
+            "fr": "Lait",
+            "en": "Milk"
+          },
+          "amount": 250.0,
+          "unit": {
+            "ar": "مل",
+            "fr": "ml",
+            "en": "ml"
+          },
+          "searchKey": "Milk Lait حليب"
+        },
+        {
+          "name": {
+            "ar": "جبن طري",
+            "fr": "Fromage fondu",
+            "en": "Cream cheese"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "ملعقة كبيرة",
+            "fr": "c. à soupe",
+            "en": "tbsp"
+          },
+          "searchKey": "Cheese Fromage جبن"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نحمر الدجاج مع البصل والتوابل والماء، ثم نصفيه ونفتته ونحتفظ بالمرق الخاثر.",
+          "نغلي الشوفلور، ثم نغمسه في البيض المخفوق ونقليه في الزيت حتى يتحمر.",
+          "نضع البطاطا المقلية في قالب الفرن، نضيف فوقها الدجاج المفتت ونسقي بقليل من مرق الدجاج، ثم نوزع الشوفلور المقلي.",
+          "نحضر صلصة الجبن بخلط الحليب، المغرف الصغيرة مايزينا والجبن الطري على النار حتى تتقل.",
+          "نصب الصلصة فوق مكونات الصينية وندخلها الفرن لتتجمر وتأخذ لوناً ذهبياً."
+        ],
+        "fr": [
+          "Faire cuire le poulet avec l'oignon, les épices et l'eau, puis l'égoutter, l'effilocher et conserver le jus concentré.",
+          "Faire bouillir le chou-fleur, le tremper dans l'œuf battu et le frire dans l'huile chaude jusqu'à dorure.",
+          "Disposer les frites dans un plat, ajouter le poulet effiloché, arroser de jus de cuisson, puis placer le chou-fleur frit.",
+          "Préparer la sauce en chauffant le lait, la fécule et le fromage fondu jusqu'à consistance onctueuse.",
+          "Napper le gratin de sauce au fromage et enfourner pour faire gratiné."
+        ],
+        "en": [
+          "Simmer chicken with chopped onion, seasonings, and water; drain chicken, shred it, and save the rich cooking broth.",
+          "Boil cauliflower, dip florets into beaten eggs, and fry in hot oil until golden brown.",
+          "Place fried potatoes in baking dish, top with shredded chicken, pour over chicken broth, and add fried cauliflower florets.",
+          "Prepare cheese sauce by heating milk, cornstarch, and cream cheese until thickened.",
+          "Pour sauce over the dish and bake in the oven until bubbling and lightly golden."
+        ]
+      },
+      "sourceUrl": ""
+    },
+    {
+      "id": "oumwalid_fennel_chicken_loaf",
+      "category": "main",
+      "prepTimeMinutes": 20,
+      "servings": 4,
+      "difficulty": "medium",
+      "youtubeUrl": "",
+      "imageUrl": "",
+      "title": {
+        "ar": "قالب البسباس والدجاج الاقتصادي",
+        "fr": "Pain de fenouil et poulet au four",
+        "en": "Economic Fennel and Chicken Loaf"
+      },
+      "description": {
+        "ar": "طبق مبتكر ولذيذ يقدم البسباس بطريقة مشهية ومخفية للأطفال، يخلط فيه البسباس المهروس والدجاج والبطاطا والزيتون.",
+        "fr": "Un plat original et délicieux pour faire apprécier le fenouil, combinant fenouil écrasé, poulet effiloché, pommes de terre et olives.",
+        "en": "A creative baked dish disguising fennel for kids, mixing mashed cooked fennel with chicken, diced potatoes, green olives, and cheese."
+      },
+      "ingredients": [
+        {
+          "name": {
+            "ar": "بسباس مطبوخ ومهروس",
+            "fr": "Fenouil cuit et écrasé",
+            "en": "Mashed cooked fennel"
+          },
+          "amount": 4.0,
+          "unit": {
+            "ar": "حبات صغيرة",
+            "fr": "petites pièces",
+            "en": "small bulbs"
+          },
+          "searchKey": "Fennel Fenouil بسباس"
+        },
+        {
+          "name": {
+            "ar": "دجاج مطبوخ ومفتت",
+            "fr": "Poulet cuit et effiloché",
+            "en": "Cooked shredded chicken"
+          },
+          "amount": 1.0,
+          "unit": {
+            "ar": "قطعة",
+            "fr": "morceau",
+            "en": "piece"
+          },
+          "searchKey": "Chicken Poulet دجاج"
+        },
+        {
+          "name": {
+            "ar": "بطاطا مقلية مربعات",
+            "fr": "Pommes de terre frites en dés",
+            "en": "Diced fried potatoes"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Potato Pomme de terre بطاطا"
+        },
+        {
+          "name": {
+            "ar": "زيتون أخضر مقطع",
+            "fr": "Olives vertes hachées",
+            "en": "Sliced green olives"
+          },
+          "amount": 100.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Olive Olive زيتون"
+        },
+        {
+          "name": {
+            "ar": "بيض",
+            "fr": "Œufs",
+            "en": "Eggs"
+          },
+          "amount": 2.0,
+          "unit": {
+            "ar": "حبات",
+            "fr": "pièces",
+            "en": "pieces"
+          },
+          "searchKey": "Egg Oeuf بيض"
+        },
+        {
+          "name": {
+            "ar": "جبن مبشور",
+            "fr": "Fromage râpé",
+            "en": "Grated cheese"
+          },
+          "amount": 50.0,
+          "unit": {
+            "ar": "غ",
+            "fr": "g",
+            "en": "g"
+          },
+          "searchKey": "Cheese Fromage جبن"
+        }
+      ],
+      "steps": {
+        "ar": [
+          "نطهو قطع البسباس مع الدجاج والزيتون المقطع والتوابل في قدر مع الماء حتى النضج.",
+          "نرفع البسباس ونهرسه بالشوكة، ثم نخلطه مع الدجاج المفتت، البطاطا المقلية المربعات، المعدنوس والبيض.",
+          "نفرغ الخليط في قالب مستطيل مبطن بورق الطهي، نضغط السطح، ونرش الجبن المبشور.",
+          "نخبز القالب في الفرن على 180 درجة مئوية حتى يتماسك البيض ويتحمر الوجه.",
+          "نقدم القالب مقطعاً لمثلثات مع الصلصة الخاثرة المجهزة بخلط مرق الطهي المتبقي مع الجبن الطري."
+        ],
+        "fr": [
+          "Cuire le fenouil avec le poulet, les olives et les épices dans un peu d'eau jusqu'à ce qu'ils soient tendres.",
+          "Égoutter le fenouil et l'écraser à la fourchette, puis mélanger avec le poulet effiloché, les dés de pommes de terre frites, le persil et les œufs.",
+          "Verser la préparation dans un moule tapissé de papier cuisson, tasser la surface et saupoudrer de fromage râpé.",
+          "Enfourner à 180°C jusqu'à ce que la préparation soit bien prise et dorée.",
+          "Démouler, couper en tranches et servir accompagné de la sauce réduite liée au fromage fondu."
+        ],
+        "en": [
+          "Cook fennel bulbs with chicken, sliced olives, and spices in water until completely tender.",
+          "Remove fennel and mash with a fork; combine with shredded chicken, diced fried potatoes, parsley, and beaten eggs.",
+          "Transfer mixture into a parchment-lined rectangular loaf pan, smooth top, and sprinkle grated cheese.",
+          "Bake at 180°C until eggs are set and top is golden brown.",
+          "Slice loaf into portions and serve with rich cream cheese sauce prepared from remaining cooking broth."
+        ]
+      },
+      "sourceUrl": ""
     }
   ]
 }
