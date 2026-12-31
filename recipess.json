@@ -57,7 +57,7 @@
     },
     {
       "name": "فلفل أسود وملح",
-      "amount": 0,
+      "amount": 1,
       "unit": "حسب الرغبة",
       "searchKey": "black pepper and salt"
     },
@@ -81,7 +81,7 @@
     },
     {
       "name": "معدنوس مفروم",
-      "amount": 0,
+      "amount": 1,
       "unit": "حسب الرغبة",
       "searchKey": "parsley"
     },
@@ -93,7 +93,7 @@
     },
     {
       "name": "زيت للقلي",
-      "amount": 0,
+      "amount": 1,
       "unit": "حسب الحاجة",
       "searchKey": "oil for frying"
     }
