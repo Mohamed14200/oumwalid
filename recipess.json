@@ -1,16 +1,14 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-30T11:33:27Z",
+  "version": "1.0",
+  "updatedAt": "2026-12-31T16:36:28Z",
   "recipes": [
     {
       "id": "oumwalid_no_egg_no_oven_chocolate_dessert",
-      "videoId": "cgWrkTJCtus",
       "category": "dessert",
       "prepTimeMinutes": 15,
       "servings": 4,
       "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=cgWrkTJCtus",
-      "imageUrl": "https://img.youtube.com/vi/cgWrkTJCtus/hqdefault.jpg",
+      "videoId": "cgWrkTJCtus",
       "title": "تحلية الشوكولا الكريمية بدون بيض ولا فرن",
       "description": "تحلية كؤوس باردة سهلة وسريعة بطبقات المادلين والكريمة وطلاء الشوكولا بدون بيض ولا فرن.",
       "ingredients": [
@@ -71,17 +69,18 @@
         "بعد أن تبرد الكريمة، نخفقها بالخلاط الكهربائي مع بودرة الشونتيي حتى نحصل على كريمة خفيفة متماسكة.",
         "نفتت قطع المادلين ونضع كمية منها في قاعدة الكؤوس دون الضغط عليها.",
         "نضع طبقات متعاقبة من الكريمة والمادلين المفتت (طبقتان كريمة وطبقتان بسكويت) ونساوي الوجه وتبرد في الثلاجة ثم تقدم."
-      ]
+      ],
+      "sourceUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cgWrkTJCtus",
+      "imageUrl": "https://img.youtube.com/vi/cgWrkTJCtus/hqdefault.jpg"
     },
     {
       "id": "oumwalid_algerian_brik",
-      "videoId": "L-m3zQux76w",
       "category": "appetizer",
       "prepTimeMinutes": 20,
       "servings": 4,
       "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=L-m3zQux76w",
-      "imageUrl": "https://img.youtube.com/vi/L-m3zQux76w/hqdefault.jpg",
+      "videoId": "L-m3zQux76w",
       "title": "بريك عنابي مقرمش باللحم المفروم والبيض",
       "description": "بريك عنابي تقليدي مقرمش محشي بالبطاطا المهروسة، اللحم المفروم، الجبن والبيض.",
       "ingredients": [
@@ -148,17 +147,18 @@
         "نطوي أطراف أوراق الديول على شكل مربع متماسك حول الحشو.",
         "نضع حبة البريك في مقلاة بها زيت ساخن على جهة الطي أولاً، ونسكب الزيت الساخن على الوجه بالمغرفة ليتنفخ ويتحمر ويطهى البيض.",
         "نقلب البريك حتى يتحمر من الجهتين ويصبح مقرمشاً ثم يقطر ويقدم مع شرائح الليمون."
-      ]
+      ],
+      "sourceUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=L-m3zQux76w",
+      "imageUrl": "https://img.youtube.com/vi/L-m3zQux76w/hqdefault.jpg"
     },
     {
       "id": "oumwalid_sabli_sniwa_stuffed",
-      "videoId": "028TCXVrstY",
       "category": "dessert",
       "prepTimeMinutes": 20,
       "servings": 24,
       "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=028TCXVrstY",
-      "imageUrl": "https://img.youtube.com/vi/028TCXVrstY/hqdefault.jpg",
+      "videoId": "028TCXVrstY",
       "title": "حلوة السنيوة بطبقتين محشية بالكاوكاو والمربى",
       "description": "حلوى الصابلي السريعة في السنيوة بحشو غني من الكاوكاو والمربى، ومغطاة بطبقة الشوكولا.",
       "ingredients": [
@@ -231,17 +231,18 @@
         "نفرد النصف الثاني من العجين فوق ورق طهي آخر بنفس الحجم ونقلبه بحذر فوق طبقة الحشو وننزع الورق.",
         "نسوي السطح والأطراف ونثقب العجينة بالفرشيطة ونخبزها في فرن على 170 درجة مئوية حتى تتحمر.",
         "بعد أن تبرد الحلوى، نفرغ الشوكولا الذائبة مع ملعقتين من الزيت على الوجه ونزين بالكاوكاو ونتركها تنشف ثم نقطعها إلى مربعات."
-      ]
+      ],
+      "sourceUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=028TCXVrstY",
+      "imageUrl": "https://img.youtube.com/vi/028TCXVrstY/hqdefault.jpg"
     },
     {
       "id": "oumwalid_fou_macaron",
-      "videoId": "yflawnka8mA",
       "category": "dessert",
       "prepTimeMinutes": 15,
       "servings": 25,
       "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=yflawnka8mA",
-      "imageUrl": "https://img.youtube.com/vi/yflawnka8mA/hqdefault.jpg",
+      "videoId": "yflawnka8mA",
       "title": "حلوة فو ماكارون بدون بيض بالكاوكاو",
       "description": "حلوى إيطالية تقليدية مقرمشة وهشة بأربع مكونات فقط بدون بيض ولا خميرة محشية بشوكولا الطلي.",
       "ingredients": [
@@ -289,17 +290,18 @@
         "نشكل كرات صغيرة من العجين بوزن 18 غرام لكل حبة ونضغط عليها ضغطة خفيفة باليد.",
         "نصف الحبات في الصينية ونخبزها في فرن على 170-180 درجة مئوية حتى تتحمر ونتركها تبرد تماماً.",
         "نلصق كل حبتين بشوكولا الطلي ونضع الحلوى في أكواب ورقية (ليكيسات) ونزين بورد التزيين ثم تقدم."
-      ]
+      ],
+      "sourceUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yflawnka8mA",
+      "imageUrl": "https://img.youtube.com/vi/yflawnka8mA/hqdefault.jpg"
     },
     {
       "id": "oumwalid_ramadan_star_bread",
-      "videoId": "95kVvS6dmnM",
       "category": "bread",
       "prepTimeMinutes": 25,
       "servings": 4,
       "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=95kVvS6dmnM",
-      "imageUrl": "https://img.youtube.com/vi/95kVvS6dmnM/hqdefault.jpg",
+      "videoId": "95kVvS6dmnM",
       "title": "خبز النجمة الرمضاني الخفيف",
       "description": "خبز هش وخفيف بلمسة المارغارين وبشكل نجمة مميز يناسب مائدة رمضان.",
       "ingredients": [
@@ -378,17 +380,18 @@
         "نضع 5 كرات متقاربة بشكل دائري لكل خبزة في صينية الفرن، ونسحب عجين الوسط من الكرات الخمس لنلصقه في المركز لتشكيل خبزة النجمة.",
         "نترك الخبز يتخمر مجدداً، ثم ندهن السطح بصفار البيض المخفوق مع ملعقة الزيت لمنح التلميع.",
         "نرش السانوج والسمسم ونخبز الخبز في فرن مسخن على 180-190 درجة مئوية حتى يتحمر وينضج."
-      ]
+      ],
+      "sourceUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=95kVvS6dmnM",
+      "imageUrl": "https://img.youtube.com/vi/95kVvS6dmnM/hqdefault.jpg"
     },
     {
       "id": "oumwalid_rose_sable_cookies",
-      "videoId": "cz8eOwfJgys",
       "category": "dessert",
       "prepTimeMinutes": 20,
       "servings": 20,
       "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=cz8eOwfJgys",
-      "imageUrl": "https://img.youtube.com/vi/cz8eOwfJgys/hqdefault.jpg",
+      "videoId": "cz8eOwfJgys",
       "title": "صابلي الوردة بجوز الهند والمربى",
       "description": "صابلي الوردة هش جداً يذوب في الفم، بنكهة جوز الهند والمربى.",
       "ingredients": [
@@ -460,17 +463,18 @@
         "نفرد العجينة بسُمك نصف سنتيمتر فوق كيس بلاستيكي ونطبعها بطابع الوردة الخاص بالضغط لتحديد الرسومات.",
         "نرص الحبات في صينية الفرن ونخبزها على 170-180 درجة مئوية حتى نتحصل على لون ذهبي خفيف ثم نتركها تبرد.",
         "نلصق كل حبتين بمربى المشمش، ثم ندهن حواف الصابلي بالمربى ونرمدها في جوز الهند وتقدم."
-      ]
+      ],
+      "sourceUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cz8eOwfJgys",
+      "imageUrl": "https://img.youtube.com/vi/cz8eOwfJgys/hqdefault.jpg"
     },
     {
       "id": "oumwalid_crispy_chicken_cheese_sauce",
-      "videoId": "oUQzWWhRU00",
       "category": "main",
       "prepTimeMinutes": 15,
       "servings": 4,
       "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=oUQzWWhRU00",
-      "imageUrl": "https://img.youtube.com/vi/oUQzWWhRU00/hqdefault.jpg",
+      "videoId": "oUQzWWhRU00",
       "title": "دجاج كريسبي مقرمش مع صلصة الجبن",
       "description": "شرائح دجاج كريسبي بتتبيلة سريعة بدون بيض أو ترميد معقد، يقدم مع صلصة الجبن الكريمية.",
       "ingredients": [
@@ -541,17 +545,18 @@
         "نرفع قطع الدجاج مباشرة من التتبيلة ونرمدها في الخبز المرحي (لاشابلير).",
         "نقلي قطع الدجاج في زيت ساخن على نار متوسطة حتى تتحمر وتصبح مقرمشة وذهبية اللون ثم نقطرها.",
         "لتحضير صلصة الجبن: نخلط الجبن الطري مع الحليب في كسرونة على نار هادئة ونحرك حتى يذوب الجبن وتتشكل صلصة كريمية ناعمة تقدم بجانب الدجاج الكريسبي."
-      ]
+      ],
+      "sourceUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oUQzWWhRU00",
+      "imageUrl": "https://img.youtube.com/vi/oUQzWWhRU00/hqdefault.jpg"
     },
     {
       "id": "oumwalid_quick_30min_meal",
-      "videoId": "oDBmeeHe9Dw",
       "category": "main",
       "prepTimeMinutes": 10,
       "servings": 4,
       "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=oDBmeeHe9Dw",
-      "imageUrl": "https://img.youtube.com/vi/oDBmeeHe9Dw/hqdefault.jpg",
+      "videoId": "oDBmeeHe9Dw",
       "title": "وجبة سكالوب دجاج بصلصة الكريمة في 30 دقيقة",
       "description": "وجبة دجاج سريعة ولذيذة محمرة في الفرينة ومطهوة في صلصة البصل والكريمة الساخنة.",
       "ingredients": [
@@ -604,17 +609,18 @@
         "في نفس المقلاة وبنفس الزيت، نقلي البصل المفروم حتى يذبل ويتكرمل وتظهر العصارة البنية للدجاج.",
         "نضيف الكريمة الطازجة والقليل من الماء الساخن والملح والفلفل الأسود ونخلط الصلصة حتى تندمج وتغلي.",
         "نعيد شرائح سكالوب الدجاج المحمرة إلى المقلاة مع الصلصة ونتركها تغلي لمدة 5 دقائق حتى تتشرب النكهة وتخثر الصلصة ثم تقدم."
-      ]
+      ],
+      "sourceUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oDBmeeHe9Dw",
+      "imageUrl": "https://img.youtube.com/vi/oDBmeeHe9Dw/hqdefault.jpg"
     },
     {
       "id": "oumwalid_chopper_dough_quiche",
-      "videoId": null,
       "category": "main",
       "prepTimeMinutes": 15,
       "servings": 4,
       "difficulty": "easy",
-      "youtubeUrl": null,
-      "imageUrl": null,
+      "videoId": null,
       "title": "كيش بعجينة الأشوار السريعة بالدجاج والجبن",
       "description": "كيش رمضاني بعجينة مكسورة محضرة في المفرمة (الأشوار) دون ملامسة اليد، محشية بالدجاج وكريمة البيض والجبن.",
       "ingredients": [
@@ -692,17 +698,16 @@
         "نخفق البيضتين مع علبة الياغورت الطبيعي، قطع الجبن الطري، الملح والفلفل الأسود بالفوي حتى ينعم الخليط.",
         "نوزع قطع الدجاج المطبوخة في القالب، ونفرغ فوقها خليط الكريمة والبيض، ونرش جبن الشيدر المبشور على الوجه.",
         "نخبز الكيش في فرن على 170 درجة مئوية حتى ينضج العجين وتتحمر الحشوة والوجه ثم نتركه يبرد قليلاً ويقدم."
-      ]
+      ],
+      "sourceUrl": ""
     },
     {
       "id": "oumwalid_sfiria_potato_tajine",
-      "videoId": "CGRwg3MIZos",
       "category": "main",
       "prepTimeMinutes": 25,
       "servings": 4,
       "difficulty": "easy",
-      "youtubeUrl": "https://www.youtube.com/watch?v=CGRwg3MIZos",
-      "imageUrl": "https://img.youtube.com/vi/CGRwg3MIZos/hqdefault.jpg",
+      "videoId": "CGRwg3MIZos",
       "title": "طاجين سفيرية البطاطا بدون بيض في العجين",
       "description": "طاجين سفيرية البطاطا الناجحة بدون أن تتفتح في المقلاة، محشية بالجبن ومقدمة مع مرق الدجاج والحمص.",
       "ingredients": [
@@ -780,7 +785,10 @@
         "نغمس أصابع البطاطا المحشية في البيض المخفوق ثم نرمدها في الخبز المرحي (لاشابلير).",
         "نقلي السفيرية في زيت ساخن حتى تتحمر وتصبح ذهبية اللون دون أن تتفتح في المقلاة.",
         "نرص أصابع السفيرية في طبق التقديم ونسقيها بمرق الدجاج والحمص ونزين بالليمون والمعدنوس المفروم."
-      ]
+      ],
+      "sourceUrl": "",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CGRwg3MIZos",
+      "imageUrl": "https://img.youtube.com/vi/CGRwg3MIZos/hqdefault.jpg"
     }
   ]
 }
